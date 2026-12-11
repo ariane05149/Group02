@@ -1,0 +1,226 @@
+source | row_id | rule | raw_value | action_taken
+books | 3303 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Medicine
+books | 2387 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 1896 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 1165 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 2200 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Medicine
+books | 3713 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 9012 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 1073 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 3191 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 2993 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 2798 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Engineering
+books | 3477 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Engineering
+books | 2293 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Engineering
+books | 2622 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Medicine
+books | 1195 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 2553 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Engineering
+books | 1230 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Engineering
+books | 1720 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 3420 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 2748 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 1320 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Education
+books | 2657 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 3776 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Engineering
+books | 1375 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 2114 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 9015 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Medicine
+books | 1606 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 2045 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Engineering
+books | 1394 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Engineering
+books | 3806 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 2513 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 3192 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Medicine
+books | 3171 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Medicine
+books | 1171 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Engineering
+books | 3951 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 3583 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 1846 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Medicine
+books | 3015 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Education
+books | 1908 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Education
+books | 2960 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 1041 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 3455 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 2061 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 1019 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Medicine
+books | 2164 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 3753 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 1804 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Education
+books | 1703 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Education
+books | 3427 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 2154 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Medicine
+books | 3771 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 1360 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 3896 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 3872 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 3193 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 1077 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 2822 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 2055 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Engineering
+books | 9028 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 3034 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 2945 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 1594 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Engineering
+books | 3943 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 3412 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 2878 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 2571 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Medicine
+books | 3331 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Medicine
+books | 1748 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Medicine
+books | 3778 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 3605 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 2221 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 3016 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 3995 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Education
+books | 1717 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 2023 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Education
+books | 3023 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 1450 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 1394 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Engineering
+books | 1718 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 3745 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 1663 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 2667 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Medicine
+books | 1937 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Engineering
+books | 3220 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 1089 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 2147 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Law
+books | 3562 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 3740 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Engineering
+books | 3374 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Medicine
+books | 2627 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Medicine
+books | 2996 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Business
+books | 3443 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Education
+books | 1477 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 1975 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 1796 | R05_DEPT_FILLED_FROM_MASTER | NULL | set to Computer Science
+books | 1029 | R03_EXACT_DUPLICATE | 1029 | removed
+books | 1046 | R03_EXACT_DUPLICATE | 1046 | removed
+books | 1100 | R03_EXACT_DUPLICATE | 1100 | removed
+books | 1111 | R03_EXACT_DUPLICATE | 1111 | removed
+books | 1127 | R03_EXACT_DUPLICATE | 1127 | removed
+books | 1298 | R03_EXACT_DUPLICATE | 1298 | removed
+books | 1302 | R03_EXACT_DUPLICATE | 1302 | removed
+books | 1352 | R03_EXACT_DUPLICATE | 1352 | removed
+books | 1394 | R03_EXACT_DUPLICATE | 1394 | removed
+books | 1548 | R03_EXACT_DUPLICATE | 1548 | removed
+books | 1637 | R03_EXACT_DUPLICATE | 1637 | removed
+books | 1679 | R03_EXACT_DUPLICATE | 1679 | removed
+books | 1682 | R03_EXACT_DUPLICATE | 1682 | removed
+books | 1706 | R03_EXACT_DUPLICATE | 1706 | removed
+books | 2099 | R03_EXACT_DUPLICATE | 2099 | removed
+books | 2145 | R03_EXACT_DUPLICATE | 2145 | removed
+books | 2226 | R03_EXACT_DUPLICATE | 2226 | removed
+books | 2266 | R03_EXACT_DUPLICATE | 2266 | removed
+books | 2271 | R03_EXACT_DUPLICATE | 2271 | removed
+books | 2353 | R03_EXACT_DUPLICATE | 2353 | removed
+books | 2395 | R03_EXACT_DUPLICATE | 2395 | removed
+books | 2437 | R03_EXACT_DUPLICATE | 2437 | removed
+books | 2509 | R03_EXACT_DUPLICATE | 2509 | removed
+books | 2521 | R03_EXACT_DUPLICATE | 2521 | removed
+books | 2597 | R03_EXACT_DUPLICATE | 2597 | removed
+books | 2608 | R03_EXACT_DUPLICATE | 2608 | removed
+books | 2786 | R03_EXACT_DUPLICATE | 2786 | removed
+books | 2958 | R03_EXACT_DUPLICATE | 2958 | removed
+books | 3021 | R03_EXACT_DUPLICATE | 3021 | removed
+books | 3028 | R03_EXACT_DUPLICATE | 3028 | removed
+books | 3088 | R03_EXACT_DUPLICATE | 3088 | removed
+books | 3157 | R03_EXACT_DUPLICATE | 3157 | removed
+books | 3178 | R03_EXACT_DUPLICATE | 3178 | removed
+books | 3354 | R03_EXACT_DUPLICATE | 3354 | removed
+books | 3613 | R03_EXACT_DUPLICATE | 3613 | removed
+books | 3649 | R03_EXACT_DUPLICATE | 3649 | removed
+books | 3748 | R03_EXACT_DUPLICATE | 3748 | removed
+books | 3758 | R03_EXACT_DUPLICATE | 3758 | removed
+books | 3856 | R03_EXACT_DUPLICATE | 3856 | removed
+books | 3997 | R03_EXACT_DUPLICATE | 3997 | removed
+books | 9001 | R04_LOGICAL_DUPLICATE | STU-2022-116|978-2953462417|2023-11-14 | removed
+books | 9002 | R04_LOGICAL_DUPLICATE | STU-2023-032|978-1400330495|2024-06-12 | removed
+books | 9003 | R04_LOGICAL_DUPLICATE | STU-2024-132|978-6534540349|2024-09-13 | removed
+books | 9004 | R04_LOGICAL_DUPLICATE | STU-2021-112|978-3365835550|2023-10-13 | removed
+books | 9005 | R04_LOGICAL_DUPLICATE | STU-2024-131|978-2075321966|2023-09-12 | removed
+books | 9006 | R04_LOGICAL_DUPLICATE | STU-2024-260|978-3878201524|2023-10-09 | removed
+books | 9007 | R04_LOGICAL_DUPLICATE | STU-2021-073|978-5975196341|2024-01-27 | removed
+books | 9008 | R04_LOGICAL_DUPLICATE | STU-2023-253|978-6645808194|2023-02-16 | removed
+books | 9009 | R04_LOGICAL_DUPLICATE | STU-2024-281|978-3878201524|2023-03-22 | removed
+books | 9010 | R04_LOGICAL_DUPLICATE | STU-2024-201|978-6726515966|2024-08-23 | removed
+books | 9011 | R04_LOGICAL_DUPLICATE | STU-2023-097|978-8300300577|2024-01-10 | removed
+books | 9012 | R04_LOGICAL_DUPLICATE | STU-2021-083|978-6341783555|2023-11-06 | removed
+books | 9013 | R04_LOGICAL_DUPLICATE | STU-2021-026|978-5686850445|2023-10-28 | removed
+books | 9014 | R04_LOGICAL_DUPLICATE | STU-2022-053|978-2388450337|2024-09-19 | removed
+books | 9015 | R04_LOGICAL_DUPLICATE | STU-2022-091|978-7475684019|2023-10-27 | removed
+books | 9016 | R04_LOGICAL_DUPLICATE | STU-2023-241|978-5975196341|2023-12-10 | removed
+books | 9017 | R04_LOGICAL_DUPLICATE | STU-2024-278|978-4710967433|2023-03-04 | removed
+books | 9018 | R04_LOGICAL_DUPLICATE | STU-2023-057|978-9196564761|2023-12-11 | removed
+books | 9019 | R04_LOGICAL_DUPLICATE | STU-2022-027|978-4574027737|2024-03-29 | removed
+books | 9020 | R04_LOGICAL_DUPLICATE | STU-2024-131|978-3362646960|2023-03-03 | removed
+books | 9021 | R04_LOGICAL_DUPLICATE | STU-2024-096|978-4710967433|2024-05-27 | removed
+books | 9022 | R04_LOGICAL_DUPLICATE | STU-2024-076|978-7808938880|2023-12-02 | removed
+books | 9023 | R04_LOGICAL_DUPLICATE | STU-2021-102|978-8543865915|2023-03-20 | removed
+books | 9024 | R04_LOGICAL_DUPLICATE | STU-2022-150|978-4574027737|2023-03-26 | removed
+books | 9025 | R04_LOGICAL_DUPLICATE | STU-2024-256|978-7475684019|2024-11-30 | removed
+books | 9026 | R04_LOGICAL_DUPLICATE | STU-2022-168|978-8274273035|2023-10-12 | removed
+books | 9027 | R04_LOGICAL_DUPLICATE | STU-2022-293|978-6645808194|2023-07-15 | removed
+books | 9028 | R04_LOGICAL_DUPLICATE | STU-2021-119|978-5083595988|2023-08-23 | removed
+books | 9029 | R04_LOGICAL_DUPLICATE | STU-2024-188|978-2075321966|2024-07-16 | removed
+books | 9030 | R04_LOGICAL_DUPLICATE | STU-2024-110|978-6169243284|2023-07-06 | removed
+rooms | 5034 | R16_DUPLICATE_BOOKING | 5034 | removed
+rooms | 5052 | R16_DUPLICATE_BOOKING | 5052 | removed
+rooms | 5116 | R16_DUPLICATE_BOOKING | 5116 | removed
+rooms | 5121 | R16_DUPLICATE_BOOKING | 5121 | removed
+rooms | 5127 | R16_DUPLICATE_BOOKING | 5127 | removed
+rooms | 5150 | R16_DUPLICATE_BOOKING | 5150 | removed
+rooms | 5157 | R16_DUPLICATE_BOOKING | 5157 | removed
+rooms | 5177 | R16_DUPLICATE_BOOKING | 5177 | removed
+rooms | 5192 | R16_DUPLICATE_BOOKING | 5192 | removed
+rooms | 5209 | R16_DUPLICATE_BOOKING | 5209 | removed
+rooms | 5223 | R16_DUPLICATE_BOOKING | 5223 | removed
+rooms | 5267 | R16_DUPLICATE_BOOKING | 5267 | removed
+rooms | 5270 | R16_DUPLICATE_BOOKING | 5270 | removed
+rooms | 5363 | R16_DUPLICATE_BOOKING | 5363 | removed
+rooms | 5418 | R16_DUPLICATE_BOOKING | 5418 | removed
+rooms | 5437 | R16_DUPLICATE_BOOKING | 5437 | removed
+rooms | 5479 | R16_DUPLICATE_BOOKING | 5479 | removed
+rooms | 5484 | R16_DUPLICATE_BOOKING | 5484 | removed
+rooms | 5493 | R16_DUPLICATE_BOOKING | 5493 | removed
+rooms | 5510 | R16_DUPLICATE_BOOKING | 5510 | removed
+rooms | 5547 | R16_DUPLICATE_BOOKING | 5547 | removed
+rooms | 5558 | R16_DUPLICATE_BOOKING | 5558 | removed
+rooms | 5601 | R16_DUPLICATE_BOOKING | 5601 | removed
+rooms | 5611 | R16_DUPLICATE_BOOKING | 5611 | removed
+rooms | 5612 | R16_DUPLICATE_BOOKING | 5612 | removed
+rooms | 5620 | R16_DUPLICATE_BOOKING | 5620 | removed
+rooms | 5661 | R16_DUPLICATE_BOOKING | 5661 | removed
+rooms | 5669 | R16_DUPLICATE_BOOKING | 5669 | removed
+rooms | 5690 | R16_DUPLICATE_BOOKING | 5690 | removed
+rooms | 5784 | R16_DUPLICATE_BOOKING | 5784 | removed
+rooms | 5945 | R16_DUPLICATE_BOOKING | 5945 | removed
+rooms | 5967 | R16_DUPLICATE_BOOKING | 5967 | removed
+rooms | 5990 | R16_DUPLICATE_BOOKING | 5990 | removed
+rooms | 6032 | R16_DUPLICATE_BOOKING | 6032 | removed
+rooms | 6093 | R16_DUPLICATE_BOOKING | 6093 | removed
+rooms | 6114 | R16_DUPLICATE_BOOKING | 6114 | removed
+rooms | 6272 | R16_DUPLICATE_BOOKING | 6272 | removed
+rooms | 6313 | R16_DUPLICATE_BOOKING | 6313 | removed
+rooms | 6315 | R16_DUPLICATE_BOOKING | 6315 | removed
+rooms | 6328 | R16_DUPLICATE_BOOKING | 6328 | removed
+rooms | 6344 | R16_DUPLICATE_BOOKING | 6344 | removed
+rooms | 6417 | R16_DUPLICATE_BOOKING | 6417 | removed
+rooms | 6433 | R16_DUPLICATE_BOOKING | 6433 | removed
+rooms | 6448 | R16_DUPLICATE_BOOKING | 6448 | removed
+rooms | 6449 | R16_DUPLICATE_BOOKING | 6449 | removed
+rooms | 6469 | R16_DUPLICATE_BOOKING | 6469 | removed
+rooms | 6489 | R16_DUPLICATE_BOOKING | 6489 | removed
+rooms | 6522 | R16_DUPLICATE_BOOKING | 6522 | removed
+rooms | 6598 | R16_DUPLICATE_BOOKING | 6598 | removed
+rooms | 6729 | R16_DUPLICATE_BOOKING | 6729 | removed
+rooms | 6739 | R16_DUPLICATE_BOOKING | 6739 | removed
+rooms | 6748 | R16_DUPLICATE_BOOKING | 6748 | removed
+rooms | 6764 | R16_DUPLICATE_BOOKING | 6764 | removed
+rooms | 6792 | R16_DUPLICATE_BOOKING | 6792 | removed
+rooms | 6817 | R16_DUPLICATE_BOOKING | 6817 | removed
+rooms | 6857 | R16_DUPLICATE_BOOKING | 6857 | removed
+rooms | 6868 | R16_DUPLICATE_BOOKING | 6868 | removed
+rooms | 6890 | R16_DUPLICATE_BOOKING | 6890 | removed
+rooms | 6961 | R16_DUPLICATE_BOOKING | 6961 | removed
+rooms | 6990 | R16_DUPLICATE_BOOKING | 6990 | removed

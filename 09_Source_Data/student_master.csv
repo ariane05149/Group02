@@ -1,0 +1,301 @@
+StudentID,Department,Level
+STU-2021-001,Computer Science,Graduate
+STU-2023-002,Engineering,Undergraduate
+STU-2022-003,Law,Undergraduate
+STU-2021-004,Education,Undergraduate
+STU-2021-005,Computer Science,Undergraduate
+STU-2022-006,Engineering,Graduate
+STU-2021-007,Education,Undergraduate
+STU-2024-008,Engineering,Undergraduate
+STU-2023-009,Computer Science,Undergraduate
+STU-2024-010,Business,Undergraduate
+STU-2022-011,Engineering,Undergraduate
+STU-2021-012,Computer Science,Undergraduate
+STU-2021-013,Business,Undergraduate
+STU-2023-014,Computer Science,Graduate
+STU-2024-015,Education,Undergraduate
+STU-2024-016,Computer Science,Graduate
+STU-2023-017,Law,Graduate
+STU-2023-018,Education,Undergraduate
+STU-2021-019,Computer Science,Graduate
+STU-2022-020,Business,Undergraduate
+STU-2022-021,Computer Science,Undergraduate
+STU-2023-022,Medicine,Graduate
+STU-2023-023,Engineering,Undergraduate
+STU-2023-024,Engineering,Graduate
+STU-2023-025,Law,Graduate
+STU-2021-026,Education,Graduate
+STU-2022-027,Education,Graduate
+STU-2022-028,Engineering,Undergraduate
+STU-2024-029,Business,Graduate
+STU-2022-030,Law,Undergraduate
+STU-2021-031,Engineering,Undergraduate
+STU-2023-032,Medicine,Undergraduate
+STU-2021-033,Engineering,Graduate
+STU-2023-034,Engineering,Graduate
+STU-2024-035,Medicine,Graduate
+STU-2024-036,Engineering,Undergraduate
+STU-2022-037,Engineering,Graduate
+STU-2023-038,Law,Graduate
+STU-2024-039,Education,Undergraduate
+STU-2023-040,Engineering,Undergraduate
+STU-2024-041,Computer Science,Undergraduate
+STU-2021-042,Engineering,Graduate
+STU-2022-043,Law,Undergraduate
+STU-2021-044,Medicine,Undergraduate
+STU-2024-045,Education,Undergraduate
+STU-2021-046,Law,Graduate
+STU-2021-047,Law,Graduate
+STU-2023-048,Law,Undergraduate
+STU-2021-049,Business,Undergraduate
+STU-2022-050,Medicine,Undergraduate
+STU-2023-051,Education,Undergraduate
+STU-2021-052,Law,Undergraduate
+STU-2022-053,Engineering,Undergraduate
+STU-2022-054,Education,Graduate
+STU-2021-055,Education,Undergraduate
+STU-2024-056,Computer Science,Undergraduate
+STU-2023-057,Business,Undergraduate
+STU-2021-058,Engineering,Graduate
+STU-2021-059,Computer Science,Graduate
+STU-2024-060,Computer Science,Graduate
+STU-2022-061,Engineering,Graduate
+STU-2024-062,Education,Undergraduate
+STU-2023-063,Education,Graduate
+STU-2024-064,Engineering,Graduate
+STU-2022-065,Law,Undergraduate
+STU-2024-066,Law,Graduate
+STU-2023-067,Medicine,Graduate
+STU-2024-068,Computer Science,Undergraduate
+STU-2022-069,Computer Science,Undergraduate
+STU-2021-070,Education,Graduate
+STU-2022-071,Education,Undergraduate
+STU-2021-072,Computer Science,Graduate
+STU-2021-073,Engineering,Undergraduate
+STU-2021-074,Business,Undergraduate
+STU-2022-075,Business,Graduate
+STU-2024-076,Engineering,Graduate
+STU-2022-077,Law,Graduate
+STU-2024-078,Engineering,Undergraduate
+STU-2024-079,Engineering,Undergraduate
+STU-2021-080,Law,Undergraduate
+STU-2023-081,Medicine,Undergraduate
+STU-2024-082,Law,Undergraduate
+STU-2021-083,Computer Science,Undergraduate
+STU-2023-084,Computer Science,Undergraduate
+STU-2022-085,Engineering,Graduate
+STU-2024-086,Engineering,Undergraduate
+STU-2022-087,Business,Undergraduate
+STU-2022-088,Computer Science,Undergraduate
+STU-2021-089,Computer Science,Graduate
+STU-2021-090,Computer Science,Undergraduate
+STU-2022-091,Medicine,Undergraduate
+STU-2024-092,Engineering,Undergraduate
+STU-2021-093,Engineering,Undergraduate
+STU-2021-094,Medicine,Undergraduate
+STU-2024-095,Business,Undergraduate
+STU-2024-096,Engineering,Undergraduate
+STU-2023-097,Engineering,Undergraduate
+STU-2021-098,Law,Undergraduate
+STU-2021-099,Computer Science,Graduate
+STU-2024-100,Education,Graduate
+STU-2022-101,Computer Science,Graduate
+STU-2021-102,Engineering,Undergraduate
+STU-2021-103,Law,Undergraduate
+STU-2024-104,Computer Science,Graduate
+STU-2022-105,Education,Graduate
+STU-2021-106,Education,Undergraduate
+STU-2024-107,Law,Graduate
+STU-2023-108,Business,Undergraduate
+STU-2023-109,Engineering,Undergraduate
+STU-2024-110,Engineering,Graduate
+STU-2023-111,Medicine,Undergraduate
+STU-2021-112,Computer Science,Undergraduate
+STU-2021-113,Computer Science,Graduate
+STU-2022-114,Education,Undergraduate
+STU-2022-115,Business,Undergraduate
+STU-2022-116,Business,Undergraduate
+STU-2022-117,Medicine,Graduate
+STU-2023-118,Education,Graduate
+STU-2021-119,Law,Graduate
+STU-2023-120,Law,Undergraduate
+STU-2022-121,Business,Undergraduate
+STU-2021-122,Law,Graduate
+STU-2022-123,Business,Undergraduate
+STU-2022-124,Law,Undergraduate
+STU-2022-125,Law,Graduate
+STU-2023-126,Education,Undergraduate
+STU-2023-127,Computer Science,Undergraduate
+STU-2024-128,Business,Undergraduate
+STU-2021-129,Business,Undergraduate
+STU-2023-130,Engineering,Graduate
+STU-2024-131,Education,Graduate
+STU-2024-132,Education,Undergraduate
+STU-2021-133,Computer Science,Graduate
+STU-2022-134,Education,Undergraduate
+STU-2023-135,Education,Graduate
+STU-2022-136,Medicine,Undergraduate
+STU-2021-137,Business,Undergraduate
+STU-2021-138,Business,Undergraduate
+STU-2022-139,Law,Undergraduate
+STU-2023-140,Education,Undergraduate
+STU-2022-141,Engineering,Undergraduate
+STU-2022-142,Medicine,Undergraduate
+STU-2022-143,Law,Undergraduate
+STU-2024-144,Law,Graduate
+STU-2022-145,Business,Undergraduate
+STU-2021-146,Medicine,Undergraduate
+STU-2024-147,Engineering,Undergraduate
+STU-2024-148,Business,Undergraduate
+STU-2022-149,Engineering,Undergraduate
+STU-2022-150,Medicine,Undergraduate
+STU-2023-151,Computer Science,Undergraduate
+STU-2023-152,Law,Graduate
+STU-2024-153,Law,Graduate
+STU-2023-154,Computer Science,Undergraduate
+STU-2023-155,Engineering,Graduate
+STU-2023-156,Computer Science,Undergraduate
+STU-2024-157,Business,Graduate
+STU-2023-158,Medicine,Graduate
+STU-2021-159,Medicine,Graduate
+STU-2022-160,Business,Undergraduate
+STU-2024-161,Computer Science,Graduate
+STU-2022-162,Business,Undergraduate
+STU-2021-163,Law,Undergraduate
+STU-2023-164,Law,Undergraduate
+STU-2023-165,Education,Undergraduate
+STU-2024-166,Business,Undergraduate
+STU-2023-167,Education,Undergraduate
+STU-2022-168,Medicine,Graduate
+STU-2024-169,Law,Graduate
+STU-2022-170,Education,Graduate
+STU-2023-171,Medicine,Graduate
+STU-2021-172,Business,Undergraduate
+STU-2022-173,Medicine,Graduate
+STU-2023-174,Medicine,Undergraduate
+STU-2024-175,Law,Undergraduate
+STU-2024-176,Law,Undergraduate
+STU-2021-177,Business,Graduate
+STU-2023-178,Computer Science,Undergraduate
+STU-2023-179,Engineering,Undergraduate
+STU-2022-180,Computer Science,Undergraduate
+STU-2022-181,Medicine,Graduate
+STU-2021-182,Medicine,Undergraduate
+STU-2022-183,Law,Graduate
+STU-2024-184,Medicine,Undergraduate
+STU-2022-185,Engineering,Graduate
+STU-2021-186,Computer Science,Undergraduate
+STU-2022-187,Engineering,Graduate
+STU-2024-188,Computer Science,Graduate
+STU-2022-189,Computer Science,Undergraduate
+STU-2022-190,Medicine,Graduate
+STU-2023-191,Medicine,Graduate
+STU-2024-192,Education,Undergraduate
+STU-2022-193,Law,Undergraduate
+STU-2024-194,Business,Undergraduate
+STU-2023-195,Education,Undergraduate
+STU-2022-196,Business,Undergraduate
+STU-2021-197,Law,Undergraduate
+STU-2022-198,Business,Undergraduate
+STU-2023-199,Education,Undergraduate
+STU-2022-200,Engineering,Undergraduate
+STU-2024-201,Law,Undergraduate
+STU-2022-202,Computer Science,Undergraduate
+STU-2024-203,Business,Graduate
+STU-2024-204,Medicine,Undergraduate
+STU-2022-205,Medicine,Undergraduate
+STU-2021-206,Education,Undergraduate
+STU-2024-207,Computer Science,Undergraduate
+STU-2023-208,Medicine,Undergraduate
+STU-2022-209,Medicine,Undergraduate
+STU-2023-210,Medicine,Undergraduate
+STU-2021-211,Medicine,Undergraduate
+STU-2024-212,Law,Undergraduate
+STU-2024-213,Engineering,Graduate
+STU-2021-214,Medicine,Graduate
+STU-2021-215,Computer Science,Graduate
+STU-2024-216,Engineering,Undergraduate
+STU-2022-217,Computer Science,Undergraduate
+STU-2024-218,Business,Undergraduate
+STU-2024-219,Business,Undergraduate
+STU-2024-220,Business,Undergraduate
+STU-2023-221,Computer Science,Undergraduate
+STU-2021-222,Law,Graduate
+STU-2021-223,Business,Undergraduate
+STU-2021-224,Law,Undergraduate
+STU-2021-225,Engineering,Undergraduate
+STU-2021-226,Education,Undergraduate
+STU-2022-227,Engineering,Undergraduate
+STU-2021-228,Education,Undergraduate
+STU-2024-229,Law,Undergraduate
+STU-2023-230,Engineering,Graduate
+STU-2021-231,Engineering,Undergraduate
+STU-2021-232,Education,Undergraduate
+STU-2023-233,Education,Graduate
+STU-2024-234,Medicine,Graduate
+STU-2022-235,Computer Science,Graduate
+STU-2022-236,Computer Science,Graduate
+STU-2023-237,Law,Graduate
+STU-2021-238,Education,Undergraduate
+STU-2023-239,Education,Undergraduate
+STU-2023-240,Computer Science,Graduate
+STU-2023-241,Computer Science,Undergraduate
+STU-2024-242,Computer Science,Undergraduate
+STU-2023-243,Law,Undergraduate
+STU-2022-244,Medicine,Undergraduate
+STU-2023-245,Education,Graduate
+STU-2024-246,Medicine,Undergraduate
+STU-2023-247,Business,Undergraduate
+STU-2021-248,Business,Undergraduate
+STU-2022-249,Medicine,Graduate
+STU-2024-250,Business,Undergraduate
+STU-2024-251,Business,Undergraduate
+STU-2024-252,Engineering,Undergraduate
+STU-2023-253,Business,Undergraduate
+STU-2023-254,Education,Undergraduate
+STU-2022-255,Computer Science,Undergraduate
+STU-2024-256,Medicine,Graduate
+STU-2022-257,Law,Undergraduate
+STU-2024-258,Medicine,Undergraduate
+STU-2021-259,Business,Undergraduate
+STU-2024-260,Law,Undergraduate
+STU-2023-261,Law,Graduate
+STU-2023-262,Medicine,Graduate
+STU-2023-263,Medicine,Graduate
+STU-2023-264,Business,Graduate
+STU-2024-265,Business,Undergraduate
+STU-2023-266,Engineering,Undergraduate
+STU-2022-267,Business,Undergraduate
+STU-2022-268,Engineering,Undergraduate
+STU-2024-269,Business,Graduate
+STU-2023-270,Computer Science,Undergraduate
+STU-2023-271,Engineering,Undergraduate
+STU-2022-272,Business,Undergraduate
+STU-2022-273,Business,Undergraduate
+STU-2021-274,Education,Undergraduate
+STU-2022-275,Law,Undergraduate
+STU-2021-276,Computer Science,Graduate
+STU-2023-277,Medicine,Undergraduate
+STU-2024-278,Business,Undergraduate
+STU-2021-279,Business,Undergraduate
+STU-2021-280,Computer Science,Undergraduate
+STU-2024-281,Computer Science,Graduate
+STU-2021-282,Engineering,Undergraduate
+STU-2023-283,Computer Science,Undergraduate
+STU-2021-284,Education,Undergraduate
+STU-2022-285,Education,Undergraduate
+STU-2024-286,Medicine,Undergraduate
+STU-2024-287,Business,Graduate
+STU-2021-288,Education,Graduate
+STU-2021-289,Engineering,Graduate
+STU-2022-290,Business,Graduate
+STU-2021-291,Engineering,Undergraduate
+STU-2022-292,Education,Undergraduate
+STU-2022-293,Computer Science,Undergraduate
+STU-2024-294,Law,Graduate
+STU-2024-295,Business,Undergraduate
+STU-2022-296,Business,Graduate
+STU-2023-297,Law,Undergraduate
+STU-2021-298,Law,Undergraduate
+STU-2023-299,Law,Graduate
+STU-2022-300,Medicine,Undergraduate

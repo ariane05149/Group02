@@ -1,0 +1,30 @@
+Security test results - 2026-12-11 12:30
+
+PASS  Admin can read raw staging data
+      3070 raw rows visible
+PASS  Admin can see REAL student IDs
+      sees STU-2021-001
+PASS  Analyst can read all fact data
+      3000 loans visible
+PASS  Analyst sees MASKED student IDs in the secure view
+      sees STU-****-039
+PASS  Analyst can read the masked ID column
+      sees UNKNOWN
+PASS  Analyst CANNOT read real student IDs
+      blocked by the database (error 1143)
+PASS  Analyst CANNOT write data
+      blocked by the database (error 1142)
+PASS  Analyst CANNOT read raw staging data
+      blocked by the database (error 1142)
+PASS  Engineering head sees ONLY Engineering loans
+      departments visible: ['Engineering']
+PASS  Engineering head sees ALL (and only) Engineering rows
+      admin counts 521, the head sees 521
+PASS  Engineering head CANNOT read the base fact table
+      blocked by the database (error 1142)
+PASS  Business head sees ONLY Business loans
+      departments visible: ['Business']
+PASS  Business head sees ONLY Business downloads
+      departments visible: ['Business']
+
+13 of 13 tests passed

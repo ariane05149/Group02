@@ -1,0 +1,2501 @@
+download_date,user_type,resource_type,resource_title,department,download_count,duration_minutes,is_duration_missing
+2024-02-23,Staff,E-book,Resource-020,Engineering,23,90,0
+2023-05-19,Student,Journal,Resource-035,Medicine,8,90,0
+2023-12-06,Graduate Student,E-book,Resource-022,Computer Science,40,,1
+2024-11-29,Staff,Article,Resource-012,Medicine,5,120,0
+2023-11-05,Staff,E-book,Resource-034,Law,150,10,0
+2023-10-22,Student,Journal,Resource-013,Computer Science,1200,90,0
+2024-06-08,Graduate Student,E-book,Resource-002,Law,12,,1
+2023-05-25,Graduate Student,E-book,Resource-040,Education,40,60,0
+2023-08-02,Graduate Student,E-book,Resource-010,Education,1,120,0
+2024-05-16,Student,E-book,Resource-025,Medicine,40,60,0
+2024-02-29,Student,Journal,Resource-014,Engineering,3,,1
+2023-11-08,Graduate Student,Journal,Resource-033,Education,8,,1
+2024-01-22,Student,Article,Resource-010,Education,5,,1
+2023-08-16,Staff,Article,Resource-004,Computer Science,12,60,0
+2023-08-14,Graduate Student,E-book,Resource-030,Business,2,45,0
+2024-03-14,Student,Journal,Resource-029,Medicine,3,20,0
+2024-12-14,Staff,Journal,Resource-017,Education,1,90,0
+2024-01-19,Graduate Student,Journal,Resource-022,Business,1200,20,0
+2024-08-24,Staff,E-book,Resource-002,Law,12,60,0
+2024-05-02,Graduate Student,E-book,Resource-017,Medicine,23,90,0
+2023-01-24,Graduate Student,Journal,Resource-029,Computer Science,40,45,0
+2023-07-24,Graduate Student,Journal,Resource-014,Business,8,,1
+2023-03-02,Student,Journal,Resource-018,Law,1200,120,0
+2023-02-04,Faculty,E-book,Resource-016,Law,23,45,0
+2023-10-25,Student,Article,Resource-028,Business,8,90,0
+2023-09-09,Student,Journal,Resource-028,Law,12,20,0
+2024-10-08,Staff,E-book,Resource-037,Business,1,10,0
+2023-03-13,Graduate Student,Article,Resource-024,Education,1,45,0
+2023-03-21,Faculty,Journal,Resource-026,Education,2,90,0
+2023-03-24,Faculty,E-book,Resource-029,Business,2,120,0
+2024-02-16,Graduate Student,Journal,Resource-029,Law,23,,1
+2023-04-06,Faculty,Journal,Resource-001,Medicine,150,120,0
+2024-04-17,Student,Article,Resource-040,Education,1200,60,0
+2024-01-17,Faculty,E-book,Resource-002,Education,3,45,0
+2024-10-19,Student,E-book,Resource-001,Engineering,1200,120,0
+2024-08-11,Graduate Student,E-book,Resource-031,Computer Science,3,45,0
+2024-09-30,Graduate Student,E-book,Resource-023,Computer Science,150,20,0
+2023-08-10,Graduate Student,Journal,Resource-020,Computer Science,2,60,0
+2023-09-07,Staff,Article,Resource-033,Business,5,10,0
+2023-06-21,Student,E-book,Resource-021,Engineering,8,45,0
+2023-10-16,Graduate Student,Article,Resource-011,Law,2,,1
+2023-08-20,Student,Journal,Resource-027,Business,150,20,0
+2023-11-14,Student,E-book,Resource-024,Engineering,40,10,0
+2024-06-01,Faculty,E-book,Resource-013,Business,5,,1
+2024-03-04,Student,Journal,Resource-034,Business,12,10,0
+2024-10-15,Faculty,E-book,Resource-022,Education,3,60,0
+2024-09-26,Student,Article,Resource-005,Business,1,90,0
+2024-07-21,Staff,Journal,Resource-023,Computer Science,23,90,0
+2023-08-09,Faculty,E-book,Resource-020,Computer Science,150,,1
+2024-07-14,Student,E-book,Resource-025,Education,1,20,0
+2023-09-23,Student,E-book,Resource-039,Business,3,20,0
+2024-08-11,Graduate Student,Journal,Resource-007,Computer Science,40,20,0
+2023-03-06,Graduate Student,E-book,Resource-006,Engineering,150,60,0
+2024-02-16,Graduate Student,Article,Resource-023,Computer Science,2,,1
+2023-07-20,Student,E-book,Resource-004,Engineering,1,45,0
+2023-10-31,Student,Article,Resource-007,Computer Science,1,90,0
+2024-09-23,Student,E-book,Resource-021,Business,23,90,0
+2024-02-21,Graduate Student,E-book,Resource-008,Business,23,,1
+2024-09-03,Graduate Student,E-book,Resource-010,Education,1200,90,0
+2024-03-02,Graduate Student,E-book,Resource-002,Law,8,90,0
+2023-04-18,Faculty,E-book,Resource-002,Law,23,60,0
+2024-12-20,Graduate Student,E-book,Resource-008,Law,150,20,0
+2024-07-02,Student,Article,Resource-006,Engineering,3,90,0
+2023-12-31,Graduate Student,Journal,Resource-037,Medicine,23,,1
+2023-05-30,Staff,Journal,Resource-006,Business,1,120,0
+2023-01-12,Graduate Student,Article,Resource-023,Law,12,20,0
+2023-05-13,Student,E-book,Resource-011,Computer Science,3,60,0
+2023-02-01,Graduate Student,E-book,Resource-036,Medicine,1,120,0
+2024-09-22,Faculty,Journal,Resource-008,Engineering,40,45,0
+2024-09-16,Student,Article,Resource-003,Business,12,,1
+2024-11-24,Student,E-book,Resource-034,Computer Science,150,120,0
+2023-01-17,Student,E-book,Resource-012,Education,23,,1
+2023-01-14,Graduate Student,Journal,Resource-026,Medicine,23,45,0
+2023-02-12,Student,Journal,Resource-033,Education,1200,120,0
+2024-03-22,Student,E-book,Resource-025,Engineering,23,45,0
+2024-10-04,Faculty,Journal,Resource-032,Engineering,12,20,0
+2024-01-26,Graduate Student,E-book,Resource-005,Education,12,90,0
+2024-02-03,Graduate Student,Journal,Resource-002,Engineering,1,20,0
+2023-04-11,Staff,Journal,Resource-018,Business,5,10,0
+2023-03-23,Student,E-book,Resource-008,Computer Science,1200,,1
+2024-06-17,Faculty,E-book,Resource-037,Engineering,1200,120,0
+2023-11-12,Staff,Journal,Resource-004,Business,2,10,0
+2023-08-27,Faculty,E-book,Resource-006,Engineering,8,90,0
+2024-04-30,Student,E-book,Resource-009,Business,5,90,0
+2024-05-20,Graduate Student,Journal,Resource-026,Education,1,45,0
+2024-06-25,Student,Article,Resource-010,Medicine,23,45,0
+2024-01-12,Student,Article,Resource-035,Education,150,20,0
+2023-04-24,Graduate Student,E-book,Resource-003,Engineering,150,,1
+2024-06-06,Graduate Student,Article,Resource-028,Law,150,90,0
+2024-02-24,Graduate Student,E-book,Resource-036,Medicine,40,90,0
+2024-05-06,Graduate Student,Journal,Resource-031,Business,8,90,0
+2023-05-31,Student,E-book,Resource-031,Law,2,,1
+2023-12-19,Student,Journal,Resource-032,Education,12,20,0
+2024-07-04,Student,Article,Resource-019,Law,40,10,0
+2024-01-31,Graduate Student,Article,Resource-008,Computer Science,3,45,0
+2024-03-10,Staff,E-book,Resource-021,Education,8,45,0
+2024-01-02,Staff,Journal,Resource-034,Education,23,10,0
+2024-03-13,Faculty,E-book,Resource-023,Computer Science,5,10,0
+2023-03-04,Student,Article,Resource-021,Computer Science,2,20,0
+2024-10-29,Student,E-book,Resource-034,Business,3,,1
+2024-07-08,Student,Journal,Resource-025,Education,5,120,0
+2024-07-20,Staff,Article,Resource-004,Business,1,90,0
+2024-10-10,Graduate Student,E-book,Resource-013,Computer Science,150,45,0
+2024-07-20,Graduate Student,E-book,Resource-029,Business,1,,1
+2024-01-19,Student,E-book,Resource-021,Medicine,150,120,0
+2023-10-07,Faculty,E-book,Resource-026,Engineering,23,45,0
+2024-09-21,Graduate Student,Journal,Resource-009,Law,23,45,0
+2023-05-20,Staff,Article,Resource-020,Engineering,1,120,0
+2023-04-20,Staff,Article,Resource-010,Medicine,1200,45,0
+2023-02-13,Student,Article,Resource-014,Business,3,45,0
+2023-01-21,Student,E-book,Resource-011,Education,40,45,0
+2023-07-06,Staff,Journal,Resource-033,Business,23,90,0
+2023-10-23,Faculty,E-book,Resource-031,Education,23,,1
+2023-03-26,Student,Journal,Resource-031,Education,1200,90,0
+2024-01-15,Student,E-book,Resource-020,Law,2,,1
+2023-11-11,Staff,E-book,Resource-040,Computer Science,1200,120,0
+2024-06-16,Student,Journal,Resource-031,Business,5,120,0
+2024-03-26,Faculty,E-book,Resource-031,Business,40,60,0
+2024-01-06,Student,Article,Resource-014,Business,12,90,0
+2023-08-16,Student,E-book,Resource-027,Medicine,23,120,0
+2023-05-25,Graduate Student,E-book,Resource-032,Education,1,45,0
+2024-12-11,Student,E-book,Resource-038,Business,5,10,0
+2024-04-22,Student,E-book,Resource-022,Computer Science,2,120,0
+2024-04-18,Graduate Student,E-book,Resource-005,Education,40,45,0
+2023-09-26,Graduate Student,Journal,Resource-033,Business,150,20,0
+2024-02-15,Graduate Student,Article,Resource-032,Business,8,,1
+2023-04-08,Staff,E-book,Resource-040,Business,23,120,0
+2023-06-05,Graduate Student,E-book,Resource-036,Business,5,90,0
+2024-11-21,Faculty,E-book,Resource-032,Law,1200,60,0
+2024-05-28,Student,Journal,Resource-017,Computer Science,2,60,0
+2023-07-18,Student,Article,Resource-020,Engineering,23,,1
+2023-01-02,Graduate Student,Journal,Resource-038,Computer Science,8,,1
+2024-10-10,Faculty,Journal,Resource-016,Law,2,60,0
+2023-05-08,Graduate Student,E-book,Resource-034,Education,150,45,0
+2023-08-10,Graduate Student,Journal,Resource-003,Law,40,45,0
+2024-04-17,Student,E-book,Resource-005,Medicine,1,,1
+2023-12-23,Staff,Article,Resource-003,Computer Science,1200,10,0
+2024-04-16,Faculty,Journal,Resource-039,Medicine,1200,10,0
+2024-06-25,Student,E-book,Resource-008,Medicine,12,10,0
+2024-08-15,Staff,Journal,Resource-016,Medicine,5,90,0
+2023-07-22,Student,E-book,Resource-034,Business,23,20,0
+2023-02-16,Student,Journal,Resource-035,Engineering,40,,1
+2023-10-04,Graduate Student,E-book,Resource-013,Business,2,20,0
+2023-03-18,Staff,E-book,Resource-011,Education,8,,1
+2024-10-12,Staff,Article,Resource-015,Medicine,8,20,0
+2024-05-06,Graduate Student,Journal,Resource-002,Law,1200,10,0
+2024-12-21,Student,E-book,Resource-024,Law,1,60,0
+2024-03-23,Graduate Student,E-book,Resource-033,Medicine,12,20,0
+2023-12-17,Student,Article,Resource-031,Medicine,3,120,0
+2024-12-25,Graduate Student,Journal,Resource-025,Education,2,,1
+2024-08-20,Student,E-book,Resource-013,Engineering,2,,1
+2023-03-19,Graduate Student,E-book,Resource-025,Business,8,20,0
+2023-04-21,Graduate Student,E-book,Resource-040,Engineering,1200,90,0
+2024-02-08,Student,E-book,Resource-025,Law,12,45,0
+2024-12-17,Graduate Student,E-book,Resource-018,Law,5,,1
+2023-03-20,Student,Article,Resource-022,Education,2,120,0
+2023-08-07,Student,Article,Resource-022,Education,23,20,0
+2023-03-01,Faculty,E-book,Resource-038,Law,5,120,0
+2024-03-31,Graduate Student,E-book,Resource-032,Education,23,10,0
+2023-09-24,Student,E-book,Resource-034,Computer Science,23,20,0
+2023-07-23,Student,E-book,Resource-029,Computer Science,5,10,0
+2024-07-08,Student,Journal,Resource-031,Engineering,5,10,0
+2023-10-26,Faculty,E-book,Resource-027,Law,40,10,0
+2024-11-11,Graduate Student,Journal,Resource-025,Engineering,40,90,0
+2024-09-10,Student,Journal,Resource-005,Medicine,12,,1
+2023-07-09,Faculty,Journal,Resource-034,Business,2,10,0
+2024-07-28,Staff,Journal,Resource-015,Education,1,10,0
+2023-08-20,Graduate Student,Journal,Resource-017,Law,3,45,0
+2024-03-15,Student,Journal,Resource-003,Education,40,90,0
+2024-12-02,Graduate Student,E-book,Resource-037,Medicine,5,10,0
+2024-08-01,Student,E-book,Resource-008,Business,40,20,0
+2024-11-30,Student,E-book,Resource-036,Computer Science,1,,1
+2023-07-12,Staff,Journal,Resource-001,Education,23,20,0
+2023-10-11,Student,E-book,Resource-039,Business,3,,1
+2024-10-14,Staff,E-book,Resource-009,Engineering,23,45,0
+2023-04-26,Student,Journal,Resource-030,Education,23,10,0
+2023-10-10,Student,E-book,Resource-024,Education,150,,1
+2023-08-25,Graduate Student,Journal,Resource-006,Law,150,20,0
+2024-02-23,Staff,E-book,Resource-022,Computer Science,12,45,0
+2024-01-22,Student,E-book,Resource-006,Computer Science,1200,45,0
+2023-02-18,Student,E-book,Resource-006,Education,2,,1
+2023-12-05,Student,Journal,Resource-037,Education,12,120,0
+2023-01-13,Student,Journal,Resource-032,Medicine,5,90,0
+2024-05-12,Staff,Journal,Resource-029,Business,1,,1
+2024-08-09,Student,Journal,Resource-001,Business,8,,1
+2023-04-06,Student,Journal,Resource-038,Law,23,20,0
+2023-08-02,Student,Journal,Resource-030,Business,5,90,0
+2024-04-13,Student,Journal,Resource-018,Computer Science,40,60,0
+2023-11-14,Faculty,Article,Resource-030,Law,12,120,0
+2024-10-12,Graduate Student,E-book,Resource-003,Medicine,5,120,0
+2023-08-20,Graduate Student,Article,Resource-029,Law,3,60,0
+2024-05-26,Graduate Student,E-book,Resource-020,Computer Science,8,45,0
+2024-06-30,Student,E-book,Resource-008,Medicine,1,120,0
+2023-12-19,Graduate Student,E-book,Resource-011,Business,23,,1
+2023-02-22,Graduate Student,Journal,Resource-020,Business,40,90,0
+2024-02-28,Staff,Journal,Resource-031,Computer Science,2,,1
+2023-11-11,Graduate Student,Journal,Resource-022,Law,40,120,0
+2023-06-03,Student,Journal,Resource-037,Engineering,150,60,0
+2023-10-31,Graduate Student,E-book,Resource-038,Computer Science,150,120,0
+2024-09-15,Faculty,E-book,Resource-027,Medicine,150,120,0
+2024-03-20,Student,Article,Resource-027,Education,23,120,0
+2023-08-12,Graduate Student,Journal,Resource-031,Medicine,150,,1
+2024-10-01,Faculty,E-book,Resource-030,Medicine,40,60,0
+2024-10-31,Staff,E-book,Resource-032,Engineering,5,60,0
+2024-08-26,Student,E-book,Resource-004,Computer Science,3,60,0
+2023-09-02,Faculty,Journal,Resource-012,Education,12,,1
+2024-11-07,Graduate Student,E-book,Resource-011,Engineering,1,120,0
+2023-07-17,Student,Journal,Resource-038,Engineering,5,,1
+2023-09-16,Student,Journal,Resource-037,Law,8,60,0
+2024-12-25,Faculty,E-book,Resource-009,Medicine,5,10,0
+2023-12-16,Graduate Student,E-book,Resource-039,Business,40,60,0
+2023-04-03,Student,E-book,Resource-003,Medicine,3,20,0
+2023-09-29,Graduate Student,Journal,Resource-031,Business,8,90,0
+2023-09-09,Student,Journal,Resource-001,Education,2,,1
+2023-06-20,Faculty,E-book,Resource-021,Engineering,12,45,0
+2024-03-30,Graduate Student,E-book,Resource-002,Engineering,23,45,0
+2024-07-24,Faculty,Journal,Resource-002,Medicine,23,120,0
+2023-02-13,Student,E-book,Resource-005,Engineering,5,20,0
+2023-02-05,Faculty,Journal,Resource-027,Business,2,120,0
+2024-08-29,Faculty,Journal,Resource-011,Education,1200,60,0
+2024-05-23,Graduate Student,E-book,Resource-020,Computer Science,5,120,0
+2024-02-23,Student,Journal,Resource-026,Medicine,3,10,0
+2023-11-04,Graduate Student,E-book,Resource-035,Engineering,2,20,0
+2024-04-27,Student,E-book,Resource-012,Computer Science,1,,1
+2023-11-16,Student,Article,Resource-011,Computer Science,12,20,0
+2023-03-26,Student,Journal,Resource-018,Business,40,45,0
+2024-09-26,Student,E-book,Resource-026,Computer Science,3,120,0
+2023-05-15,Graduate Student,E-book,Resource-023,Computer Science,40,120,0
+2024-02-20,Graduate Student,Article,Resource-026,Engineering,1200,10,0
+2024-05-07,Student,Journal,Resource-013,Business,150,45,0
+2023-01-14,Student,Article,Resource-036,Engineering,1200,60,0
+2024-02-12,Student,E-book,Resource-017,Medicine,150,10,0
+2024-04-01,Student,E-book,Resource-035,Medicine,1200,,1
+2024-05-27,Student,E-book,Resource-003,Computer Science,2,60,0
+2024-08-02,Student,E-book,Resource-040,Law,23,60,0
+2023-12-25,Graduate Student,Journal,Resource-010,Computer Science,2,10,0
+2023-05-10,Faculty,Journal,Resource-001,Engineering,5,,1
+2024-08-12,Faculty,E-book,Resource-038,Business,5,90,0
+2023-12-18,Graduate Student,E-book,Resource-005,Business,150,120,0
+2023-08-05,Student,E-book,Resource-030,Education,1200,,1
+2024-04-15,Student,E-book,Resource-036,Business,8,10,0
+2023-09-01,Student,Journal,Resource-035,Education,1200,45,0
+2024-12-10,Faculty,Journal,Resource-029,Law,2,,1
+2024-10-23,Student,E-book,Resource-020,Medicine,23,60,0
+2024-10-12,Graduate Student,E-book,Resource-040,Business,8,,1
+2024-06-15,Graduate Student,Journal,Resource-008,Medicine,40,,1
+2024-02-20,Graduate Student,Article,Resource-003,Education,8,,1
+2024-09-20,Student,E-book,Resource-019,Education,1200,45,0
+2023-10-28,Student,E-book,Resource-004,Computer Science,40,60,0
+2023-01-10,Staff,Journal,Resource-009,Engineering,1200,60,0
+2023-06-21,Student,E-book,Resource-017,Engineering,23,120,0
+2023-02-03,Student,Journal,Resource-006,Engineering,5,90,0
+2024-10-06,Student,Journal,Resource-016,Business,1,120,0
+2024-12-28,Staff,E-book,Resource-005,Engineering,2,20,0
+2024-05-18,Student,E-book,Resource-034,Computer Science,12,10,0
+2023-05-09,Faculty,Journal,Resource-018,Business,1200,,1
+2023-11-10,Student,E-book,Resource-021,Education,3,,1
+2024-03-03,Graduate Student,E-book,Resource-023,Medicine,23,60,0
+2024-09-01,Graduate Student,E-book,Resource-020,Medicine,1,20,0
+2023-08-30,Student,E-book,Resource-039,Law,23,10,0
+2023-01-17,Graduate Student,Journal,Resource-027,Medicine,1200,10,0
+2024-10-22,Staff,E-book,Resource-021,Education,8,60,0
+2023-09-24,Student,E-book,Resource-008,Engineering,1,45,0
+2024-09-26,Student,E-book,Resource-028,Law,40,120,0
+2024-01-08,Student,E-book,Resource-015,Education,8,20,0
+2024-08-11,Graduate Student,E-book,Resource-038,Business,23,45,0
+2024-12-06,Faculty,Article,Resource-015,Medicine,12,,1
+2024-04-12,Student,E-book,Resource-016,Education,5,,1
+2024-05-07,Graduate Student,Article,Resource-014,Law,5,20,0
+2023-07-05,Student,E-book,Resource-031,Engineering,5,10,0
+2023-01-23,Student,E-book,Resource-016,Medicine,1200,,1
+2023-12-22,Student,E-book,Resource-016,Medicine,1,10,0
+2023-12-01,Student,E-book,Resource-023,Law,2,60,0
+2024-07-01,Graduate Student,Article,Resource-004,Education,40,,1
+2023-06-05,Graduate Student,E-book,Resource-026,Law,3,120,0
+2023-03-14,Graduate Student,E-book,Resource-006,Business,2,20,0
+2023-11-25,Graduate Student,Journal,Resource-005,Medicine,5,10,0
+2023-09-13,Student,E-book,Resource-020,Law,12,45,0
+2023-09-18,Graduate Student,Article,Resource-032,Computer Science,2,60,0
+2024-01-02,Graduate Student,E-book,Resource-012,Medicine,40,60,0
+2023-10-12,Student,Article,Resource-027,Medicine,23,,1
+2023-03-18,Student,E-book,Resource-009,Medicine,150,120,0
+2023-01-01,Student,E-book,Resource-010,Business,40,10,0
+2023-11-18,Student,Journal,Resource-039,Law,1200,45,0
+2024-04-16,Student,Journal,Resource-002,Engineering,2,120,0
+2024-08-30,Graduate Student,Journal,Resource-007,Computer Science,1,,1
+2023-08-10,Faculty,E-book,Resource-035,Education,1200,90,0
+2023-08-01,Student,Journal,Resource-016,Law,1,60,0
+2024-06-19,Student,Journal,Resource-023,Medicine,2,90,0
+2024-06-24,Graduate Student,Article,Resource-003,Computer Science,12,90,0
+2023-12-09,Staff,Journal,Resource-012,Engineering,23,90,0
+2023-01-13,Student,E-book,Resource-036,Medicine,40,120,0
+2024-11-20,Staff,E-book,Resource-023,Engineering,8,120,0
+2023-10-17,Student,Article,Resource-002,Law,1,20,0
+2023-08-16,Faculty,Journal,Resource-038,Medicine,1,90,0
+2023-04-16,Faculty,E-book,Resource-027,Education,8,45,0
+2023-03-23,Student,Journal,Resource-025,Education,8,45,0
+2024-06-11,Graduate Student,Journal,Resource-007,Education,23,10,0
+2024-03-11,Student,Journal,Resource-024,Business,8,10,0
+2023-08-01,Faculty,E-book,Resource-029,Computer Science,8,,1
+2024-08-25,Student,E-book,Resource-034,Computer Science,3,,1
+2024-03-14,Graduate Student,Journal,Resource-031,Engineering,12,20,0
+2023-09-05,Staff,Article,Resource-036,Medicine,1,10,0
+2023-04-21,Graduate Student,Journal,Resource-031,Business,1200,10,0
+2023-01-13,Student,E-book,Resource-024,Law,2,,1
+2023-12-12,Graduate Student,E-book,Resource-038,Computer Science,12,,1
+2024-06-03,Graduate Student,E-book,Resource-037,Education,1,90,0
+2024-02-16,Staff,E-book,Resource-020,Education,40,,1
+2023-04-10,Graduate Student,E-book,Resource-016,Engineering,23,,1
+2024-11-18,Student,E-book,Resource-015,Education,1,,1
+2023-06-11,Student,Article,Resource-018,Medicine,1200,10,0
+2024-03-24,Staff,Journal,Resource-010,Business,1200,45,0
+2024-12-10,Graduate Student,Journal,Resource-011,Education,5,90,0
+2023-12-11,Staff,E-book,Resource-001,Law,3,45,0
+2023-05-11,Graduate Student,E-book,Resource-024,Engineering,5,,1
+2024-04-24,Graduate Student,E-book,Resource-024,Engineering,40,10,0
+2023-09-26,Graduate Student,Journal,Resource-001,Engineering,2,120,0
+2023-03-13,Faculty,E-book,Resource-012,Law,23,10,0
+2024-08-16,Graduate Student,E-book,Resource-032,Business,3,90,0
+2024-08-20,Student,E-book,Resource-009,Medicine,150,20,0
+2024-02-05,Graduate Student,E-book,Resource-001,Business,1200,45,0
+2023-06-13,Faculty,Journal,Resource-026,Business,8,20,0
+2023-03-14,Student,E-book,Resource-024,Medicine,5,20,0
+2023-08-20,Student,Article,Resource-010,Education,2,10,0
+2024-11-26,Graduate Student,E-book,Resource-039,Business,23,10,0
+2024-11-16,Staff,E-book,Resource-033,Business,1200,10,0
+2023-04-15,Graduate Student,Journal,Resource-039,Business,1200,120,0
+2023-11-08,Graduate Student,E-book,Resource-019,Law,40,90,0
+2023-02-16,Student,E-book,Resource-034,Computer Science,5,45,0
+2023-04-24,Graduate Student,E-book,Resource-015,Computer Science,150,45,0
+2023-11-19,Student,E-book,Resource-020,Law,2,90,0
+2023-02-09,Student,E-book,Resource-004,Education,150,10,0
+2024-04-09,Faculty,E-book,Resource-005,Medicine,2,90,0
+2023-07-22,Graduate Student,E-book,Resource-031,Medicine,2,45,0
+2023-06-06,Graduate Student,E-book,Resource-030,Education,40,60,0
+2023-10-02,Graduate Student,E-book,Resource-040,Medicine,1,,1
+2023-01-04,Student,E-book,Resource-026,Computer Science,1200,,1
+2023-04-02,Student,E-book,Resource-025,Business,3,60,0
+2023-08-18,Student,E-book,Resource-036,Business,3,60,0
+2023-12-23,Student,Article,Resource-003,Engineering,40,60,0
+2023-01-28,Graduate Student,Journal,Resource-007,Business,150,120,0
+2023-11-26,Student,E-book,Resource-018,Business,5,60,0
+2023-10-25,Faculty,Journal,Resource-038,Business,150,90,0
+2024-06-04,Student,E-book,Resource-026,Computer Science,8,60,0
+2023-01-26,Student,E-book,Resource-029,Medicine,1,60,0
+2023-08-16,Student,E-book,Resource-003,Education,40,45,0
+2024-06-24,Staff,E-book,Resource-037,Computer Science,2,,1
+2023-02-23,Student,E-book,Resource-019,Engineering,1,10,0
+2023-03-30,Staff,E-book,Resource-015,Medicine,12,90,0
+2023-08-27,Staff,Article,Resource-022,Law,150,90,0
+2023-06-15,Graduate Student,Article,Resource-002,Medicine,5,10,0
+2023-08-28,Graduate Student,E-book,Resource-020,Computer Science,12,,1
+2024-01-29,Staff,Article,Resource-008,Law,23,20,0
+2024-09-20,Student,Journal,Resource-014,Engineering,40,60,0
+2024-03-13,Student,E-book,Resource-013,Law,3,60,0
+2024-07-27,Student,E-book,Resource-040,Business,12,60,0
+2024-05-05,Graduate Student,Article,Resource-006,Computer Science,23,120,0
+2023-10-08,Faculty,Journal,Resource-029,Medicine,1200,,1
+2024-03-16,Student,Journal,Resource-015,Law,1,90,0
+2024-04-18,Student,E-book,Resource-002,Medicine,1200,10,0
+2024-12-15,Graduate Student,E-book,Resource-026,Business,1200,,1
+2024-02-15,Faculty,Journal,Resource-001,Law,5,90,0
+2023-10-31,Faculty,Article,Resource-016,Engineering,12,10,0
+2024-11-08,Faculty,Journal,Resource-026,Law,3,10,0
+2024-08-20,Graduate Student,Article,Resource-004,Education,3,20,0
+2023-01-25,Student,Article,Resource-006,Computer Science,1200,10,0
+2024-11-14,Staff,E-book,Resource-027,Business,1,,1
+2024-08-22,Graduate Student,E-book,Resource-040,Business,40,,1
+2023-05-23,Student,Article,Resource-036,Computer Science,2,10,0
+2024-11-01,Staff,Journal,Resource-040,Law,5,45,0
+2024-11-27,Student,Article,Resource-014,Engineering,150,60,0
+2023-03-04,Staff,Article,Resource-030,Computer Science,8,90,0
+2024-10-05,Student,Journal,Resource-005,Business,23,45,0
+2023-05-10,Student,E-book,Resource-002,Education,2,90,0
+2023-08-07,Student,Journal,Resource-025,Business,2,60,0
+2024-10-15,Staff,E-book,Resource-008,Engineering,5,20,0
+2024-09-14,Student,Journal,Resource-038,Business,5,20,0
+2024-02-28,Student,E-book,Resource-037,Engineering,40,10,0
+2024-12-31,Graduate Student,Journal,Resource-010,Engineering,1200,45,0
+2024-04-10,Student,Journal,Resource-038,Education,2,,1
+2024-09-11,Graduate Student,E-book,Resource-040,Engineering,1200,20,0
+2023-09-21,Graduate Student,E-book,Resource-028,Business,8,90,0
+2024-06-03,Graduate Student,E-book,Resource-015,Computer Science,2,10,0
+2024-03-12,Faculty,E-book,Resource-021,Law,8,,1
+2024-05-26,Graduate Student,Article,Resource-023,Business,40,,1
+2024-10-17,Faculty,Journal,Resource-040,Medicine,23,20,0
+2023-06-25,Student,Article,Resource-018,Engineering,12,120,0
+2023-08-30,Student,Article,Resource-026,Medicine,40,,1
+2023-01-24,Faculty,E-book,Resource-005,Business,5,,1
+2023-06-29,Staff,Journal,Resource-015,Education,1200,90,0
+2024-04-11,Graduate Student,E-book,Resource-005,Education,1200,60,0
+2024-10-20,Student,E-book,Resource-005,Business,3,60,0
+2024-05-05,Student,Article,Resource-034,Computer Science,5,60,0
+2023-06-01,Graduate Student,Journal,Resource-007,Medicine,12,120,0
+2023-06-14,Graduate Student,E-book,Resource-014,Law,12,45,0
+2023-02-01,Student,E-book,Resource-033,Medicine,1,45,0
+2024-08-14,Student,Journal,Resource-030,Education,3,120,0
+2023-06-25,Student,Article,Resource-034,Medicine,2,,1
+2023-03-27,Staff,E-book,Resource-019,Law,3,20,0
+2023-12-24,Student,E-book,Resource-005,Medicine,3,,1
+2023-01-24,Graduate Student,Article,Resource-005,Medicine,150,90,0
+2024-11-29,Graduate Student,E-book,Resource-026,Medicine,3,120,0
+2023-03-09,Graduate Student,E-book,Resource-006,Business,3,120,0
+2023-01-19,Student,Journal,Resource-020,Education,12,10,0
+2024-07-04,Student,E-book,Resource-004,Medicine,8,20,0
+2023-08-03,Student,E-book,Resource-016,Medicine,23,,1
+2023-02-09,Student,Article,Resource-013,Engineering,3,90,0
+2024-11-30,Student,Journal,Resource-022,Business,3,120,0
+2024-08-11,Graduate Student,Journal,Resource-002,Engineering,2,90,0
+2024-03-01,Graduate Student,Journal,Resource-040,Medicine,23,,1
+2024-07-25,Student,E-book,Resource-001,Computer Science,40,45,0
+2024-01-18,Staff,E-book,Resource-028,Computer Science,8,10,0
+2023-09-28,Graduate Student,E-book,Resource-022,Education,1200,,1
+2023-01-29,Staff,Journal,Resource-020,Computer Science,2,120,0
+2024-08-17,Student,Journal,Resource-009,Education,23,20,0
+2023-04-09,Student,Journal,Resource-027,Computer Science,2,45,0
+2023-04-12,Student,E-book,Resource-024,Engineering,5,,1
+2024-12-15,Graduate Student,Journal,Resource-004,Law,5,20,0
+2024-05-30,Student,Journal,Resource-020,Medicine,150,,1
+2023-12-25,Graduate Student,Journal,Resource-026,Law,8,120,0
+2023-12-15,Student,E-book,Resource-022,Computer Science,5,10,0
+2023-11-29,Staff,Journal,Resource-035,Engineering,12,60,0
+2024-02-16,Graduate Student,Journal,Resource-038,Medicine,1,,1
+2023-09-01,Graduate Student,Journal,Resource-001,Education,1,45,0
+2024-08-30,Staff,E-book,Resource-020,Education,40,,1
+2023-07-02,Graduate Student,Article,Resource-019,Law,1200,,1
+2024-01-09,Graduate Student,E-book,Resource-037,Law,1200,,1
+2024-03-29,Graduate Student,E-book,Resource-007,Education,12,90,0
+2023-07-12,Student,Article,Resource-020,Engineering,40,90,0
+2024-04-23,Graduate Student,Article,Resource-007,Business,23,60,0
+2024-02-03,Faculty,Journal,Resource-003,Education,1,45,0
+2023-12-23,Student,Journal,Resource-034,Engineering,3,,1
+2023-03-04,Staff,Journal,Resource-005,Business,1,20,0
+2024-11-18,Faculty,Article,Resource-015,Education,150,90,0
+2024-12-04,Student,Article,Resource-016,Law,40,10,0
+2024-08-08,Staff,E-book,Resource-022,Engineering,1200,90,0
+2023-02-19,Staff,Article,Resource-035,Law,5,,1
+2024-11-23,Graduate Student,Article,Resource-036,Education,12,20,0
+2024-06-08,Graduate Student,E-book,Resource-016,Education,23,10,0
+2024-04-23,Faculty,E-book,Resource-001,Law,23,10,0
+2023-08-31,Faculty,Article,Resource-020,Education,40,90,0
+2023-11-17,Graduate Student,E-book,Resource-018,Law,40,120,0
+2023-02-14,Staff,E-book,Resource-025,Law,40,20,0
+2023-12-18,Graduate Student,E-book,Resource-037,Medicine,8,45,0
+2024-12-06,Graduate Student,E-book,Resource-022,Law,23,,1
+2024-10-29,Faculty,E-book,Resource-037,Education,150,,1
+2023-02-25,Staff,E-book,Resource-033,Education,40,120,0
+2024-04-06,Graduate Student,Journal,Resource-036,Medicine,150,120,0
+2024-01-23,Student,E-book,Resource-032,Business,40,20,0
+2023-02-28,Graduate Student,Journal,Resource-030,Law,40,10,0
+2023-04-07,Student,E-book,Resource-032,Law,5,10,0
+2024-07-01,Student,E-book,Resource-033,Engineering,5,20,0
+2023-10-17,Staff,Journal,Resource-038,Engineering,1,,1
+2023-05-14,Student,E-book,Resource-006,Law,150,10,0
+2024-11-30,Student,E-book,Resource-022,Medicine,23,20,0
+2023-10-19,Student,E-book,Resource-009,Computer Science,1200,120,0
+2023-10-02,Graduate Student,Journal,Resource-022,Medicine,40,45,0
+2024-08-22,Graduate Student,Article,Resource-029,Business,5,45,0
+2023-06-02,Staff,E-book,Resource-005,Computer Science,1,,1
+2024-03-04,Graduate Student,Journal,Resource-026,Education,8,45,0
+2023-06-13,Faculty,E-book,Resource-010,Law,2,20,0
+2024-11-24,Staff,Article,Resource-026,Computer Science,1,45,0
+2023-06-07,Student,Article,Resource-002,Law,3,90,0
+2024-01-31,Graduate Student,E-book,Resource-001,Law,8,90,0
+2024-01-15,Graduate Student,E-book,Resource-009,Education,12,45,0
+2023-08-06,Staff,Journal,Resource-039,Medicine,12,60,0
+2023-08-10,Graduate Student,E-book,Resource-037,Medicine,5,60,0
+2023-09-27,Student,Article,Resource-016,Education,23,,1
+2024-08-02,Faculty,E-book,Resource-012,Medicine,23,20,0
+2023-06-03,Student,E-book,Resource-026,Business,1,45,0
+2024-04-13,Student,E-book,Resource-022,Computer Science,1200,60,0
+2023-06-26,Graduate Student,E-book,Resource-017,Education,1,,1
+2024-09-18,Student,E-book,Resource-025,Medicine,1,90,0
+2023-03-17,Graduate Student,Article,Resource-015,Engineering,150,120,0
+2024-09-02,Faculty,E-book,Resource-008,Law,3,60,0
+2023-12-12,Student,E-book,Resource-027,Computer Science,5,,1
+2023-02-26,Faculty,E-book,Resource-030,Engineering,150,,1
+2023-10-14,Graduate Student,Journal,Resource-036,Business,3,10,0
+2024-05-17,Faculty,E-book,Resource-004,Engineering,150,60,0
+2023-07-18,Faculty,Article,Resource-002,Law,3,,1
+2023-06-21,Graduate Student,E-book,Resource-027,Computer Science,23,90,0
+2024-01-10,Graduate Student,Journal,Resource-027,Law,150,20,0
+2024-08-04,Staff,E-book,Resource-029,Law,23,10,0
+2024-12-12,Graduate Student,Journal,Resource-014,Engineering,8,45,0
+2024-07-17,Faculty,Journal,Resource-017,Medicine,40,60,0
+2024-03-28,Graduate Student,Journal,Resource-021,Education,1,120,0
+2024-04-24,Student,E-book,Resource-040,Medicine,40,10,0
+2023-06-06,Student,Journal,Resource-009,Education,150,60,0
+2023-05-31,Student,Journal,Resource-017,Law,23,10,0
+2024-03-24,Graduate Student,Journal,Resource-005,Engineering,1,,1
+2023-02-04,Faculty,Journal,Resource-001,Medicine,12,120,0
+2023-03-18,Graduate Student,E-book,Resource-005,Education,23,60,0
+2024-04-22,Student,Journal,Resource-024,Business,1200,20,0
+2024-01-18,Graduate Student,E-book,Resource-006,Medicine,8,,1
+2024-09-23,Faculty,Journal,Resource-001,Computer Science,150,90,0
+2024-04-27,Staff,Journal,Resource-007,Law,1,120,0
+2023-06-24,Student,E-book,Resource-031,Computer Science,1,120,0
+2023-03-01,Faculty,Journal,Resource-024,Medicine,8,,1
+2024-09-03,Graduate Student,Journal,Resource-006,Law,23,20,0
+2023-02-24,Graduate Student,Journal,Resource-001,Computer Science,12,10,0
+2024-11-23,Staff,Journal,Resource-024,Computer Science,40,,1
+2023-06-30,Student,E-book,Resource-037,Business,1,20,0
+2023-06-17,Student,E-book,Resource-001,Engineering,5,90,0
+2024-09-26,Staff,E-book,Resource-030,Education,40,90,0
+2024-12-10,Graduate Student,Journal,Resource-029,Medicine,12,90,0
+2023-09-18,Student,Article,Resource-040,Law,3,60,0
+2023-09-22,Staff,E-book,Resource-008,Computer Science,3,,1
+2023-08-05,Student,E-book,Resource-016,Business,40,120,0
+2024-09-19,Student,Journal,Resource-039,Medicine,5,60,0
+2024-01-24,Staff,E-book,Resource-034,Law,150,,1
+2023-12-18,Faculty,Article,Resource-003,Business,40,60,0
+2024-06-17,Faculty,E-book,Resource-018,Education,8,60,0
+2024-08-25,Faculty,Journal,Resource-011,Business,1200,,1
+2023-02-16,Student,Journal,Resource-040,Business,12,45,0
+2023-08-03,Student,Journal,Resource-038,Business,3,20,0
+2023-04-10,Student,Journal,Resource-024,Computer Science,2,,1
+2024-07-01,Faculty,Journal,Resource-021,Education,8,60,0
+2023-08-16,Graduate Student,Journal,Resource-027,Business,3,,1
+2024-05-27,Staff,Article,Resource-013,Law,5,,1
+2023-10-09,Student,E-book,Resource-027,Computer Science,150,,1
+2023-06-08,Student,E-book,Resource-022,Law,12,60,0
+2023-10-31,Graduate Student,Journal,Resource-036,Education,150,90,0
+2024-09-16,Student,E-book,Resource-039,Medicine,3,45,0
+2024-04-02,Faculty,E-book,Resource-030,Engineering,8,45,0
+2024-05-08,Graduate Student,E-book,Resource-006,Medicine,150,120,0
+2024-03-16,Faculty,E-book,Resource-018,Business,2,60,0
+2023-05-28,Graduate Student,Journal,Resource-040,Medicine,1200,,1
+2024-08-26,Graduate Student,E-book,Resource-022,Business,150,60,0
+2024-04-07,Student,E-book,Resource-040,Business,8,20,0
+2024-08-18,Graduate Student,Journal,Resource-028,Law,5,10,0
+2024-12-13,Faculty,E-book,Resource-017,Law,40,10,0
+2023-09-13,Graduate Student,E-book,Resource-034,Engineering,150,10,0
+2023-10-29,Graduate Student,Article,Resource-023,Law,40,60,0
+2023-05-02,Graduate Student,Journal,Resource-009,Education,2,60,0
+2023-05-16,Student,Article,Resource-027,Medicine,5,10,0
+2024-09-20,Student,Journal,Resource-003,Engineering,8,45,0
+2024-12-24,Student,E-book,Resource-014,Engineering,3,45,0
+2024-11-22,Graduate Student,Journal,Resource-005,Law,3,120,0
+2024-02-28,Staff,E-book,Resource-005,Business,3,60,0
+2023-05-14,Student,Journal,Resource-035,Law,2,,1
+2024-07-24,Staff,E-book,Resource-021,Medicine,40,10,0
+2023-12-22,Student,E-book,Resource-028,Medicine,1200,60,0
+2024-12-26,Student,Article,Resource-036,Computer Science,8,,1
+2023-12-13,Student,Journal,Resource-035,Engineering,3,,1
+2024-03-19,Staff,Journal,Resource-039,Business,1200,90,0
+2023-06-29,Graduate Student,Journal,Resource-019,Law,150,20,0
+2023-02-06,Student,Article,Resource-015,Engineering,12,,1
+2024-09-23,Graduate Student,Article,Resource-011,Computer Science,150,60,0
+2023-06-13,Staff,Journal,Resource-028,Medicine,1,,1
+2023-05-10,Faculty,Journal,Resource-009,Medicine,40,120,0
+2024-07-08,Faculty,Journal,Resource-025,Engineering,12,,1
+2023-09-07,Staff,Journal,Resource-015,Medicine,3,,1
+2024-03-24,Student,Article,Resource-035,Medicine,2,10,0
+2023-08-16,Student,E-book,Resource-031,Law,8,45,0
+2023-12-17,Student,Journal,Resource-032,Law,23,,1
+2024-12-31,Student,E-book,Resource-034,Business,1,,1
+2024-12-23,Graduate Student,Journal,Resource-015,Engineering,1200,,1
+2023-06-24,Graduate Student,Article,Resource-011,Computer Science,150,60,0
+2023-02-12,Staff,Journal,Resource-039,Business,3,45,0
+2024-08-15,Student,E-book,Resource-007,Law,40,60,0
+2024-03-01,Graduate Student,Journal,Resource-027,Computer Science,40,90,0
+2024-02-14,Graduate Student,E-book,Resource-025,Medicine,40,,1
+2023-11-01,Student,Journal,Resource-032,Law,8,45,0
+2023-08-22,Faculty,E-book,Resource-011,Engineering,5,,1
+2024-07-11,Student,E-book,Resource-028,Medicine,1200,120,0
+2023-09-02,Graduate Student,E-book,Resource-011,Law,1200,90,0
+2023-10-09,Faculty,Journal,Resource-021,Law,1,10,0
+2023-03-02,Student,E-book,Resource-016,Law,2,,1
+2024-06-07,Faculty,Journal,Resource-006,Law,1,20,0
+2023-05-28,Staff,Journal,Resource-040,Business,150,,1
+2023-11-25,Faculty,Article,Resource-002,Computer Science,150,10,0
+2024-01-10,Graduate Student,E-book,Resource-021,Business,5,,1
+2024-04-14,Staff,Journal,Resource-011,Law,1,,1
+2024-04-16,Faculty,Journal,Resource-040,Business,2,60,0
+2024-04-18,Faculty,E-book,Resource-040,Business,1200,60,0
+2024-01-12,Student,Article,Resource-025,Law,1,45,0
+2024-07-30,Graduate Student,E-book,Resource-005,Education,2,45,0
+2023-08-18,Student,Article,Resource-024,Business,1200,,1
+2023-03-05,Faculty,E-book,Resource-005,Law,40,90,0
+2024-10-27,Faculty,Article,Resource-012,Computer Science,12,,1
+2023-11-03,Graduate Student,E-book,Resource-004,Business,12,120,0
+2023-02-11,Graduate Student,Journal,Resource-013,Education,3,60,0
+2024-06-09,Student,Article,Resource-024,Computer Science,150,,1
+2023-06-26,Graduate Student,E-book,Resource-012,Business,2,120,0
+2024-03-22,Graduate Student,E-book,Resource-012,Education,5,10,0
+2023-04-01,Graduate Student,Article,Resource-011,Law,150,45,0
+2024-05-04,Graduate Student,Journal,Resource-039,Computer Science,1200,120,0
+2023-04-01,Student,E-book,Resource-020,Engineering,3,120,0
+2023-01-09,Graduate Student,E-book,Resource-014,Computer Science,2,90,0
+2023-08-27,Staff,E-book,Resource-013,Business,8,120,0
+2024-09-07,Staff,Journal,Resource-027,Medicine,1200,,1
+2023-07-10,Student,E-book,Resource-010,Engineering,40,,1
+2023-06-19,Student,E-book,Resource-003,Education,1200,20,0
+2023-10-24,Faculty,Journal,Resource-004,Education,1200,20,0
+2024-07-12,Student,Journal,Resource-020,Medicine,150,90,0
+2023-06-11,Student,Article,Resource-037,Education,5,,1
+2023-02-06,Student,E-book,Resource-021,Law,150,,1
+2024-07-29,Student,Journal,Resource-026,Engineering,5,,1
+2023-02-25,Student,Journal,Resource-006,Law,8,120,0
+2024-11-01,Faculty,E-book,Resource-033,Computer Science,5,90,0
+2023-10-25,Student,Article,Resource-014,Computer Science,1,10,0
+2023-01-24,Graduate Student,Journal,Resource-002,Education,5,45,0
+2023-03-20,Graduate Student,E-book,Resource-032,Medicine,8,60,0
+2023-12-22,Student,E-book,Resource-005,Medicine,3,120,0
+2023-08-02,Staff,Article,Resource-033,Law,2,20,0
+2023-03-20,Graduate Student,E-book,Resource-021,Law,2,120,0
+2024-03-26,Staff,E-book,Resource-004,Education,1,90,0
+2024-02-13,Faculty,Journal,Resource-018,Business,40,,1
+2024-09-03,Graduate Student,Article,Resource-009,Engineering,23,90,0
+2023-08-12,Student,Article,Resource-021,Medicine,40,,1
+2023-01-28,Student,Journal,Resource-027,Law,1200,45,0
+2023-09-13,Graduate Student,E-book,Resource-026,Engineering,3,,1
+2024-07-01,Student,Journal,Resource-036,Education,40,120,0
+2024-09-30,Faculty,Article,Resource-001,Business,3,,1
+2023-07-10,Graduate Student,Article,Resource-010,Education,3,45,0
+2024-01-18,Graduate Student,E-book,Resource-008,Business,150,120,0
+2024-09-27,Student,E-book,Resource-034,Computer Science,2,60,0
+2023-08-29,Faculty,Article,Resource-032,Engineering,23,90,0
+2024-02-10,Faculty,E-book,Resource-003,Engineering,1200,,1
+2024-12-12,Faculty,E-book,Resource-027,Business,5,60,0
+2023-10-08,Graduate Student,E-book,Resource-026,Law,150,60,0
+2024-05-17,Student,E-book,Resource-030,Medicine,2,,1
+2023-12-20,Student,E-book,Resource-017,Medicine,3,60,0
+2024-06-09,Student,Article,Resource-018,Computer Science,8,,1
+2023-03-23,Student,E-book,Resource-014,Computer Science,12,90,0
+2023-03-12,Student,E-book,Resource-025,Computer Science,2,60,0
+2023-07-23,Faculty,E-book,Resource-026,Education,23,,1
+2023-01-23,Graduate Student,Journal,Resource-023,Law,12,120,0
+2023-06-29,Faculty,E-book,Resource-015,Medicine,23,20,0
+2024-04-07,Graduate Student,Article,Resource-018,Engineering,2,10,0
+2023-10-15,Staff,Journal,Resource-002,Law,12,45,0
+2023-08-25,Staff,Article,Resource-009,Education,1,10,0
+2024-05-23,Graduate Student,Journal,Resource-031,Medicine,3,90,0
+2024-12-04,Graduate Student,Journal,Resource-014,Law,3,120,0
+2024-06-27,Faculty,E-book,Resource-029,Computer Science,5,120,0
+2024-08-22,Faculty,E-book,Resource-027,Education,5,120,0
+2024-01-05,Staff,Article,Resource-017,Engineering,1,10,0
+2023-09-04,Faculty,E-book,Resource-013,Business,8,120,0
+2024-04-19,Student,Journal,Resource-037,Medicine,1,,1
+2024-12-30,Faculty,E-book,Resource-017,Engineering,1200,45,0
+2024-09-19,Student,E-book,Resource-031,Business,23,45,0
+2024-03-21,Student,E-book,Resource-008,Education,3,20,0
+2023-03-10,Staff,Journal,Resource-019,Business,40,,1
+2024-08-22,Student,Journal,Resource-014,Law,3,,1
+2023-08-22,Faculty,Journal,Resource-006,Education,3,120,0
+2024-11-30,Student,Journal,Resource-036,Medicine,1,,1
+2023-05-09,Student,Article,Resource-016,Medicine,1200,60,0
+2023-10-05,Student,Article,Resource-016,Business,1200,120,0
+2024-12-31,Student,E-book,Resource-031,Engineering,12,90,0
+2024-11-21,Graduate Student,Journal,Resource-032,Business,150,120,0
+2024-11-06,Staff,E-book,Resource-025,Engineering,5,,1
+2024-10-14,Graduate Student,E-book,Resource-022,Computer Science,40,60,0
+2023-03-08,Student,Journal,Resource-039,Computer Science,150,60,0
+2023-03-16,Student,Journal,Resource-008,Computer Science,1,90,0
+2023-11-04,Student,E-book,Resource-007,Law,23,60,0
+2024-05-31,Staff,E-book,Resource-020,Education,5,,1
+2023-11-06,Graduate Student,Article,Resource-034,Law,40,,1
+2024-10-29,Staff,Article,Resource-031,Engineering,12,20,0
+2024-07-26,Faculty,Journal,Resource-008,Medicine,40,10,0
+2023-12-15,Student,E-book,Resource-036,Computer Science,5,,1
+2024-07-17,Faculty,Journal,Resource-004,Medicine,3,60,0
+2024-11-12,Faculty,Journal,Resource-024,Engineering,23,10,0
+2024-07-16,Staff,E-book,Resource-027,Business,5,120,0
+2024-02-17,Graduate Student,Article,Resource-001,Computer Science,150,,1
+2023-07-13,Faculty,E-book,Resource-029,Law,40,,1
+2023-09-09,Student,Journal,Resource-027,Education,40,10,0
+2024-12-22,Student,E-book,Resource-032,Engineering,23,90,0
+2024-08-07,Graduate Student,Journal,Resource-010,Education,150,,1
+2024-12-12,Staff,Journal,Resource-012,Education,23,45,0
+2024-02-24,Graduate Student,E-book,Resource-018,Medicine,12,,1
+2024-02-09,Staff,E-book,Resource-018,Medicine,12,60,0
+2024-09-04,Staff,Journal,Resource-018,Computer Science,150,,1
+2024-05-03,Graduate Student,E-book,Resource-009,Engineering,1200,10,0
+2023-03-04,Faculty,E-book,Resource-004,Medicine,3,20,0
+2023-05-09,Student,E-book,Resource-029,Business,23,45,0
+2023-09-05,Staff,E-book,Resource-003,Computer Science,1,120,0
+2023-08-21,Graduate Student,E-book,Resource-010,Education,12,,1
+2024-04-21,Student,E-book,Resource-036,Computer Science,23,45,0
+2024-05-08,Graduate Student,E-book,Resource-014,Law,1200,,1
+2024-02-22,Staff,E-book,Resource-014,Medicine,1200,,1
+2023-05-13,Staff,E-book,Resource-034,Law,3,45,0
+2024-04-21,Student,E-book,Resource-012,Medicine,3,20,0
+2024-08-16,Graduate Student,E-book,Resource-031,Engineering,5,,1
+2023-01-08,Student,E-book,Resource-017,Engineering,150,45,0
+2023-07-29,Student,E-book,Resource-013,Engineering,40,,1
+2024-10-09,Faculty,E-book,Resource-024,Engineering,150,90,0
+2024-10-11,Staff,Journal,Resource-001,Law,2,,1
+2024-04-20,Graduate Student,Article,Resource-024,Education,5,90,0
+2024-11-24,Student,Journal,Resource-035,Education,2,60,0
+2024-10-30,Graduate Student,E-book,Resource-010,Business,23,120,0
+2024-01-12,Staff,Journal,Resource-011,Engineering,40,90,0
+2023-10-24,Student,Journal,Resource-013,Engineering,1,120,0
+2024-06-18,Student,E-book,Resource-034,Business,150,20,0
+2024-10-12,Staff,Article,Resource-034,Education,1200,90,0
+2024-11-24,Student,E-book,Resource-011,Business,5,,1
+2024-08-31,Staff,E-book,Resource-024,Law,150,90,0
+2024-11-28,Staff,Journal,Resource-028,Computer Science,1,,1
+2024-10-15,Graduate Student,Journal,Resource-027,Engineering,1,60,0
+2023-04-06,Faculty,Journal,Resource-016,Law,8,90,0
+2024-07-26,Student,Journal,Resource-022,Computer Science,1200,120,0
+2023-11-14,Student,E-book,Resource-021,Engineering,3,60,0
+2024-08-02,Staff,E-book,Resource-014,Law,23,,1
+2024-11-23,Graduate Student,Journal,Resource-022,Education,23,,1
+2023-10-23,Graduate Student,E-book,Resource-019,Education,1,,1
+2024-01-06,Student,E-book,Resource-031,Business,23,120,0
+2024-06-09,Student,Article,Resource-006,Computer Science,40,,1
+2024-11-09,Staff,Article,Resource-025,Engineering,3,60,0
+2024-11-30,Graduate Student,Journal,Resource-014,Law,3,60,0
+2024-12-22,Student,E-book,Resource-033,Law,3,,1
+2023-10-02,Staff,E-book,Resource-007,Law,1200,60,0
+2023-05-07,Faculty,Journal,Resource-026,Education,1,45,0
+2023-01-24,Student,Journal,Resource-020,Law,40,,1
+2024-04-03,Student,Article,Resource-031,Law,150,120,0
+2024-01-01,Staff,E-book,Resource-040,Medicine,1200,10,0
+2024-09-05,Graduate Student,Article,Resource-024,Business,5,60,0
+2023-01-15,Student,E-book,Resource-027,Engineering,8,60,0
+2024-08-11,Student,E-book,Resource-035,Engineering,8,60,0
+2024-07-16,Student,Journal,Resource-037,Business,1,120,0
+2024-11-06,Faculty,E-book,Resource-029,Computer Science,12,45,0
+2024-04-05,Graduate Student,Journal,Resource-033,Education,40,,1
+2024-03-31,Graduate Student,E-book,Resource-039,Business,8,,1
+2024-06-04,Staff,E-book,Resource-021,Computer Science,12,90,0
+2023-06-03,Student,Journal,Resource-025,Education,5,,1
+2024-02-07,Graduate Student,E-book,Resource-023,Engineering,1200,,1
+2024-06-25,Student,E-book,Resource-023,Computer Science,23,20,0
+2023-02-02,Faculty,Journal,Resource-003,Computer Science,5,10,0
+2023-12-05,Staff,E-book,Resource-020,Medicine,8,45,0
+2023-08-06,Staff,Journal,Resource-038,Business,40,60,0
+2024-11-03,Student,E-book,Resource-003,Engineering,2,20,0
+2024-08-11,Graduate Student,Journal,Resource-033,Education,23,45,0
+2024-12-19,Student,E-book,Resource-008,Computer Science,2,120,0
+2024-06-17,Graduate Student,Journal,Resource-027,Engineering,1200,,1
+2023-01-02,Graduate Student,Article,Resource-001,Business,2,90,0
+2023-06-21,Student,E-book,Resource-002,Education,1200,20,0
+2023-07-08,Faculty,E-book,Resource-024,Computer Science,8,60,0
+2024-01-30,Graduate Student,Journal,Resource-008,Education,2,90,0
+2024-02-15,Graduate Student,E-book,Resource-037,Business,12,,1
+2024-11-18,Staff,E-book,Resource-033,Education,1200,60,0
+2024-11-07,Faculty,E-book,Resource-020,Computer Science,40,,1
+2024-09-03,Graduate Student,E-book,Resource-002,Law,5,90,0
+2024-12-19,Faculty,E-book,Resource-014,Engineering,2,10,0
+2023-03-18,Student,E-book,Resource-037,Engineering,5,45,0
+2023-02-12,Graduate Student,Article,Resource-005,Medicine,1,20,0
+2024-05-22,Student,Article,Resource-029,Medicine,12,45,0
+2024-07-07,Student,E-book,Resource-027,Computer Science,1,10,0
+2023-02-03,Graduate Student,E-book,Resource-005,Education,5,60,0
+2023-11-22,Student,Journal,Resource-028,Computer Science,40,20,0
+2024-10-20,Student,E-book,Resource-015,Law,2,10,0
+2024-09-21,Graduate Student,E-book,Resource-038,Engineering,1200,,1
+2024-08-17,Student,E-book,Resource-019,Engineering,3,,1
+2024-09-06,Student,Journal,Resource-007,Education,23,120,0
+2024-08-19,Graduate Student,Journal,Resource-004,Medicine,23,90,0
+2024-01-03,Student,E-book,Resource-014,Computer Science,1,10,0
+2023-01-07,Graduate Student,E-book,Resource-036,Business,150,,1
+2023-09-17,Faculty,Article,Resource-005,Computer Science,8,60,0
+2023-04-15,Graduate Student,E-book,Resource-018,Education,8,,1
+2024-07-31,Student,Journal,Resource-001,Business,12,90,0
+2024-05-28,Staff,E-book,Resource-022,Law,1,20,0
+2024-03-18,Graduate Student,E-book,Resource-037,Education,1200,120,0
+2023-02-11,Student,E-book,Resource-010,Business,40,90,0
+2023-10-25,Staff,E-book,Resource-021,Medicine,1200,120,0
+2024-11-21,Faculty,E-book,Resource-039,Medicine,150,60,0
+2023-07-19,Staff,E-book,Resource-034,Business,1,,1
+2023-05-07,Staff,Journal,Resource-021,Law,40,120,0
+2023-01-15,Student,Journal,Resource-029,Medicine,3,120,0
+2023-03-28,Graduate Student,Article,Resource-035,Engineering,2,60,0
+2024-03-21,Faculty,E-book,Resource-018,Education,1,45,0
+2024-07-15,Staff,Article,Resource-003,Medicine,1200,120,0
+2024-02-10,Staff,Article,Resource-019,Law,12,60,0
+2023-06-11,Student,E-book,Resource-010,Engineering,2,60,0
+2023-06-01,Graduate Student,E-book,Resource-022,Engineering,8,,1
+2023-02-04,Graduate Student,Journal,Resource-020,Education,1,120,0
+2024-02-04,Graduate Student,E-book,Resource-022,Business,2,10,0
+2023-01-09,Student,E-book,Resource-013,Business,12,20,0
+2024-06-11,Graduate Student,Journal,Resource-040,Computer Science,8,60,0
+2023-10-23,Student,Article,Resource-008,Engineering,3,,1
+2024-09-11,Graduate Student,Article,Resource-015,Business,2,90,0
+2023-10-11,Graduate Student,Journal,Resource-033,Education,2,10,0
+2023-09-29,Graduate Student,Journal,Resource-038,Medicine,5,120,0
+2024-12-06,Student,E-book,Resource-028,Engineering,8,,1
+2023-08-22,Faculty,Article,Resource-034,Education,2,,1
+2024-05-29,Faculty,Journal,Resource-010,Law,2,10,0
+2023-06-16,Graduate Student,Journal,Resource-028,Education,23,60,0
+2024-11-26,Graduate Student,E-book,Resource-009,Medicine,12,60,0
+2023-08-07,Student,Article,Resource-032,Engineering,8,90,0
+2023-11-19,Student,E-book,Resource-013,Engineering,8,20,0
+2023-04-30,Faculty,E-book,Resource-036,Law,2,90,0
+2023-12-06,Graduate Student,E-book,Resource-036,Business,1,45,0
+2024-06-07,Staff,Journal,Resource-031,Business,40,,1
+2024-01-24,Faculty,Journal,Resource-032,Engineering,23,90,0
+2023-11-25,Student,E-book,Resource-031,Law,150,120,0
+2023-08-01,Staff,Journal,Resource-024,Law,2,20,0
+2023-07-14,Staff,E-book,Resource-007,Engineering,2,120,0
+2024-05-07,Graduate Student,E-book,Resource-015,Business,8,10,0
+2024-10-12,Student,E-book,Resource-019,Medicine,2,,1
+2023-05-26,Student,Journal,Resource-020,Business,1200,45,0
+2023-07-29,Graduate Student,Journal,Resource-007,Education,5,,1
+2024-11-30,Graduate Student,Journal,Resource-029,Engineering,12,,1
+2024-09-29,Student,E-book,Resource-003,Computer Science,23,60,0
+2024-10-10,Faculty,Journal,Resource-032,Business,8,,1
+2024-12-29,Staff,Article,Resource-005,Law,150,90,0
+2024-06-27,Staff,E-book,Resource-009,Education,150,60,0
+2024-01-11,Staff,Journal,Resource-015,Engineering,1200,45,0
+2024-05-17,Student,E-book,Resource-011,Engineering,8,10,0
+2023-07-10,Faculty,E-book,Resource-029,Business,5,45,0
+2023-10-24,Graduate Student,Article,Resource-034,Computer Science,40,,1
+2024-02-10,Student,Journal,Resource-017,Medicine,150,60,0
+2024-04-15,Staff,E-book,Resource-026,Medicine,1,,1
+2023-01-04,Student,Journal,Resource-010,Engineering,40,120,0
+2023-07-05,Graduate Student,E-book,Resource-033,Education,150,,1
+2024-07-04,Student,Journal,Resource-017,Medicine,3,45,0
+2024-09-05,Graduate Student,Article,Resource-024,Computer Science,5,,1
+2024-08-06,Staff,Article,Resource-026,Medicine,3,10,0
+2023-10-07,Student,E-book,Resource-017,Computer Science,150,20,0
+2023-07-30,Faculty,Journal,Resource-006,Business,12,120,0
+2024-06-17,Student,E-book,Resource-017,Business,8,60,0
+2023-05-02,Staff,Journal,Resource-006,Engineering,1,120,0
+2024-12-25,Student,Journal,Resource-017,Law,1,120,0
+2024-06-25,Student,E-book,Resource-038,Medicine,2,,1
+2024-01-06,Faculty,E-book,Resource-011,Business,150,120,0
+2024-09-29,Student,Journal,Resource-013,Computer Science,5,20,0
+2023-12-11,Faculty,Journal,Resource-031,Medicine,1200,60,0
+2024-01-10,Student,E-book,Resource-006,Computer Science,1200,60,0
+2023-09-21,Faculty,Article,Resource-035,Computer Science,1200,90,0
+2023-07-03,Student,Journal,Resource-039,Engineering,23,20,0
+2024-11-26,Graduate Student,E-book,Resource-003,Business,40,10,0
+2023-03-18,Graduate Student,E-book,Resource-034,Computer Science,2,,1
+2023-11-12,Staff,E-book,Resource-032,Engineering,8,,1
+2023-03-18,Student,E-book,Resource-034,Computer Science,8,90,0
+2023-04-10,Student,Journal,Resource-002,Medicine,23,45,0
+2024-10-05,Student,Journal,Resource-002,Medicine,1200,,1
+2024-04-10,Staff,Journal,Resource-012,Engineering,1200,120,0
+2024-08-21,Graduate Student,E-book,Resource-030,Engineering,23,,1
+2024-03-18,Student,E-book,Resource-033,Engineering,8,,1
+2024-08-04,Graduate Student,Journal,Resource-031,Business,1200,,1
+2024-11-11,Faculty,E-book,Resource-011,Medicine,12,120,0
+2024-04-23,Graduate Student,E-book,Resource-040,Law,1,,1
+2024-04-22,Student,Journal,Resource-001,Engineering,40,,1
+2024-06-04,Faculty,Article,Resource-036,Law,12,90,0
+2023-03-06,Student,Journal,Resource-031,Business,1,90,0
+2023-12-22,Graduate Student,E-book,Resource-013,Education,150,60,0
+2023-10-08,Staff,E-book,Resource-010,Engineering,8,10,0
+2024-02-10,Staff,E-book,Resource-022,Education,40,45,0
+2024-03-31,Student,E-book,Resource-029,Education,23,45,0
+2023-03-22,Student,E-book,Resource-029,Law,12,120,0
+2023-11-24,Student,E-book,Resource-016,Business,1,20,0
+2024-05-22,Student,E-book,Resource-034,Education,3,10,0
+2024-02-12,Graduate Student,E-book,Resource-002,Education,12,120,0
+2024-03-27,Faculty,E-book,Resource-024,Medicine,12,10,0
+2024-06-28,Graduate Student,Journal,Resource-038,Education,5,,1
+2023-07-11,Student,Journal,Resource-003,Business,1200,60,0
+2023-01-30,Student,E-book,Resource-006,Engineering,40,,1
+2023-01-02,Graduate Student,E-book,Resource-021,Law,23,,1
+2023-02-16,Graduate Student,Journal,Resource-029,Engineering,3,90,0
+2023-07-30,Graduate Student,Article,Resource-028,Medicine,5,60,0
+2024-12-09,Student,E-book,Resource-009,Computer Science,23,120,0
+2023-07-21,Student,E-book,Resource-037,Education,1200,45,0
+2023-03-13,Student,Journal,Resource-028,Engineering,1,10,0
+2024-05-09,Graduate Student,E-book,Resource-026,Education,150,,1
+2024-06-14,Faculty,Article,Resource-031,Medicine,8,60,0
+2024-06-14,Student,E-book,Resource-017,Medicine,5,10,0
+2023-11-26,Student,Journal,Resource-034,Business,40,45,0
+2023-12-16,Graduate Student,Article,Resource-012,Law,1,45,0
+2023-02-02,Staff,Journal,Resource-031,Law,3,10,0
+2024-03-19,Student,Article,Resource-035,Computer Science,40,,1
+2023-06-13,Graduate Student,E-book,Resource-037,Computer Science,1200,60,0
+2023-05-11,Faculty,Article,Resource-038,Business,5,45,0
+2024-11-19,Staff,Journal,Resource-033,Engineering,2,20,0
+2023-01-10,Staff,Journal,Resource-005,Computer Science,12,90,0
+2024-10-05,Student,Journal,Resource-018,Computer Science,23,45,0
+2024-05-22,Graduate Student,Journal,Resource-020,Engineering,1,90,0
+2024-06-27,Student,E-book,Resource-034,Computer Science,8,20,0
+2024-04-18,Graduate Student,Article,Resource-001,Law,5,45,0
+2023-09-26,Faculty,E-book,Resource-013,Computer Science,1200,,1
+2024-04-07,Graduate Student,Article,Resource-025,Engineering,150,90,0
+2023-09-09,Graduate Student,Article,Resource-040,Education,2,120,0
+2023-10-01,Faculty,Article,Resource-037,Education,8,10,0
+2024-08-24,Student,E-book,Resource-030,Engineering,5,,1
+2024-03-22,Staff,Journal,Resource-040,Engineering,1,45,0
+2023-05-08,Student,E-book,Resource-039,Law,12,,1
+2024-11-05,Faculty,E-book,Resource-016,Computer Science,1200,,1
+2024-02-14,Student,Journal,Resource-039,Engineering,12,10,0
+2023-12-28,Student,Journal,Resource-014,Engineering,8,10,0
+2023-01-27,Faculty,E-book,Resource-014,Law,2,,1
+2024-07-25,Student,E-book,Resource-006,Business,12,,1
+2024-12-17,Faculty,E-book,Resource-004,Medicine,1,120,0
+2024-06-25,Student,E-book,Resource-023,Education,2,10,0
+2024-06-27,Graduate Student,Journal,Resource-032,Education,8,20,0
+2024-04-02,Student,E-book,Resource-022,Law,5,90,0
+2024-11-27,Graduate Student,E-book,Resource-035,Computer Science,12,,1
+2024-05-12,Graduate Student,E-book,Resource-028,Education,3,20,0
+2023-05-15,Student,E-book,Resource-024,Business,1200,90,0
+2024-12-03,Student,E-book,Resource-022,Law,23,90,0
+2024-08-28,Student,Journal,Resource-028,Education,1,,1
+2024-09-27,Faculty,Journal,Resource-025,Law,12,45,0
+2024-11-22,Graduate Student,E-book,Resource-033,Law,12,,1
+2023-10-16,Student,Journal,Resource-037,Law,1200,45,0
+2024-11-01,Student,E-book,Resource-022,Business,8,120,0
+2024-03-30,Graduate Student,E-book,Resource-039,Business,23,45,0
+2024-01-13,Faculty,Article,Resource-009,Computer Science,12,10,0
+2024-04-02,Graduate Student,Journal,Resource-032,Medicine,40,45,0
+2023-10-06,Graduate Student,Article,Resource-008,Business,12,20,0
+2023-08-11,Faculty,E-book,Resource-031,Law,150,45,0
+2024-04-26,Graduate Student,E-book,Resource-024,Business,1200,120,0
+2024-07-14,Staff,E-book,Resource-007,Medicine,8,120,0
+2024-03-12,Graduate Student,Journal,Resource-032,Education,3,,1
+2023-06-07,Student,E-book,Resource-029,Business,12,20,0
+2024-04-02,Graduate Student,E-book,Resource-010,Medicine,8,10,0
+2024-05-17,Student,E-book,Resource-019,Business,3,60,0
+2023-04-26,Graduate Student,E-book,Resource-004,Law,5,60,0
+2023-10-17,Graduate Student,E-book,Resource-040,Business,12,20,0
+2024-01-08,Faculty,Article,Resource-014,Medicine,23,10,0
+2024-01-17,Faculty,E-book,Resource-036,Medicine,40,60,0
+2023-01-08,Student,E-book,Resource-033,Education,8,120,0
+2023-02-22,Student,E-book,Resource-022,Medicine,8,,1
+2024-07-26,Student,Journal,Resource-030,Law,12,10,0
+2023-08-26,Graduate Student,Journal,Resource-016,Computer Science,5,60,0
+2024-11-15,Faculty,Journal,Resource-035,Education,23,,1
+2024-10-23,Graduate Student,Journal,Resource-013,Business,1,10,0
+2023-04-06,Student,E-book,Resource-026,Engineering,2,20,0
+2023-02-19,Student,Article,Resource-016,Law,1,20,0
+2023-08-11,Student,Article,Resource-016,Engineering,1200,10,0
+2024-06-15,Faculty,Journal,Resource-014,Education,3,10,0
+2023-11-01,Student,Journal,Resource-029,Education,8,60,0
+2024-02-18,Student,E-book,Resource-035,Engineering,5,45,0
+2023-11-03,Student,Article,Resource-026,Business,150,20,0
+2023-10-27,Graduate Student,E-book,Resource-002,Medicine,40,120,0
+2024-04-19,Graduate Student,E-book,Resource-032,Law,150,,1
+2024-03-20,Graduate Student,Article,Resource-021,Education,23,,1
+2023-04-06,Faculty,Journal,Resource-011,Business,150,45,0
+2024-02-02,Graduate Student,Journal,Resource-040,Business,150,10,0
+2024-08-05,Graduate Student,Journal,Resource-026,Business,1200,,1
+2024-10-31,Student,E-book,Resource-025,Business,3,,1
+2024-07-22,Staff,Journal,Resource-034,Medicine,1200,90,0
+2023-05-05,Faculty,E-book,Resource-016,Engineering,150,,1
+2023-09-30,Student,E-book,Resource-030,Engineering,23,20,0
+2023-08-24,Staff,Article,Resource-005,Computer Science,40,45,0
+2024-06-11,Faculty,E-book,Resource-032,Law,23,45,0
+2023-09-08,Faculty,Journal,Resource-021,Business,1,45,0
+2024-11-09,Graduate Student,Journal,Resource-033,Business,23,120,0
+2024-07-29,Graduate Student,E-book,Resource-009,Business,1,,1
+2024-10-14,Graduate Student,Journal,Resource-017,Law,40,45,0
+2024-02-29,Graduate Student,Journal,Resource-007,Computer Science,5,,1
+2024-03-20,Graduate Student,E-book,Resource-012,Business,12,,1
+2023-03-04,Faculty,Journal,Resource-029,Law,8,,1
+2024-04-11,Student,E-book,Resource-006,Computer Science,2,20,0
+2024-08-08,Graduate Student,E-book,Resource-027,Computer Science,150,120,0
+2024-10-04,Graduate Student,Journal,Resource-021,Business,2,,1
+2024-07-10,Graduate Student,E-book,Resource-037,Engineering,2,20,0
+2024-03-09,Graduate Student,Journal,Resource-038,Engineering,23,20,0
+2023-10-13,Student,E-book,Resource-026,Education,3,,1
+2024-06-01,Student,E-book,Resource-010,Computer Science,1200,60,0
+2024-09-09,Graduate Student,Article,Resource-019,Medicine,2,45,0
+2024-01-06,Student,Article,Resource-012,Medicine,1200,20,0
+2024-09-23,Graduate Student,Journal,Resource-013,Engineering,1200,45,0
+2023-11-16,Student,Article,Resource-024,Law,1,60,0
+2023-08-15,Graduate Student,E-book,Resource-009,Education,1,10,0
+2024-02-16,Graduate Student,E-book,Resource-030,Business,150,45,0
+2023-10-17,Student,E-book,Resource-016,Engineering,40,,1
+2024-09-16,Student,Journal,Resource-028,Computer Science,3,20,0
+2023-12-26,Student,Journal,Resource-006,Engineering,23,20,0
+2023-12-31,Graduate Student,Journal,Resource-021,Engineering,12,60,0
+2023-12-13,Student,E-book,Resource-026,Computer Science,3,20,0
+2023-02-28,Student,E-book,Resource-023,Computer Science,3,45,0
+2024-07-17,Student,E-book,Resource-030,Education,40,,1
+2023-03-14,Student,Journal,Resource-030,Education,3,,1
+2024-09-05,Graduate Student,E-book,Resource-037,Business,5,20,0
+2024-12-13,Graduate Student,Journal,Resource-019,Business,5,,1
+2023-03-25,Faculty,E-book,Resource-013,Medicine,23,10,0
+2023-04-21,Graduate Student,E-book,Resource-026,Engineering,150,,1
+2024-02-27,Graduate Student,Article,Resource-008,Law,150,120,0
+2023-01-26,Graduate Student,Article,Resource-005,Computer Science,3,45,0
+2024-12-28,Student,E-book,Resource-039,Business,8,10,0
+2023-07-14,Student,E-book,Resource-027,Law,8,45,0
+2023-09-01,Student,E-book,Resource-013,Business,1,120,0
+2024-12-18,Graduate Student,E-book,Resource-026,Education,1,,1
+2023-08-27,Student,E-book,Resource-007,Law,40,10,0
+2023-01-11,Graduate Student,Article,Resource-040,Engineering,8,10,0
+2024-07-19,Student,Journal,Resource-006,Education,5,120,0
+2024-10-19,Staff,Journal,Resource-039,Computer Science,150,90,0
+2024-01-19,Student,E-book,Resource-037,Medicine,1,10,0
+2023-02-01,Student,E-book,Resource-038,Business,2,120,0
+2024-01-23,Student,E-book,Resource-032,Law,1200,,1
+2023-08-05,Faculty,Journal,Resource-017,Computer Science,23,60,0
+2023-02-14,Graduate Student,E-book,Resource-010,Law,23,120,0
+2023-12-09,Student,Journal,Resource-025,Computer Science,1200,60,0
+2023-01-07,Staff,Journal,Resource-021,Computer Science,1200,,1
+2023-05-31,Graduate Student,E-book,Resource-027,Law,3,90,0
+2023-05-12,Faculty,Journal,Resource-033,Computer Science,23,10,0
+2023-05-01,Graduate Student,E-book,Resource-038,Medicine,1,20,0
+2024-08-26,Student,Article,Resource-030,Education,8,10,0
+2023-02-20,Staff,Article,Resource-011,Law,5,60,0
+2023-01-25,Student,Journal,Resource-030,Law,12,120,0
+2024-05-17,Student,Journal,Resource-030,Business,40,10,0
+2024-12-15,Faculty,E-book,Resource-028,Computer Science,23,10,0
+2023-11-10,Staff,E-book,Resource-021,Medicine,23,,1
+2024-02-04,Student,E-book,Resource-008,Engineering,1200,20,0
+2024-01-13,Graduate Student,Journal,Resource-030,Law,23,,1
+2024-06-27,Graduate Student,E-book,Resource-028,Medicine,1200,,1
+2023-09-30,Graduate Student,Journal,Resource-008,Engineering,150,60,0
+2023-04-26,Staff,E-book,Resource-032,Education,40,45,0
+2024-09-13,Student,Article,Resource-022,Education,5,90,0
+2024-07-17,Graduate Student,Journal,Resource-039,Engineering,8,,1
+2023-05-08,Faculty,E-book,Resource-004,Computer Science,3,10,0
+2023-09-18,Staff,Journal,Resource-008,Engineering,23,10,0
+2024-08-05,Student,E-book,Resource-016,Engineering,23,90,0
+2023-08-06,Staff,Journal,Resource-014,Education,2,,1
+2023-11-25,Student,Journal,Resource-024,Law,23,90,0
+2023-08-30,Student,E-book,Resource-004,Medicine,12,20,0
+2024-09-04,Staff,Journal,Resource-008,Business,8,60,0
+2023-07-10,Graduate Student,Article,Resource-038,Education,150,,1
+2023-10-25,Faculty,E-book,Resource-009,Engineering,12,,1
+2024-08-15,Staff,Journal,Resource-028,Law,5,,1
+2023-01-09,Student,Journal,Resource-024,Law,5,45,0
+2024-10-25,Student,Journal,Resource-031,Law,1,60,0
+2023-03-22,Student,E-book,Resource-014,Engineering,40,10,0
+2024-10-18,Faculty,Article,Resource-005,Engineering,12,,1
+2024-12-07,Student,Journal,Resource-011,Education,12,10,0
+2024-09-25,Staff,Journal,Resource-024,Engineering,8,120,0
+2024-10-21,Graduate Student,E-book,Resource-013,Education,12,20,0
+2023-04-13,Graduate Student,Journal,Resource-035,Computer Science,23,60,0
+2023-11-29,Graduate Student,Journal,Resource-018,Engineering,1,45,0
+2023-04-19,Graduate Student,E-book,Resource-032,Computer Science,1,10,0
+2023-09-24,Student,E-book,Resource-007,Engineering,1200,90,0
+2024-06-01,Faculty,Journal,Resource-008,Medicine,150,90,0
+2023-06-09,Faculty,E-book,Resource-033,Engineering,1200,45,0
+2023-04-14,Graduate Student,E-book,Resource-020,Computer Science,2,60,0
+2024-01-14,Graduate Student,Journal,Resource-019,Computer Science,23,,1
+2024-01-29,Graduate Student,Journal,Resource-011,Business,3,45,0
+2023-07-02,Graduate Student,Journal,Resource-040,Law,2,45,0
+2024-12-13,Faculty,E-book,Resource-001,Engineering,3,,1
+2023-03-27,Student,E-book,Resource-025,Business,40,,1
+2023-03-05,Student,E-book,Resource-004,Medicine,1200,45,0
+2023-02-21,Student,Journal,Resource-037,Computer Science,5,90,0
+2023-04-21,Student,E-book,Resource-006,Engineering,23,,1
+2023-01-01,Student,Journal,Resource-022,Law,3,,1
+2023-03-10,Staff,E-book,Resource-006,Business,23,90,0
+2023-10-04,Student,Journal,Resource-026,Law,2,,1
+2023-01-13,Graduate Student,Journal,Resource-021,Computer Science,3,90,0
+2024-03-25,Student,Journal,Resource-004,Education,1200,60,0
+2023-12-04,Student,E-book,Resource-006,Education,3,45,0
+2023-04-29,Faculty,Journal,Resource-018,Education,2,20,0
+2023-04-26,Graduate Student,E-book,Resource-014,Computer Science,8,,1
+2024-12-11,Faculty,E-book,Resource-019,Engineering,23,90,0
+2024-02-27,Graduate Student,E-book,Resource-002,Computer Science,12,,1
+2024-04-06,Faculty,Journal,Resource-020,Computer Science,8,20,0
+2024-03-22,Staff,E-book,Resource-040,Medicine,1200,90,0
+2024-07-10,Student,Journal,Resource-008,Medicine,2,20,0
+2024-11-08,Faculty,E-book,Resource-027,Business,23,120,0
+2023-10-07,Graduate Student,E-book,Resource-008,Engineering,1200,45,0
+2023-04-08,Graduate Student,E-book,Resource-014,Education,2,,1
+2024-01-03,Student,E-book,Resource-012,Engineering,23,90,0
+2023-01-13,Student,E-book,Resource-026,Law,3,,1
+2024-02-07,Graduate Student,E-book,Resource-001,Engineering,40,120,0
+2023-11-17,Student,Journal,Resource-028,Engineering,5,45,0
+2023-02-10,Graduate Student,E-book,Resource-040,Business,40,10,0
+2024-10-29,Student,Journal,Resource-031,Medicine,1200,120,0
+2023-02-23,Graduate Student,E-book,Resource-005,Medicine,150,60,0
+2024-04-04,Graduate Student,Article,Resource-004,Business,12,,1
+2023-09-04,Student,Article,Resource-039,Computer Science,5,45,0
+2023-05-29,Graduate Student,E-book,Resource-028,Business,8,20,0
+2023-10-24,Faculty,Article,Resource-014,Education,2,120,0
+2023-07-02,Graduate Student,Article,Resource-015,Law,40,60,0
+2024-07-18,Student,E-book,Resource-036,Education,12,20,0
+2024-06-07,Student,E-book,Resource-030,Law,1200,20,0
+2024-10-28,Student,E-book,Resource-012,Law,23,60,0
+2023-08-26,Student,E-book,Resource-034,Law,12,60,0
+2024-09-08,Student,Journal,Resource-038,Computer Science,12,10,0
+2024-11-21,Graduate Student,Article,Resource-030,Engineering,2,45,0
+2023-12-21,Staff,Journal,Resource-024,Computer Science,1,120,0
+2024-07-25,Graduate Student,Article,Resource-037,Education,150,45,0
+2024-09-18,Staff,Journal,Resource-033,Business,23,,1
+2024-12-22,Student,Journal,Resource-001,Computer Science,23,,1
+2024-08-15,Faculty,E-book,Resource-023,Business,12,,1
+2023-06-25,Graduate Student,E-book,Resource-013,Business,3,90,0
+2024-12-25,Graduate Student,E-book,Resource-007,Computer Science,1,90,0
+2023-08-02,Student,E-book,Resource-002,Law,12,,1
+2024-02-25,Student,Journal,Resource-015,Law,40,10,0
+2023-12-31,Graduate Student,E-book,Resource-032,Computer Science,1200,120,0
+2024-05-23,Student,Journal,Resource-032,Business,3,,1
+2023-02-10,Student,Article,Resource-035,Engineering,5,120,0
+2023-05-24,Graduate Student,Journal,Resource-040,Computer Science,150,,1
+2023-12-28,Graduate Student,Article,Resource-021,Law,8,120,0
+2023-05-03,Graduate Student,Journal,Resource-028,Law,2,60,0
+2024-05-24,Faculty,E-book,Resource-016,Business,5,,1
+2023-01-17,Student,Journal,Resource-022,Engineering,150,20,0
+2024-11-20,Student,Journal,Resource-002,Education,1,,1
+2024-12-22,Student,Article,Resource-003,Law,23,45,0
+2023-05-13,Student,E-book,Resource-002,Computer Science,2,45,0
+2024-04-03,Staff,E-book,Resource-028,Business,1,,1
+2024-06-29,Student,E-book,Resource-019,Engineering,40,120,0
+2023-01-12,Student,Article,Resource-020,Business,5,10,0
+2023-09-19,Student,E-book,Resource-003,Business,5,45,0
+2024-01-05,Graduate Student,Journal,Resource-001,Business,2,10,0
+2023-01-13,Student,E-book,Resource-024,Computer Science,8,,1
+2024-04-11,Graduate Student,E-book,Resource-009,Medicine,1200,,1
+2024-09-03,Student,Article,Resource-006,Medicine,12,120,0
+2024-01-22,Faculty,Journal,Resource-032,Education,2,90,0
+2024-07-21,Staff,E-book,Resource-005,Law,40,60,0
+2024-05-27,Graduate Student,E-book,Resource-039,Engineering,40,10,0
+2024-06-29,Student,E-book,Resource-033,Engineering,1200,120,0
+2023-08-19,Graduate Student,E-book,Resource-022,Education,1,10,0
+2024-05-28,Student,Journal,Resource-015,Law,23,10,0
+2023-04-27,Staff,Journal,Resource-026,Computer Science,150,120,0
+2024-11-24,Graduate Student,E-book,Resource-023,Law,1,,1
+2023-11-23,Student,Journal,Resource-021,Education,150,20,0
+2024-11-08,Graduate Student,E-book,Resource-039,Business,23,10,0
+2023-08-30,Graduate Student,E-book,Resource-002,Education,1200,,1
+2023-08-22,Student,E-book,Resource-004,Medicine,150,60,0
+2024-10-12,Faculty,Article,Resource-018,Medicine,2,20,0
+2023-02-26,Student,E-book,Resource-015,Business,12,120,0
+2023-10-01,Graduate Student,Journal,Resource-038,Medicine,8,10,0
+2024-04-11,Faculty,Journal,Resource-011,Education,40,90,0
+2023-05-19,Student,Journal,Resource-009,Law,2,10,0
+2024-11-13,Graduate Student,Journal,Resource-005,Education,1,10,0
+2023-06-27,Graduate Student,Article,Resource-032,Medicine,8,120,0
+2023-10-14,Graduate Student,Journal,Resource-028,Law,2,10,0
+2024-05-10,Student,Journal,Resource-009,Business,2,45,0
+2023-11-04,Faculty,Journal,Resource-027,Business,40,,1
+2023-03-26,Staff,Journal,Resource-001,Education,2,10,0
+2023-09-06,Graduate Student,Article,Resource-019,Law,3,10,0
+2023-01-30,Graduate Student,Journal,Resource-028,Business,40,,1
+2024-11-04,Graduate Student,E-book,Resource-004,Computer Science,8,120,0
+2023-08-22,Faculty,Journal,Resource-033,Medicine,150,60,0
+2023-09-25,Staff,E-book,Resource-019,Business,23,20,0
+2023-04-18,Staff,E-book,Resource-016,Education,5,,1
+2023-09-11,Staff,E-book,Resource-007,Law,2,45,0
+2023-05-08,Graduate Student,Journal,Resource-004,Computer Science,3,90,0
+2023-09-09,Graduate Student,E-book,Resource-010,Medicine,8,,1
+2024-01-26,Student,Journal,Resource-009,Business,40,120,0
+2023-04-04,Graduate Student,E-book,Resource-017,Computer Science,3,,1
+2024-10-14,Student,E-book,Resource-002,Computer Science,2,,1
+2023-01-12,Staff,Article,Resource-038,Law,40,,1
+2023-02-24,Student,Article,Resource-020,Engineering,1,20,0
+2023-06-17,Student,Article,Resource-024,Law,23,60,0
+2024-07-27,Student,E-book,Resource-027,Medicine,8,45,0
+2024-12-02,Student,Journal,Resource-020,Education,12,90,0
+2023-05-26,Graduate Student,E-book,Resource-021,Education,23,10,0
+2024-03-25,Faculty,E-book,Resource-040,Medicine,12,20,0
+2023-03-03,Faculty,Article,Resource-020,Education,150,,1
+2023-07-07,Faculty,E-book,Resource-038,Business,5,,1
+2023-12-23,Student,Article,Resource-022,Engineering,150,,1
+2024-06-04,Graduate Student,Journal,Resource-021,Computer Science,150,,1
+2024-05-24,Student,Journal,Resource-014,Law,150,,1
+2023-09-23,Graduate Student,Article,Resource-031,Engineering,8,45,0
+2024-05-15,Staff,E-book,Resource-038,Education,40,45,0
+2023-02-04,Staff,E-book,Resource-025,Computer Science,8,10,0
+2024-02-04,Student,Journal,Resource-024,Law,8,20,0
+2023-08-01,Graduate Student,Article,Resource-019,Education,40,20,0
+2024-01-24,Student,E-book,Resource-002,Computer Science,1,20,0
+2023-06-10,Student,Journal,Resource-028,Law,12,45,0
+2023-04-05,Graduate Student,E-book,Resource-010,Education,23,,1
+2023-09-16,Student,Journal,Resource-009,Education,40,,1
+2024-11-15,Student,Article,Resource-026,Engineering,2,45,0
+2023-08-11,Student,Article,Resource-038,Engineering,3,120,0
+2023-09-10,Staff,Journal,Resource-037,Engineering,1200,45,0
+2023-06-09,Graduate Student,Journal,Resource-027,Education,5,60,0
+2023-09-26,Student,Article,Resource-023,Education,12,45,0
+2024-09-30,Student,E-book,Resource-029,Education,12,120,0
+2023-07-17,Student,Article,Resource-010,Law,2,45,0
+2023-04-20,Student,E-book,Resource-002,Engineering,150,,1
+2023-08-07,Staff,Journal,Resource-007,Engineering,1200,120,0
+2024-02-23,Student,E-book,Resource-025,Business,8,120,0
+2024-11-10,Faculty,Journal,Resource-015,Engineering,12,,1
+2023-05-06,Graduate Student,E-book,Resource-035,Law,1,20,0
+2024-09-09,Graduate Student,Article,Resource-022,Law,3,,1
+2024-01-01,Student,Journal,Resource-027,Law,3,90,0
+2024-05-08,Student,E-book,Resource-017,Education,8,,1
+2023-08-23,Student,Journal,Resource-034,Engineering,40,,1
+2024-09-14,Student,E-book,Resource-008,Engineering,23,90,0
+2023-01-13,Graduate Student,E-book,Resource-005,Medicine,3,60,0
+2023-07-18,Staff,Journal,Resource-025,Education,8,120,0
+2023-08-10,Staff,E-book,Resource-008,Business,40,,1
+2023-12-31,Faculty,E-book,Resource-005,Education,3,,1
+2024-04-09,Graduate Student,E-book,Resource-031,Education,5,,1
+2023-08-03,Student,Journal,Resource-031,Computer Science,5,20,0
+2023-10-09,Student,E-book,Resource-030,Business,2,90,0
+2024-09-13,Student,E-book,Resource-001,Education,1,60,0
+2023-03-02,Faculty,Article,Resource-031,Computer Science,40,,1
+2023-06-10,Student,E-book,Resource-039,Business,2,45,0
+2024-08-06,Student,E-book,Resource-021,Engineering,23,20,0
+2023-12-26,Student,E-book,Resource-011,Education,2,60,0
+2023-01-15,Graduate Student,E-book,Resource-039,Medicine,150,10,0
+2023-03-10,Graduate Student,E-book,Resource-015,Law,40,20,0
+2023-02-18,Staff,Article,Resource-023,Medicine,40,90,0
+2023-11-29,Faculty,E-book,Resource-037,Computer Science,12,45,0
+2023-11-07,Graduate Student,Journal,Resource-012,Education,12,,1
+2024-02-05,Student,Journal,Resource-012,Medicine,23,120,0
+2023-12-14,Graduate Student,Article,Resource-009,Business,2,10,0
+2023-11-12,Graduate Student,E-book,Resource-017,Law,5,45,0
+2023-05-30,Student,E-book,Resource-019,Business,2,60,0
+2024-08-10,Graduate Student,Journal,Resource-029,Law,8,,1
+2023-02-04,Student,Article,Resource-027,Education,40,120,0
+2024-06-07,Faculty,E-book,Resource-006,Business,12,60,0
+2024-02-09,Graduate Student,E-book,Resource-033,Medicine,23,20,0
+2024-10-01,Faculty,E-book,Resource-014,Education,5,60,0
+2024-04-29,Graduate Student,Journal,Resource-014,Engineering,1,,1
+2024-03-17,Faculty,E-book,Resource-017,Education,8,120,0
+2024-03-25,Student,E-book,Resource-003,Medicine,150,,1
+2024-10-05,Graduate Student,Journal,Resource-038,Medicine,1200,90,0
+2024-03-18,Student,Article,Resource-011,Engineering,1200,,1
+2023-08-02,Graduate Student,Journal,Resource-031,Engineering,12,10,0
+2023-03-16,Faculty,E-book,Resource-030,Computer Science,3,10,0
+2024-08-24,Graduate Student,E-book,Resource-022,Law,2,20,0
+2024-01-25,Graduate Student,Article,Resource-001,Education,1,,1
+2024-05-17,Faculty,E-book,Resource-014,Law,150,,1
+2023-07-27,Graduate Student,Article,Resource-026,Engineering,8,,1
+2024-10-31,Graduate Student,Journal,Resource-035,Education,5,,1
+2024-09-23,Graduate Student,E-book,Resource-032,Medicine,1200,120,0
+2024-03-12,Staff,E-book,Resource-018,Business,1,,1
+2023-09-11,Graduate Student,E-book,Resource-038,Computer Science,40,,1
+2024-11-07,Staff,Journal,Resource-029,Engineering,40,45,0
+2024-11-07,Staff,Journal,Resource-012,Law,23,,1
+2024-01-02,Student,E-book,Resource-017,Computer Science,40,45,0
+2024-05-28,Graduate Student,Journal,Resource-032,Engineering,23,90,0
+2023-03-10,Graduate Student,E-book,Resource-005,Education,8,,1
+2023-04-22,Student,E-book,Resource-037,Engineering,1200,60,0
+2023-03-26,Student,Journal,Resource-038,Law,3,,1
+2023-06-13,Staff,Article,Resource-008,Computer Science,2,10,0
+2023-05-22,Graduate Student,E-book,Resource-027,Education,1,45,0
+2024-05-09,Student,Article,Resource-030,Business,2,120,0
+2024-02-04,Faculty,E-book,Resource-037,Education,1,60,0
+2023-04-12,Graduate Student,Journal,Resource-026,Business,23,120,0
+2024-11-14,Graduate Student,Journal,Resource-028,Business,40,60,0
+2024-02-15,Faculty,E-book,Resource-009,Computer Science,8,60,0
+2024-05-27,Staff,E-book,Resource-022,Education,12,20,0
+2023-07-09,Faculty,Journal,Resource-035,Business,2,10,0
+2024-06-25,Student,Journal,Resource-024,Medicine,3,90,0
+2023-10-10,Student,Article,Resource-036,Medicine,3,,1
+2024-12-09,Faculty,Journal,Resource-030,Engineering,1,90,0
+2024-10-22,Student,E-book,Resource-025,Business,150,120,0
+2023-05-24,Faculty,E-book,Resource-016,Engineering,8,60,0
+2023-03-31,Student,Journal,Resource-013,Engineering,8,,1
+2023-09-05,Graduate Student,Journal,Resource-017,Computer Science,1,10,0
+2024-02-15,Graduate Student,Journal,Resource-032,Business,12,90,0
+2024-01-16,Faculty,Journal,Resource-007,Engineering,3,45,0
+2023-03-18,Staff,E-book,Resource-023,Education,8,,1
+2024-12-25,Staff,Journal,Resource-035,Computer Science,150,,1
+2024-10-27,Student,E-book,Resource-023,Law,150,10,0
+2024-03-10,Graduate Student,Journal,Resource-037,Engineering,1200,120,0
+2024-12-28,Staff,Article,Resource-035,Computer Science,150,45,0
+2023-12-01,Faculty,Journal,Resource-038,Computer Science,23,120,0
+2024-03-18,Graduate Student,Article,Resource-031,Education,3,60,0
+2024-12-21,Faculty,E-book,Resource-009,Law,3,60,0
+2024-06-21,Staff,E-book,Resource-028,Education,12,60,0
+2024-08-01,Student,Article,Resource-032,Computer Science,1200,,1
+2024-09-13,Graduate Student,Article,Resource-009,Business,1,90,0
+2023-07-12,Student,E-book,Resource-008,Engineering,150,60,0
+2024-10-14,Graduate Student,Article,Resource-025,Business,2,120,0
+2023-11-09,Student,E-book,Resource-026,Engineering,8,20,0
+2024-03-11,Faculty,E-book,Resource-023,Engineering,23,,1
+2024-06-18,Staff,E-book,Resource-021,Engineering,3,120,0
+2024-11-20,Student,E-book,Resource-004,Business,150,,1
+2023-11-18,Graduate Student,E-book,Resource-005,Education,12,90,0
+2023-10-08,Faculty,E-book,Resource-013,Business,3,,1
+2023-02-20,Faculty,E-book,Resource-016,Law,40,10,0
+2024-06-11,Faculty,Journal,Resource-002,Education,1,120,0
+2023-09-29,Student,E-book,Resource-040,Engineering,8,,1
+2024-04-24,Student,E-book,Resource-022,Education,40,,1
+2024-12-07,Staff,Article,Resource-015,Medicine,5,20,0
+2024-03-22,Student,Journal,Resource-009,Medicine,12,60,0
+2024-01-01,Graduate Student,Journal,Resource-007,Business,40,45,0
+2024-04-24,Staff,Journal,Resource-007,Medicine,2,,1
+2024-11-30,Graduate Student,E-book,Resource-039,Law,5,90,0
+2023-07-03,Graduate Student,E-book,Resource-007,Computer Science,40,20,0
+2023-09-18,Staff,E-book,Resource-031,Computer Science,5,90,0
+2024-05-31,Student,E-book,Resource-037,Medicine,3,60,0
+2023-05-15,Student,Article,Resource-039,Medicine,1200,20,0
+2023-06-01,Student,E-book,Resource-021,Education,40,20,0
+2024-11-14,Graduate Student,Article,Resource-006,Computer Science,2,20,0
+2024-11-20,Staff,Article,Resource-021,Law,3,10,0
+2023-04-01,Graduate Student,E-book,Resource-013,Business,1,,1
+2023-09-15,Student,E-book,Resource-037,Business,5,45,0
+2024-08-25,Graduate Student,Article,Resource-001,Law,2,20,0
+2023-02-27,Staff,Article,Resource-033,Medicine,40,20,0
+2023-11-23,Faculty,Journal,Resource-035,Law,3,10,0
+2024-11-15,Student,E-book,Resource-035,Education,40,,1
+2023-08-12,Student,E-book,Resource-028,Education,1,,1
+2024-10-11,Student,Journal,Resource-029,Medicine,3,120,0
+2023-10-18,Staff,E-book,Resource-036,Computer Science,23,60,0
+2024-04-18,Graduate Student,Journal,Resource-014,Business,1,,1
+2023-07-08,Graduate Student,Article,Resource-027,Law,8,45,0
+2023-10-19,Student,E-book,Resource-022,Medicine,2,120,0
+2024-04-21,Graduate Student,Journal,Resource-024,Computer Science,12,45,0
+2024-05-26,Student,Journal,Resource-024,Business,23,60,0
+2023-12-02,Graduate Student,E-book,Resource-015,Law,23,,1
+2023-11-19,Student,E-book,Resource-034,Medicine,3,,1
+2024-10-14,Student,E-book,Resource-009,Education,3,,1
+2023-04-05,Student,E-book,Resource-013,Education,8,60,0
+2024-10-18,Staff,E-book,Resource-018,Medicine,3,,1
+2023-10-19,Student,E-book,Resource-040,Engineering,3,45,0
+2023-02-17,Student,E-book,Resource-038,Medicine,150,,1
+2023-05-05,Student,E-book,Resource-020,Business,1,20,0
+2024-09-12,Graduate Student,E-book,Resource-006,Law,3,,1
+2024-11-20,Graduate Student,E-book,Resource-030,Education,8,20,0
+2024-11-24,Faculty,Journal,Resource-035,Computer Science,1200,,1
+2024-11-06,Student,Journal,Resource-002,Medicine,8,60,0
+2024-03-24,Staff,Journal,Resource-026,Business,150,,1
+2024-09-14,Student,E-book,Resource-037,Medicine,8,20,0
+2023-08-04,Student,E-book,Resource-002,Law,150,20,0
+2023-12-01,Staff,E-book,Resource-037,Law,12,45,0
+2023-07-08,Graduate Student,E-book,Resource-021,Engineering,23,20,0
+2023-06-12,Student,Journal,Resource-035,Business,40,,1
+2024-04-29,Student,E-book,Resource-016,Medicine,1,45,0
+2024-10-15,Staff,E-book,Resource-003,Medicine,8,60,0
+2023-04-13,Student,Journal,Resource-004,Medicine,8,120,0
+2024-06-09,Staff,Article,Resource-034,Education,23,,1
+2024-06-18,Graduate Student,E-book,Resource-039,Engineering,40,90,0
+2023-01-20,Faculty,E-book,Resource-006,Law,5,120,0
+2024-03-13,Student,E-book,Resource-018,Engineering,1200,10,0
+2024-07-28,Student,E-book,Resource-035,Law,150,,1
+2024-07-11,Student,E-book,Resource-018,Education,1,,1
+2024-03-06,Staff,Journal,Resource-039,Engineering,1200,,1
+2024-10-08,Student,E-book,Resource-002,Law,1200,,1
+2024-01-30,Student,E-book,Resource-001,Business,5,,1
+2023-09-04,Student,E-book,Resource-026,Computer Science,1200,,1
+2024-11-26,Faculty,E-book,Resource-006,Education,2,10,0
+2024-05-11,Faculty,Journal,Resource-028,Computer Science,1,,1
+2023-07-11,Graduate Student,Journal,Resource-002,Education,1,20,0
+2023-04-11,Faculty,Article,Resource-001,Medicine,40,45,0
+2024-12-16,Student,Article,Resource-006,Education,1,120,0
+2024-01-21,Graduate Student,E-book,Resource-034,Engineering,12,20,0
+2023-09-21,Student,E-book,Resource-005,Medicine,5,90,0
+2023-10-19,Student,Journal,Resource-004,Computer Science,40,90,0
+2023-01-12,Student,E-book,Resource-004,Engineering,3,90,0
+2024-09-30,Faculty,E-book,Resource-035,Law,5,120,0
+2023-07-26,Student,E-book,Resource-014,Law,8,90,0
+2023-04-26,Graduate Student,Journal,Resource-014,Computer Science,23,10,0
+2023-09-29,Student,E-book,Resource-012,Law,2,20,0
+2024-04-06,Student,E-book,Resource-011,Engineering,23,,1
+2023-08-14,Faculty,E-book,Resource-019,Medicine,2,,1
+2024-06-25,Staff,Article,Resource-002,Medicine,5,,1
+2023-03-27,Graduate Student,Journal,Resource-030,Computer Science,23,10,0
+2023-05-19,Faculty,Journal,Resource-017,Engineering,1200,45,0
+2024-03-18,Student,E-book,Resource-003,Computer Science,40,,1
+2023-03-27,Student,E-book,Resource-019,Engineering,40,45,0
+2024-01-05,Graduate Student,E-book,Resource-004,Education,5,,1
+2023-12-17,Faculty,E-book,Resource-033,Computer Science,1,45,0
+2023-06-17,Student,E-book,Resource-032,Medicine,150,60,0
+2024-03-22,Student,Journal,Resource-015,Law,40,10,0
+2024-10-28,Graduate Student,E-book,Resource-022,Business,40,120,0
+2023-11-26,Staff,E-book,Resource-029,Computer Science,12,10,0
+2024-04-10,Student,Journal,Resource-012,Law,1200,,1
+2023-01-27,Student,E-book,Resource-024,Engineering,2,90,0
+2023-04-03,Graduate Student,E-book,Resource-028,Engineering,3,,1
+2024-01-28,Faculty,E-book,Resource-024,Education,150,,1
+2023-07-03,Student,E-book,Resource-031,Business,8,,1
+2024-05-01,Student,Journal,Resource-018,Computer Science,2,60,0
+2024-03-26,Student,Article,Resource-006,Engineering,1200,60,0
+2023-09-18,Student,E-book,Resource-020,Education,1,120,0
+2024-12-02,Faculty,E-book,Resource-037,Law,2,90,0
+2023-05-08,Student,Journal,Resource-032,Business,2,45,0
+2024-04-20,Graduate Student,E-book,Resource-009,Education,40,10,0
+2024-08-01,Student,Journal,Resource-010,Medicine,23,10,0
+2024-04-05,Graduate Student,Journal,Resource-003,Medicine,23,10,0
+2023-06-06,Graduate Student,E-book,Resource-020,Law,5,45,0
+2024-05-31,Graduate Student,E-book,Resource-010,Engineering,3,120,0
+2024-09-24,Student,Journal,Resource-018,Law,12,120,0
+2024-07-31,Student,Journal,Resource-032,Business,150,20,0
+2024-04-14,Student,Article,Resource-022,Engineering,3,20,0
+2024-12-01,Student,Journal,Resource-016,Business,1,,1
+2024-11-12,Graduate Student,Journal,Resource-020,Education,23,,1
+2023-10-21,Staff,E-book,Resource-038,Law,150,20,0
+2023-08-27,Graduate Student,E-book,Resource-016,Law,12,60,0
+2023-03-21,Staff,Journal,Resource-011,Law,150,60,0
+2024-04-29,Graduate Student,E-book,Resource-001,Engineering,5,20,0
+2024-10-07,Staff,Journal,Resource-013,Computer Science,3,,1
+2023-10-04,Student,E-book,Resource-024,Law,1,,1
+2024-12-07,Student,Journal,Resource-014,Business,5,120,0
+2023-06-25,Student,E-book,Resource-030,Engineering,150,20,0
+2023-10-18,Student,Article,Resource-020,Law,8,45,0
+2023-10-05,Student,Journal,Resource-022,Computer Science,8,10,0
+2024-08-12,Staff,Article,Resource-019,Business,8,90,0
+2023-03-24,Graduate Student,Article,Resource-020,Engineering,150,45,0
+2023-09-01,Student,E-book,Resource-040,Business,150,,1
+2023-05-06,Faculty,E-book,Resource-017,Law,23,60,0
+2024-02-01,Faculty,Journal,Resource-012,Education,8,,1
+2024-03-27,Faculty,Journal,Resource-032,Education,5,120,0
+2024-10-22,Staff,E-book,Resource-008,Computer Science,1200,10,0
+2024-01-13,Staff,Journal,Resource-012,Business,2,20,0
+2023-02-19,Graduate Student,E-book,Resource-013,Engineering,12,90,0
+2023-01-27,Staff,E-book,Resource-016,Business,150,,1
+2024-07-01,Student,E-book,Resource-005,Engineering,23,45,0
+2024-10-09,Student,Article,Resource-038,Medicine,23,,1
+2023-04-27,Staff,E-book,Resource-029,Law,1,90,0
+2024-09-13,Faculty,Journal,Resource-039,Computer Science,2,20,0
+2024-01-31,Graduate Student,E-book,Resource-029,Computer Science,12,,1
+2023-12-25,Graduate Student,E-book,Resource-009,Engineering,1200,,1
+2023-03-25,Graduate Student,E-book,Resource-012,Business,23,,1
+2023-06-19,Staff,Journal,Resource-015,Education,150,90,0
+2023-05-17,Staff,E-book,Resource-017,Education,2,10,0
+2024-12-19,Graduate Student,Journal,Resource-040,Computer Science,1200,,1
+2024-01-25,Graduate Student,E-book,Resource-003,Education,1200,60,0
+2024-10-24,Student,E-book,Resource-026,Business,2,45,0
+2024-10-19,Student,E-book,Resource-035,Medicine,40,,1
+2023-03-11,Student,E-book,Resource-039,Education,12,20,0
+2024-09-06,Staff,Article,Resource-028,Law,8,45,0
+2024-05-16,Graduate Student,Journal,Resource-031,Business,1200,10,0
+2024-11-06,Staff,Journal,Resource-002,Medicine,1200,20,0
+2023-11-16,Student,Journal,Resource-018,Education,2,,1
+2024-11-19,Graduate Student,E-book,Resource-015,Computer Science,150,,1
+2023-08-31,Student,E-book,Resource-034,Law,12,60,0
+2024-07-18,Student,E-book,Resource-040,Medicine,23,60,0
+2023-08-05,Student,Journal,Resource-021,Medicine,12,60,0
+2023-06-25,Graduate Student,E-book,Resource-025,Education,2,,1
+2024-11-10,Student,Journal,Resource-002,Business,3,120,0
+2023-10-12,Graduate Student,Journal,Resource-015,Education,12,10,0
+2024-02-20,Graduate Student,E-book,Resource-016,Engineering,12,,1
+2024-04-09,Student,E-book,Resource-021,Medicine,1200,120,0
+2023-08-17,Graduate Student,Article,Resource-023,Education,40,45,0
+2023-06-08,Graduate Student,Article,Resource-036,Engineering,12,,1
+2024-03-05,Student,Article,Resource-032,Computer Science,40,120,0
+2023-06-23,Student,Journal,Resource-018,Law,3,90,0
+2024-12-03,Graduate Student,Journal,Resource-026,Engineering,23,20,0
+2023-09-18,Student,E-book,Resource-034,Engineering,1200,10,0
+2023-10-03,Graduate Student,E-book,Resource-022,Education,1,10,0
+2023-03-26,Student,E-book,Resource-031,Education,3,60,0
+2023-08-15,Student,Journal,Resource-031,Engineering,150,120,0
+2024-12-23,Staff,E-book,Resource-020,Business,5,90,0
+2024-03-20,Faculty,E-book,Resource-010,Computer Science,3,,1
+2024-02-12,Student,E-book,Resource-034,Medicine,5,,1
+2024-06-22,Faculty,E-book,Resource-025,Engineering,40,,1
+2024-09-09,Student,E-book,Resource-007,Education,5,120,0
+2024-09-19,Student,E-book,Resource-015,Computer Science,2,60,0
+2024-05-31,Student,E-book,Resource-016,Education,12,10,0
+2024-10-30,Student,E-book,Resource-039,Engineering,23,,1
+2023-03-31,Student,Article,Resource-011,Education,5,90,0
+2023-03-10,Student,Article,Resource-027,Medicine,1,60,0
+2024-04-13,Graduate Student,Journal,Resource-025,Business,40,60,0
+2024-01-01,Student,E-book,Resource-033,Computer Science,12,90,0
+2024-09-20,Student,E-book,Resource-008,Business,12,120,0
+2023-02-21,Graduate Student,E-book,Resource-014,Education,3,20,0
+2023-02-20,Student,E-book,Resource-013,Engineering,150,20,0
+2023-07-30,Student,Journal,Resource-021,Business,12,10,0
+2023-01-30,Graduate Student,E-book,Resource-028,Medicine,40,,1
+2024-03-08,Student,E-book,Resource-008,Law,1,45,0
+2023-11-01,Student,E-book,Resource-027,Medicine,8,60,0
+2024-07-29,Student,Journal,Resource-038,Law,5,45,0
+2023-09-13,Student,Journal,Resource-037,Business,1,,1
+2024-05-04,Student,E-book,Resource-024,Computer Science,3,120,0
+2024-04-09,Faculty,E-book,Resource-035,Business,40,20,0
+2024-06-27,Student,Article,Resource-038,Education,150,10,0
+2024-09-09,Student,E-book,Resource-040,Law,12,60,0
+2023-03-10,Graduate Student,E-book,Resource-028,Law,1200,60,0
+2023-11-26,Student,E-book,Resource-017,Education,3,,1
+2024-01-15,Faculty,Journal,Resource-032,Law,3,20,0
+2024-01-10,Faculty,Journal,Resource-031,Computer Science,12,10,0
+2024-09-05,Graduate Student,Journal,Resource-029,Law,12,10,0
+2024-09-22,Graduate Student,E-book,Resource-009,Law,5,20,0
+2024-12-15,Graduate Student,Article,Resource-005,Law,1,,1
+2024-05-10,Graduate Student,Article,Resource-028,Engineering,1,60,0
+2024-11-20,Student,Article,Resource-020,Computer Science,5,,1
+2024-05-14,Staff,E-book,Resource-023,Computer Science,1200,120,0
+2023-11-28,Student,Article,Resource-033,Law,3,45,0
+2024-11-13,Staff,Article,Resource-033,Medicine,5,90,0
+2023-04-03,Faculty,Journal,Resource-005,Medicine,12,60,0
+2024-01-03,Graduate Student,Journal,Resource-027,Business,40,,1
+2024-03-07,Student,Journal,Resource-016,Business,23,90,0
+2023-09-02,Graduate Student,Journal,Resource-024,Computer Science,23,120,0
+2023-05-03,Student,E-book,Resource-038,Computer Science,23,,1
+2024-03-01,Graduate Student,E-book,Resource-033,Business,5,,1
+2024-01-18,Student,E-book,Resource-010,Education,23,10,0
+2024-12-27,Graduate Student,Journal,Resource-025,Law,23,60,0
+2024-05-12,Graduate Student,Journal,Resource-039,Education,150,60,0
+2023-07-22,Graduate Student,E-book,Resource-032,Computer Science,2,20,0
+2023-09-24,Graduate Student,E-book,Resource-037,Engineering,5,20,0
+2024-03-08,Student,E-book,Resource-031,Computer Science,8,,1
+2024-02-20,Staff,E-book,Resource-007,Medicine,1200,10,0
+2024-08-07,Student,Article,Resource-002,Medicine,150,20,0
+2024-11-14,Student,Journal,Resource-010,Medicine,12,,1
+2023-07-17,Staff,E-book,Resource-023,Medicine,1,45,0
+2024-04-10,Student,Journal,Resource-034,Business,12,120,0
+2023-03-08,Student,E-book,Resource-011,Law,1,10,0
+2023-07-28,Graduate Student,Journal,Resource-012,Engineering,1,,1
+2023-11-08,Student,Article,Resource-015,Business,23,,1
+2024-02-28,Student,E-book,Resource-001,Education,2,,1
+2024-07-07,Student,Article,Resource-038,Law,1,60,0
+2024-06-01,Faculty,E-book,Resource-013,Computer Science,23,120,0
+2024-12-28,Faculty,E-book,Resource-030,Engineering,2,,1
+2024-09-09,Staff,Journal,Resource-025,Law,1,20,0
+2023-08-23,Staff,E-book,Resource-033,Business,23,90,0
+2024-10-27,Faculty,Journal,Resource-018,Business,5,,1
+2023-01-11,Staff,Journal,Resource-004,Law,5,,1
+2023-06-27,Graduate Student,E-book,Resource-023,Medicine,1200,20,0
+2024-11-13,Graduate Student,Article,Resource-022,Law,2,20,0
+2024-12-06,Staff,E-book,Resource-038,Medicine,40,45,0
+2023-02-18,Faculty,Journal,Resource-036,Medicine,5,,1
+2024-04-12,Graduate Student,E-book,Resource-019,Medicine,2,,1
+2024-07-08,Faculty,E-book,Resource-033,Education,1200,120,0
+2023-06-23,Student,E-book,Resource-038,Business,1,10,0
+2024-03-28,Student,Journal,Resource-006,Computer Science,40,90,0
+2023-12-27,Faculty,E-book,Resource-009,Engineering,40,45,0
+2023-04-22,Student,E-book,Resource-009,Education,1200,120,0
+2023-11-09,Student,Article,Resource-017,Business,150,90,0
+2024-04-14,Student,Article,Resource-016,Medicine,40,60,0
+2023-12-18,Student,Article,Resource-038,Law,12,,1
+2024-12-15,Student,Journal,Resource-033,Medicine,12,120,0
+2023-05-26,Graduate Student,E-book,Resource-038,Law,5,120,0
+2024-01-28,Student,E-book,Resource-030,Business,1,90,0
+2024-03-01,Student,E-book,Resource-027,Business,23,,1
+2024-12-23,Student,E-book,Resource-009,Medicine,150,10,0
+2023-08-17,Student,E-book,Resource-001,Computer Science,5,90,0
+2024-02-10,Student,E-book,Resource-013,Medicine,40,20,0
+2023-08-17,Staff,E-book,Resource-027,Engineering,8,90,0
+2023-01-01,Student,E-book,Resource-023,Law,40,90,0
+2024-11-06,Faculty,Journal,Resource-032,Engineering,12,45,0
+2023-02-04,Faculty,E-book,Resource-005,Engineering,12,60,0
+2023-09-15,Staff,Journal,Resource-035,Business,1200,45,0
+2023-09-04,Staff,Journal,Resource-008,Education,1,90,0
+2023-06-14,Student,Journal,Resource-012,Computer Science,12,,1
+2024-03-05,Student,Article,Resource-003,Education,3,60,0
+2023-12-02,Graduate Student,E-book,Resource-019,Computer Science,150,,1
+2023-05-06,Student,E-book,Resource-002,Law,12,60,0
+2024-08-16,Student,Journal,Resource-033,Medicine,1,10,0
+2023-09-21,Student,E-book,Resource-032,Engineering,23,120,0
+2023-09-07,Student,E-book,Resource-036,Education,23,20,0
+2023-10-10,Faculty,E-book,Resource-037,Education,2,,1
+2024-05-24,Student,E-book,Resource-023,Computer Science,2,20,0
+2023-05-09,Student,E-book,Resource-005,Law,150,120,0
+2023-03-30,Faculty,E-book,Resource-001,Business,1200,,1
+2023-06-20,Staff,Journal,Resource-040,Education,1200,45,0
+2024-08-26,Student,Journal,Resource-035,Engineering,1,20,0
+2024-11-26,Student,Article,Resource-025,Medicine,23,60,0
+2024-06-20,Graduate Student,E-book,Resource-002,Engineering,1200,10,0
+2024-07-31,Staff,E-book,Resource-019,Education,1200,20,0
+2024-12-17,Faculty,E-book,Resource-027,Computer Science,5,,1
+2023-06-14,Student,E-book,Resource-012,Medicine,1200,120,0
+2024-01-27,Student,E-book,Resource-020,Medicine,5,10,0
+2024-07-18,Graduate Student,E-book,Resource-005,Engineering,12,,1
+2024-06-05,Graduate Student,Journal,Resource-026,Medicine,23,,1
+2024-05-20,Faculty,Journal,Resource-039,Law,2,120,0
+2023-02-04,Faculty,Journal,Resource-021,Engineering,5,,1
+2023-10-04,Student,Article,Resource-001,Engineering,1,90,0
+2024-03-03,Staff,E-book,Resource-039,Education,1,60,0
+2023-06-23,Student,Journal,Resource-021,Law,8,60,0
+2024-04-21,Graduate Student,Journal,Resource-027,Medicine,2,,1
+2023-09-22,Graduate Student,E-book,Resource-015,Law,12,,1
+2023-12-31,Graduate Student,E-book,Resource-034,Business,3,120,0
+2023-11-27,Faculty,E-book,Resource-008,Education,3,120,0
+2024-01-10,Graduate Student,Article,Resource-028,Computer Science,2,10,0
+2023-09-13,Graduate Student,Journal,Resource-028,Computer Science,5,45,0
+2024-03-06,Student,Article,Resource-027,Business,40,120,0
+2024-09-15,Student,E-book,Resource-038,Law,150,,1
+2023-09-23,Graduate Student,Journal,Resource-021,Engineering,23,10,0
+2023-02-22,Student,E-book,Resource-025,Law,5,45,0
+2024-12-05,Student,E-book,Resource-020,Education,5,90,0
+2024-01-04,Student,E-book,Resource-005,Medicine,3,45,0
+2023-12-12,Staff,E-book,Resource-035,Engineering,40,120,0
+2024-10-17,Student,E-book,Resource-030,Law,5,45,0
+2024-01-22,Staff,E-book,Resource-033,Law,2,120,0
+2024-01-22,Staff,Article,Resource-012,Medicine,1200,45,0
+2024-10-09,Faculty,E-book,Resource-018,Law,40,,1
+2024-07-27,Staff,Journal,Resource-007,Engineering,40,120,0
+2023-05-06,Graduate Student,Article,Resource-012,Computer Science,1200,45,0
+2023-05-23,Student,E-book,Resource-016,Medicine,150,10,0
+2023-04-08,Graduate Student,E-book,Resource-035,Business,150,45,0
+2023-11-22,Graduate Student,E-book,Resource-004,Computer Science,150,20,0
+2023-12-22,Student,Journal,Resource-010,Engineering,23,,1
+2024-05-01,Student,E-book,Resource-029,Education,5,45,0
+2024-07-13,Graduate Student,Journal,Resource-038,Medicine,23,10,0
+2024-10-31,Graduate Student,Article,Resource-024,Engineering,3,,1
+2024-06-21,Staff,Journal,Resource-021,Education,23,,1
+2023-10-27,Student,Article,Resource-034,Computer Science,5,60,0
+2023-08-04,Staff,E-book,Resource-034,Education,1,45,0
+2024-10-28,Staff,E-book,Resource-005,Engineering,8,120,0
+2023-07-27,Graduate Student,Journal,Resource-003,Education,5,,1
+2024-04-25,Graduate Student,E-book,Resource-016,Education,3,20,0
+2024-12-18,Graduate Student,E-book,Resource-032,Education,23,10,0
+2024-08-07,Graduate Student,Article,Resource-015,Engineering,2,60,0
+2023-08-23,Student,Journal,Resource-027,Law,2,,1
+2024-01-20,Faculty,E-book,Resource-024,Engineering,23,,1
+2023-11-10,Student,E-book,Resource-030,Education,2,10,0
+2024-01-23,Graduate Student,E-book,Resource-007,Education,3,,1
+2023-01-02,Student,Journal,Resource-027,Computer Science,150,60,0
+2024-11-06,Student,E-book,Resource-027,Medicine,1,,1
+2024-10-14,Graduate Student,E-book,Resource-033,Law,2,90,0
+2024-10-01,Graduate Student,E-book,Resource-020,Medicine,2,120,0
+2023-03-16,Faculty,Journal,Resource-019,Medicine,1,120,0
+2024-04-26,Staff,E-book,Resource-004,Computer Science,5,20,0
+2024-11-30,Graduate Student,Journal,Resource-037,Engineering,8,,1
+2023-12-21,Student,E-book,Resource-001,Medicine,8,10,0
+2023-06-25,Student,Article,Resource-002,Engineering,1200,,1
+2024-10-16,Student,E-book,Resource-035,Medicine,1,60,0
+2023-08-28,Graduate Student,E-book,Resource-017,Medicine,5,10,0
+2024-08-11,Student,Journal,Resource-036,Computer Science,12,120,0
+2023-10-27,Faculty,Article,Resource-036,Engineering,1200,,1
+2024-01-01,Graduate Student,Article,Resource-023,Education,3,,1
+2023-04-24,Student,E-book,Resource-027,Computer Science,40,90,0
+2023-06-20,Staff,Article,Resource-015,Computer Science,12,45,0
+2023-10-13,Student,E-book,Resource-011,Engineering,1200,45,0
+2023-02-16,Graduate Student,E-book,Resource-016,Medicine,3,90,0
+2024-06-01,Staff,Article,Resource-026,Engineering,8,120,0
+2023-09-21,Student,Article,Resource-036,Business,5,90,0
+2024-06-21,Faculty,Journal,Resource-017,Computer Science,1,,1
+2023-10-22,Faculty,Article,Resource-003,Engineering,150,20,0
+2023-01-21,Faculty,Journal,Resource-007,Law,12,45,0
+2024-08-21,Student,E-book,Resource-030,Education,1,10,0
+2023-06-24,Staff,E-book,Resource-019,Computer Science,2,,1
+2024-04-26,Staff,E-book,Resource-032,Computer Science,1200,120,0
+2023-01-11,Graduate Student,Journal,Resource-034,Business,1,,1
+2024-06-26,Staff,E-book,Resource-018,Engineering,23,60,0
+2024-02-19,Student,Journal,Resource-025,Engineering,23,60,0
+2023-10-27,Faculty,E-book,Resource-035,Computer Science,40,20,0
+2023-07-17,Student,E-book,Resource-023,Education,23,20,0
+2024-06-30,Faculty,E-book,Resource-024,Engineering,1200,,1
+2024-02-16,Graduate Student,Article,Resource-022,Education,1,,1
+2024-03-27,Staff,Journal,Resource-019,Medicine,12,,1
+2023-08-11,Faculty,E-book,Resource-030,Medicine,2,60,0
+2023-06-03,Student,E-book,Resource-016,Computer Science,8,90,0
+2024-01-30,Student,Journal,Resource-015,Education,8,,1
+2023-08-03,Student,Article,Resource-026,Business,1200,90,0
+2024-06-18,Faculty,Journal,Resource-030,Engineering,150,20,0
+2023-10-25,Faculty,Journal,Resource-032,Business,1,,1
+2024-04-11,Student,Article,Resource-029,Engineering,12,60,0
+2023-02-07,Faculty,Journal,Resource-030,Computer Science,8,90,0
+2024-09-09,Faculty,Journal,Resource-029,Business,8,60,0
+2024-09-16,Student,E-book,Resource-017,Computer Science,23,,1
+2023-12-18,Faculty,Article,Resource-038,Medicine,40,,1
+2023-02-22,Graduate Student,E-book,Resource-032,Business,150,10,0
+2024-03-15,Graduate Student,Article,Resource-011,Medicine,1200,10,0
+2024-12-02,Student,Journal,Resource-005,Medicine,150,90,0
+2024-08-13,Student,Journal,Resource-016,Engineering,1200,60,0
+2023-03-13,Graduate Student,E-book,Resource-029,Education,2,,1
+2024-03-05,Staff,E-book,Resource-031,Engineering,40,10,0
+2024-07-16,Graduate Student,E-book,Resource-011,Education,2,20,0
+2024-07-29,Student,E-book,Resource-037,Law,1200,45,0
+2024-08-19,Student,Journal,Resource-019,Computer Science,2,60,0
+2024-12-13,Graduate Student,E-book,Resource-030,Business,12,90,0
+2023-03-05,Student,E-book,Resource-034,Medicine,8,,1
+2024-01-13,Staff,Journal,Resource-017,Computer Science,1200,60,0
+2024-07-14,Student,E-book,Resource-018,Computer Science,2,45,0
+2024-03-31,Graduate Student,E-book,Resource-004,Engineering,12,20,0
+2023-11-16,Student,Journal,Resource-027,Medicine,1,90,0
+2023-06-30,Graduate Student,E-book,Resource-010,Law,150,45,0
+2023-07-31,Staff,Journal,Resource-039,Law,8,90,0
+2024-01-19,Staff,Article,Resource-013,Education,2,120,0
+2024-02-22,Graduate Student,Journal,Resource-030,Law,12,60,0
+2024-12-20,Student,Article,Resource-021,Computer Science,5,60,0
+2024-08-24,Student,Journal,Resource-032,Education,3,120,0
+2023-05-04,Student,Article,Resource-007,Medicine,150,120,0
+2023-10-24,Student,E-book,Resource-025,Computer Science,5,45,0
+2023-02-17,Staff,Article,Resource-026,Computer Science,8,,1
+2024-04-21,Staff,E-book,Resource-010,Computer Science,12,,1
+2024-08-12,Student,Article,Resource-021,Medicine,40,,1
+2024-02-25,Staff,E-book,Resource-037,Law,8,,1
+2024-09-14,Faculty,Article,Resource-007,Education,1,20,0
+2024-02-21,Student,E-book,Resource-023,Medicine,40,20,0
+2023-09-10,Student,E-book,Resource-033,Education,2,20,0
+2024-03-07,Staff,E-book,Resource-019,Business,8,20,0
+2024-04-23,Student,Article,Resource-014,Law,150,,1
+2024-09-27,Student,Article,Resource-023,Business,1,10,0
+2024-11-10,Graduate Student,E-book,Resource-040,Engineering,3,10,0
+2023-08-20,Student,Article,Resource-028,Law,2,20,0
+2024-03-25,Student,E-book,Resource-021,Business,23,45,0
+2024-10-12,Student,Article,Resource-027,Law,3,120,0
+2023-10-12,Faculty,Article,Resource-028,Engineering,5,120,0
+2024-04-22,Student,E-book,Resource-034,Education,150,45,0
+2023-12-07,Student,Journal,Resource-029,Computer Science,40,,1
+2023-10-31,Staff,E-book,Resource-021,Engineering,12,45,0
+2023-01-31,Graduate Student,Article,Resource-024,Law,40,,1
+2023-01-09,Graduate Student,E-book,Resource-036,Education,12,20,0
+2024-06-28,Student,E-book,Resource-013,Business,40,45,0
+2024-11-20,Faculty,Journal,Resource-012,Education,1200,120,0
+2024-07-28,Graduate Student,Journal,Resource-002,Engineering,23,60,0
+2024-01-28,Graduate Student,E-book,Resource-031,Computer Science,3,45,0
+2024-12-12,Student,Journal,Resource-034,Education,12,,1
+2024-08-25,Staff,E-book,Resource-018,Engineering,12,,1
+2023-12-09,Faculty,Journal,Resource-028,Computer Science,150,120,0
+2023-04-25,Staff,E-book,Resource-025,Computer Science,5,60,0
+2023-11-24,Student,E-book,Resource-010,Business,3,60,0
+2024-11-22,Student,Article,Resource-033,Computer Science,8,60,0
+2023-01-03,Student,Journal,Resource-029,Computer Science,2,120,0
+2024-09-22,Faculty,Article,Resource-017,Education,150,10,0
+2024-04-03,Graduate Student,Article,Resource-008,Law,8,120,0
+2024-02-16,Student,E-book,Resource-001,Education,150,,1
+2023-01-19,Graduate Student,E-book,Resource-022,Education,12,90,0
+2024-06-04,Student,E-book,Resource-019,Computer Science,1,45,0
+2023-12-15,Student,Article,Resource-004,Computer Science,1,120,0
+2024-01-21,Student,Article,Resource-028,Education,5,120,0
+2024-08-27,Student,E-book,Resource-027,Engineering,1,10,0
+2024-08-05,Student,E-book,Resource-019,Law,8,20,0
+2024-04-03,Student,E-book,Resource-023,Education,23,20,0
+2024-06-20,Staff,E-book,Resource-040,Computer Science,5,20,0
+2024-08-21,Student,Journal,Resource-010,Medicine,12,20,0
+2023-09-08,Student,Journal,Resource-024,Business,5,,1
+2024-12-04,Staff,E-book,Resource-032,Medicine,12,10,0
+2023-08-05,Graduate Student,E-book,Resource-020,Education,1,90,0
+2024-05-28,Staff,E-book,Resource-023,Computer Science,1200,120,0
+2024-06-25,Student,Journal,Resource-021,Law,23,,1
+2023-05-14,Student,E-book,Resource-036,Medicine,3,10,0
+2024-01-30,Staff,E-book,Resource-014,Engineering,8,,1
+2024-01-07,Student,Journal,Resource-001,Medicine,40,90,0
+2024-05-31,Faculty,E-book,Resource-024,Computer Science,5,45,0
+2024-10-10,Staff,Journal,Resource-034,Law,8,120,0
+2024-08-01,Student,E-book,Resource-028,Education,150,10,0
+2024-01-28,Graduate Student,Article,Resource-039,Engineering,12,20,0
+2023-05-26,Student,Journal,Resource-035,Engineering,40,20,0
+2023-03-26,Student,Journal,Resource-014,Business,3,20,0
+2023-12-14,Student,E-book,Resource-033,Computer Science,40,120,0
+2023-04-01,Staff,E-book,Resource-037,Computer Science,40,120,0
+2024-01-07,Student,Journal,Resource-019,Medicine,1,,1
+2024-04-10,Graduate Student,E-book,Resource-019,Engineering,5,120,0
+2024-09-28,Student,E-book,Resource-008,Engineering,2,,1
+2024-11-09,Student,Journal,Resource-028,Law,23,90,0
+2024-05-13,Student,E-book,Resource-007,Law,8,120,0
+2024-11-08,Faculty,E-book,Resource-016,Engineering,1,90,0
+2024-07-25,Faculty,Journal,Resource-031,Law,3,10,0
+2024-05-02,Graduate Student,E-book,Resource-009,Law,1200,20,0
+2023-08-05,Student,E-book,Resource-032,Business,1200,20,0
+2024-04-06,Staff,Article,Resource-022,Business,3,45,0
+2023-06-18,Graduate Student,E-book,Resource-006,Education,2,90,0
+2023-10-16,Student,Journal,Resource-013,Engineering,150,10,0
+2024-08-19,Faculty,Journal,Resource-020,Medicine,23,90,0
+2023-01-17,Student,Journal,Resource-036,Law,8,120,0
+2024-01-13,Graduate Student,Journal,Resource-004,Medicine,150,45,0
+2024-08-13,Graduate Student,E-book,Resource-009,Education,5,20,0
+2024-10-16,Graduate Student,Journal,Resource-006,Business,1,,1
+2024-12-30,Student,Journal,Resource-029,Medicine,40,45,0
+2024-06-16,Student,E-book,Resource-015,Medicine,1200,120,0
+2024-09-25,Student,Article,Resource-005,Education,8,45,0
+2024-12-30,Student,Article,Resource-022,Engineering,150,60,0
+2023-03-31,Faculty,Journal,Resource-009,Medicine,1200,,1
+2024-11-21,Graduate Student,E-book,Resource-019,Medicine,5,90,0
+2024-11-26,Faculty,Article,Resource-010,Medicine,40,120,0
+2023-01-21,Student,E-book,Resource-007,Computer Science,1,120,0
+2023-07-02,Faculty,E-book,Resource-026,Medicine,150,120,0
+2023-11-24,Graduate Student,E-book,Resource-017,Education,2,45,0
+2023-02-13,Graduate Student,Article,Resource-001,Law,1200,120,0
+2024-06-07,Student,E-book,Resource-033,Business,1,,1
+2023-07-07,Staff,Article,Resource-019,Engineering,8,,1
+2024-03-09,Graduate Student,Journal,Resource-013,Education,12,20,0
+2023-12-20,Student,Article,Resource-022,Medicine,2,90,0
+2023-07-04,Graduate Student,E-book,Resource-021,Engineering,5,45,0
+2024-03-18,Staff,Journal,Resource-029,Law,40,60,0
+2023-09-14,Graduate Student,Journal,Resource-021,Education,3,45,0
+2023-07-31,Student,Journal,Resource-029,Law,2,,1
+2023-04-05,Student,Article,Resource-012,Medicine,8,,1
+2024-02-27,Student,Journal,Resource-017,Education,2,90,0
+2024-02-07,Graduate Student,Journal,Resource-010,Law,23,60,0
+2023-04-03,Graduate Student,E-book,Resource-024,Engineering,40,,1
+2024-03-09,Student,E-book,Resource-010,Law,150,20,0
+2023-07-21,Student,E-book,Resource-024,Business,23,90,0
+2024-06-28,Student,E-book,Resource-001,Medicine,40,60,0
+2024-07-27,Student,Journal,Resource-015,Medicine,2,120,0
+2024-04-17,Student,Article,Resource-005,Medicine,23,120,0
+2024-11-27,Student,Article,Resource-039,Education,23,,1
+2024-11-03,Graduate Student,Journal,Resource-026,Computer Science,23,20,0
+2024-03-27,Student,Journal,Resource-003,Business,12,45,0
+2023-03-07,Student,E-book,Resource-026,Engineering,1200,60,0
+2024-02-04,Graduate Student,Article,Resource-005,Computer Science,3,10,0
+2023-09-23,Graduate Student,Article,Resource-004,Law,1,60,0
+2024-05-28,Student,E-book,Resource-013,Law,2,,1
+2024-05-02,Staff,Article,Resource-011,Engineering,5,45,0
+2024-08-17,Student,E-book,Resource-022,Medicine,150,60,0
+2023-11-02,Staff,E-book,Resource-012,Computer Science,150,120,0
+2024-09-15,Student,Journal,Resource-001,Education,1200,120,0
+2024-11-03,Graduate Student,E-book,Resource-014,Law,3,20,0
+2024-02-05,Staff,E-book,Resource-011,Business,150,60,0
+2023-09-13,Student,E-book,Resource-032,Business,23,90,0
+2023-03-27,Graduate Student,E-book,Resource-024,Education,3,10,0
+2024-08-27,Staff,Article,Resource-024,Medicine,12,10,0
+2024-07-25,Graduate Student,E-book,Resource-035,Business,1200,,1
+2024-07-23,Student,Article,Resource-010,Engineering,40,60,0
+2024-07-14,Graduate Student,E-book,Resource-035,Engineering,3,20,0
+2024-06-23,Graduate Student,Journal,Resource-027,Business,1200,20,0
+2024-05-11,Graduate Student,Article,Resource-032,Business,3,120,0
+2024-02-27,Staff,Article,Resource-010,Computer Science,8,45,0
+2023-04-16,Graduate Student,Article,Resource-004,Education,1,10,0
+2024-07-13,Staff,Article,Resource-020,Business,1,60,0
+2023-01-27,Graduate Student,Journal,Resource-001,Computer Science,12,120,0
+2023-01-02,Graduate Student,Journal,Resource-032,Law,150,90,0
+2024-05-18,Faculty,E-book,Resource-029,Computer Science,8,60,0
+2024-01-21,Staff,E-book,Resource-016,Business,5,120,0
+2023-08-28,Student,Journal,Resource-027,Business,8,60,0
+2023-07-23,Graduate Student,Article,Resource-028,Engineering,40,20,0
+2024-05-29,Student,E-book,Resource-014,Business,2,10,0
+2023-10-25,Student,E-book,Resource-021,Medicine,5,120,0
+2023-11-27,Student,E-book,Resource-001,Business,3,,1
+2024-04-29,Staff,Article,Resource-037,Education,3,10,0
+2023-06-17,Staff,E-book,Resource-027,Medicine,1200,90,0
+2023-01-17,Student,Journal,Resource-036,Education,1200,45,0
+2024-03-25,Staff,Journal,Resource-024,Engineering,8,120,0
+2024-09-20,Faculty,Journal,Resource-020,Business,40,90,0
+2024-11-01,Graduate Student,Article,Resource-040,Computer Science,12,20,0
+2023-09-26,Staff,E-book,Resource-028,Education,8,120,0
+2024-08-01,Graduate Student,Journal,Resource-031,Medicine,12,,1
+2023-10-12,Student,E-book,Resource-033,Computer Science,5,20,0
+2024-06-11,Graduate Student,Journal,Resource-006,Computer Science,40,60,0
+2023-12-07,Graduate Student,E-book,Resource-009,Education,12,120,0
+2023-07-11,Faculty,E-book,Resource-021,Business,1200,10,0
+2023-12-26,Faculty,E-book,Resource-019,Business,2,60,0
+2023-11-27,Student,E-book,Resource-027,Business,1200,,1
+2024-11-04,Student,Journal,Resource-015,Engineering,40,,1
+2023-02-26,Graduate Student,E-book,Resource-024,Business,23,20,0
+2023-11-18,Graduate Student,E-book,Resource-033,Medicine,1200,,1
+2024-12-21,Staff,Journal,Resource-032,Education,2,10,0
+2023-11-30,Graduate Student,Article,Resource-031,Engineering,40,90,0
+2024-04-21,Staff,Journal,Resource-015,Education,23,,1
+2024-10-18,Staff,E-book,Resource-037,Medicine,150,60,0
+2024-11-04,Student,E-book,Resource-019,Business,1200,45,0
+2024-01-08,Staff,E-book,Resource-040,Education,1,20,0
+2023-01-28,Faculty,E-book,Resource-012,Medicine,2,,1
+2024-02-19,Student,E-book,Resource-019,Education,12,,1
+2023-09-01,Student,Article,Resource-023,Law,1,45,0
+2024-05-26,Graduate Student,E-book,Resource-038,Medicine,2,,1
+2023-06-18,Student,Article,Resource-038,Education,8,45,0
+2024-04-16,Graduate Student,E-book,Resource-032,Education,1,120,0
+2024-12-29,Graduate Student,E-book,Resource-024,Education,12,120,0
+2024-02-06,Staff,Journal,Resource-014,Engineering,12,60,0
+2023-02-04,Student,E-book,Resource-003,Business,40,10,0
+2024-09-12,Faculty,E-book,Resource-021,Engineering,23,10,0
+2024-07-14,Staff,Journal,Resource-022,Engineering,5,10,0
+2024-04-05,Graduate Student,Article,Resource-037,Computer Science,1200,20,0
+2023-11-14,Staff,E-book,Resource-001,Computer Science,2,,1
+2024-12-06,Faculty,E-book,Resource-003,Business,5,90,0
+2024-07-26,Graduate Student,Journal,Resource-034,Engineering,8,90,0
+2024-03-09,Staff,Journal,Resource-022,Education,40,,1
+2024-02-28,Graduate Student,E-book,Resource-037,Medicine,1,60,0
+2024-04-04,Student,E-book,Resource-021,Business,5,45,0
+2024-05-07,Student,E-book,Resource-022,Business,3,10,0
+2023-01-27,Staff,E-book,Resource-014,Education,150,45,0
+2024-05-11,Student,E-book,Resource-003,Medicine,150,45,0
+2023-06-06,Student,E-book,Resource-004,Business,8,10,0
+2023-11-07,Student,E-book,Resource-028,Education,1200,10,0
+2023-04-28,Staff,Journal,Resource-006,Law,2,45,0
+2024-10-25,Staff,Article,Resource-023,Business,8,,1
+2023-02-13,Faculty,E-book,Resource-003,Business,1,45,0
+2023-05-14,Faculty,Article,Resource-003,Education,40,,1
+2024-01-29,Student,E-book,Resource-028,Education,8,45,0
+2023-12-23,Graduate Student,Article,Resource-026,Engineering,150,120,0
+2024-07-29,Graduate Student,E-book,Resource-020,Engineering,5,60,0
+2023-11-30,Student,Journal,Resource-015,Medicine,150,10,0
+2023-12-24,Student,E-book,Resource-017,Law,2,45,0
+2024-10-24,Student,Article,Resource-039,Law,1200,60,0
+2023-02-11,Student,Journal,Resource-002,Education,1,20,0
+2024-12-19,Staff,Journal,Resource-011,Law,150,90,0
+2023-04-17,Staff,E-book,Resource-029,Education,8,,1
+2024-08-01,Graduate Student,E-book,Resource-038,Medicine,1200,10,0
+2024-02-12,Student,E-book,Resource-015,Computer Science,23,90,0
+2024-01-24,Graduate Student,E-book,Resource-007,Computer Science,1200,,1
+2023-09-16,Student,E-book,Resource-029,Medicine,12,60,0
+2023-04-25,Student,E-book,Resource-029,Medicine,3,20,0
+2024-08-30,Graduate Student,Journal,Resource-023,Engineering,150,20,0
+2024-10-16,Faculty,E-book,Resource-037,Computer Science,1200,45,0
+2023-05-03,Student,E-book,Resource-032,Engineering,40,120,0
+2024-03-10,Graduate Student,E-book,Resource-017,Medicine,1,20,0
+2024-04-03,Graduate Student,E-book,Resource-017,Computer Science,2,45,0
+2024-01-14,Student,Article,Resource-033,Business,3,45,0
+2024-09-05,Graduate Student,E-book,Resource-006,Law,23,45,0
+2024-11-20,Student,Journal,Resource-036,Engineering,1200,,1
+2023-09-18,Faculty,E-book,Resource-036,Computer Science,1200,20,0
+2024-03-30,Student,E-book,Resource-012,Law,5,45,0
+2024-11-17,Graduate Student,Article,Resource-008,Medicine,23,,1
+2024-03-23,Graduate Student,E-book,Resource-028,Computer Science,8,45,0
+2023-07-14,Graduate Student,E-book,Resource-022,Engineering,12,,1
+2023-03-30,Student,E-book,Resource-006,Medicine,150,,1
+2024-06-30,Graduate Student,E-book,Resource-001,Business,8,120,0
+2023-10-07,Graduate Student,E-book,Resource-031,Business,3,120,0
+2023-01-07,Student,E-book,Resource-033,Education,12,90,0
+2024-10-24,Staff,E-book,Resource-031,Computer Science,150,120,0
+2023-06-04,Student,Article,Resource-012,Business,23,,1
+2024-05-15,Student,Journal,Resource-031,Engineering,150,120,0
+2024-04-07,Student,Journal,Resource-029,Medicine,5,,1
+2024-03-25,Faculty,Journal,Resource-008,Business,8,90,0
+2024-01-30,Staff,E-book,Resource-038,Law,150,120,0
+2023-06-04,Student,Journal,Resource-032,Computer Science,1200,20,0
+2024-10-14,Graduate Student,Journal,Resource-027,Law,40,,1
+2023-09-24,Graduate Student,E-book,Resource-026,Law,1200,,1
+2024-03-08,Student,E-book,Resource-005,Engineering,40,20,0
+2023-05-07,Faculty,E-book,Resource-022,Medicine,5,60,0
+2023-11-06,Faculty,E-book,Resource-013,Law,1,90,0
+2023-04-15,Student,Journal,Resource-002,Law,12,120,0
+2024-02-12,Student,Journal,Resource-009,Engineering,23,10,0
+2023-05-03,Faculty,Article,Resource-024,Law,1200,120,0
+2023-03-15,Faculty,Journal,Resource-035,Engineering,2,120,0
+2024-01-04,Graduate Student,E-book,Resource-038,Computer Science,40,,1
+2023-01-23,Staff,E-book,Resource-016,Education,23,10,0
+2024-01-25,Student,E-book,Resource-027,Medicine,12,,1
+2023-05-27,Student,Journal,Resource-009,Education,8,60,0
+2023-12-11,Student,Journal,Resource-007,Law,2,90,0
+2023-12-12,Student,Journal,Resource-019,Computer Science,1,20,0
+2023-03-21,Staff,Article,Resource-002,Education,12,90,0
+2023-05-20,Faculty,Journal,Resource-023,Education,1200,,1
+2024-03-08,Faculty,E-book,Resource-027,Computer Science,150,45,0
+2024-02-05,Student,E-book,Resource-003,Engineering,150,120,0
+2023-08-20,Student,Journal,Resource-006,Education,40,10,0
+2023-07-22,Student,E-book,Resource-022,Engineering,1200,90,0
+2023-07-01,Student,E-book,Resource-019,Computer Science,23,60,0
+2023-10-20,Faculty,Journal,Resource-035,Medicine,150,120,0
+2023-03-06,Faculty,E-book,Resource-022,Engineering,5,,1
+2023-06-06,Faculty,Journal,Resource-012,Engineering,1200,,1
+2023-09-20,Student,Article,Resource-016,Education,1,,1
+2024-12-01,Student,Article,Resource-006,Business,8,45,0
+2023-11-15,Student,E-book,Resource-031,Education,12,60,0
+2024-08-10,Student,Journal,Resource-027,Medicine,3,45,0
+2024-05-04,Graduate Student,Article,Resource-002,Law,12,120,0
+2023-12-11,Graduate Student,E-book,Resource-001,Medicine,150,,1
+2024-04-20,Student,E-book,Resource-029,Law,1,10,0
+2023-04-08,Student,Journal,Resource-001,Education,2,45,0
+2023-07-17,Student,Journal,Resource-038,Business,5,,1
+2023-09-28,Graduate Student,Journal,Resource-002,Computer Science,1,,1
+2024-09-24,Student,E-book,Resource-028,Business,5,20,0
+2023-06-28,Student,E-book,Resource-025,Education,23,,1
+2023-10-10,Student,E-book,Resource-025,Engineering,3,60,0
+2023-10-27,Student,E-book,Resource-005,Engineering,1,20,0
+2023-03-29,Graduate Student,E-book,Resource-030,Education,40,,1
+2023-09-14,Student,Article,Resource-037,Education,1,10,0
+2023-01-30,Student,E-book,Resource-022,Law,150,,1
+2024-03-27,Student,E-book,Resource-039,Medicine,5,20,0
+2023-03-31,Student,E-book,Resource-008,Business,40,20,0
+2024-10-29,Graduate Student,Journal,Resource-025,Engineering,1,,1
+2023-04-11,Staff,E-book,Resource-011,Law,1,45,0
+2024-08-18,Staff,Journal,Resource-019,Medicine,3,45,0
+2024-11-11,Student,Journal,Resource-022,Medicine,8,45,0
+2023-06-04,Faculty,Journal,Resource-023,Education,3,120,0
+2024-02-08,Faculty,Article,Resource-034,Education,2,60,0
+2023-04-29,Student,Journal,Resource-007,Engineering,23,90,0
+2023-04-27,Student,E-book,Resource-008,Engineering,2,,1
+2023-10-27,Staff,Journal,Resource-014,Business,150,45,0
+2024-11-19,Graduate Student,Article,Resource-017,Medicine,5,120,0
+2024-08-10,Graduate Student,E-book,Resource-021,Education,1,60,0
+2023-02-24,Student,E-book,Resource-001,Computer Science,150,120,0
+2024-10-27,Staff,E-book,Resource-025,Computer Science,2,60,0
+2023-07-31,Student,Journal,Resource-014,Law,1,,1
+2023-08-15,Graduate Student,Article,Resource-006,Law,2,90,0
+2023-06-16,Faculty,Journal,Resource-023,Medicine,1,45,0
+2023-09-23,Student,Article,Resource-021,Education,1,,1
+2023-05-13,Faculty,E-book,Resource-019,Medicine,23,120,0
+2023-05-06,Graduate Student,Article,Resource-012,Business,23,20,0
+2024-11-07,Graduate Student,E-book,Resource-026,Medicine,2,45,0
+2023-05-28,Student,E-book,Resource-004,Engineering,8,90,0
+2023-10-28,Faculty,E-book,Resource-026,Medicine,3,10,0
+2023-08-18,Student,Article,Resource-022,Business,150,90,0
+2023-09-01,Graduate Student,E-book,Resource-005,Medicine,8,60,0
+2023-10-21,Student,Journal,Resource-018,Engineering,23,20,0
+2023-01-10,Student,E-book,Resource-007,Business,23,,1
+2024-12-08,Student,Article,Resource-019,Computer Science,5,120,0
+2023-09-05,Faculty,Journal,Resource-003,Medicine,2,10,0
+2024-07-02,Graduate Student,Journal,Resource-025,Law,23,120,0
+2023-04-25,Student,E-book,Resource-007,Engineering,150,90,0
+2024-10-11,Graduate Student,Journal,Resource-016,Business,8,60,0
+2023-10-01,Graduate Student,Journal,Resource-031,Law,5,120,0
+2024-03-18,Faculty,E-book,Resource-010,Medicine,1200,,1
+2023-09-05,Graduate Student,E-book,Resource-004,Medicine,2,120,0
+2023-01-05,Student,Journal,Resource-021,Law,1200,,1
+2024-02-12,Student,E-book,Resource-040,Business,150,60,0
+2023-06-23,Student,Journal,Resource-023,Business,1200,120,0
+2024-08-07,Staff,Article,Resource-010,Business,3,90,0
+2024-02-12,Student,Journal,Resource-039,Engineering,150,,1
+2023-10-22,Student,Journal,Resource-023,Computer Science,2,120,0
+2023-02-06,Faculty,Article,Resource-040,Medicine,23,,1
+2024-06-06,Student,Journal,Resource-033,Law,150,120,0
+2023-04-02,Graduate Student,E-book,Resource-030,Law,2,,1
+2023-12-07,Student,E-book,Resource-012,Engineering,1200,20,0
+2024-02-04,Graduate Student,Article,Resource-014,Computer Science,40,45,0
+2024-03-15,Student,E-book,Resource-017,Medicine,2,120,0
+2023-07-14,Student,Journal,Resource-013,Law,8,60,0
+2023-07-26,Staff,E-book,Resource-012,Law,12,20,0
+2024-11-23,Graduate Student,E-book,Resource-003,Education,8,10,0
+2024-08-31,Graduate Student,Article,Resource-033,Computer Science,5,45,0
+2023-03-09,Graduate Student,Article,Resource-022,Computer Science,1200,45,0
+2024-11-10,Graduate Student,E-book,Resource-037,Law,12,,1
+2024-01-03,Faculty,E-book,Resource-026,Law,150,90,0
+2024-11-18,Graduate Student,Journal,Resource-010,Education,3,60,0
+2024-06-17,Student,Journal,Resource-010,Computer Science,2,120,0
+2023-09-03,Student,E-book,Resource-016,Law,12,,1
+2023-08-01,Graduate Student,E-book,Resource-024,Medicine,1,,1
+2023-07-02,Faculty,E-book,Resource-007,Business,8,90,0
+2023-08-05,Student,E-book,Resource-003,Engineering,3,20,0
+2023-09-13,Student,Article,Resource-037,Medicine,150,120,0
+2023-08-01,Student,Journal,Resource-023,Medicine,1200,,1
+2024-06-15,Student,E-book,Resource-028,Computer Science,5,20,0
+2023-05-24,Faculty,Journal,Resource-014,Computer Science,23,90,0
+2023-03-11,Student,Journal,Resource-035,Engineering,12,,1
+2023-10-04,Student,E-book,Resource-029,Education,1200,20,0
+2023-10-12,Student,E-book,Resource-015,Education,40,20,0
+2024-04-01,Staff,E-book,Resource-020,Business,1,90,0
+2023-11-17,Student,E-book,Resource-021,Medicine,8,,1
+2023-12-31,Student,E-book,Resource-017,Education,12,90,0
+2023-04-14,Faculty,E-book,Resource-037,Law,2,10,0
+2023-08-26,Student,Journal,Resource-018,Engineering,150,10,0
+2024-05-07,Staff,Article,Resource-023,Education,1200,45,0
+2024-04-20,Student,E-book,Resource-016,Business,2,60,0
+2023-02-04,Staff,Article,Resource-032,Medicine,40,60,0
+2024-10-22,Student,E-book,Resource-037,Engineering,23,,1
+2024-03-17,Graduate Student,Article,Resource-015,Business,2,90,0
+2024-09-01,Graduate Student,E-book,Resource-017,Computer Science,5,120,0
+2023-08-24,Student,E-book,Resource-032,Medicine,40,10,0
+2023-01-29,Faculty,E-book,Resource-004,Education,23,,1
+2023-10-21,Student,E-book,Resource-026,Medicine,12,10,0
+2023-10-04,Graduate Student,Journal,Resource-036,Engineering,40,45,0
+2024-05-04,Student,Journal,Resource-022,Business,5,,1
+2024-08-12,Graduate Student,Journal,Resource-040,Medicine,1200,20,0
+2023-05-13,Student,E-book,Resource-040,Law,1,20,0
+2024-05-03,Graduate Student,E-book,Resource-021,Computer Science,150,90,0
+2023-01-12,Graduate Student,Journal,Resource-035,Education,150,,1
+2023-09-27,Staff,Article,Resource-035,Law,8,45,0
+2024-04-02,Graduate Student,E-book,Resource-004,Computer Science,8,20,0
+2023-03-28,Staff,Journal,Resource-018,Business,12,120,0
+2024-07-31,Staff,Article,Resource-032,Law,3,,1
+2024-09-07,Student,E-book,Resource-017,Computer Science,1200,,1
+2023-11-07,Student,Journal,Resource-031,Education,1,120,0
+2024-08-07,Graduate Student,E-book,Resource-034,Medicine,2,45,0
+2023-01-06,Student,E-book,Resource-019,Business,1,,1
+2023-09-18,Faculty,E-book,Resource-019,Medicine,12,60,0
+2023-12-26,Faculty,Journal,Resource-039,Business,3,10,0
+2023-10-16,Staff,E-book,Resource-006,Medicine,23,45,0
+2024-06-27,Student,E-book,Resource-006,Business,1,90,0
+2023-06-24,Student,Article,Resource-024,Business,2,60,0
+2024-07-24,Student,E-book,Resource-016,Education,2,45,0
+2023-12-13,Graduate Student,E-book,Resource-028,Medicine,1,10,0
+2024-05-07,Staff,E-book,Resource-007,Law,40,120,0
+2023-02-10,Student,E-book,Resource-038,Law,5,20,0
+2024-02-16,Graduate Student,Journal,Resource-007,Business,40,,1
+2024-06-06,Faculty,Journal,Resource-019,Medicine,8,45,0
+2024-10-21,Student,E-book,Resource-006,Business,150,20,0
+2023-07-09,Graduate Student,E-book,Resource-029,Computer Science,150,10,0
+2023-10-06,Graduate Student,Article,Resource-011,Education,8,120,0
+2024-04-13,Graduate Student,E-book,Resource-020,Law,12,10,0
+2024-08-12,Faculty,Article,Resource-020,Computer Science,8,,1
+2023-12-14,Graduate Student,Journal,Resource-010,Engineering,150,60,0
+2024-07-27,Staff,E-book,Resource-031,Law,150,10,0
+2024-11-13,Staff,E-book,Resource-029,Education,40,45,0
+2023-02-16,Graduate Student,E-book,Resource-037,Engineering,12,,1
+2024-07-04,Graduate Student,Journal,Resource-037,Engineering,40,,1
+2023-11-10,Staff,Article,Resource-026,Medicine,40,60,0
+2024-12-09,Graduate Student,E-book,Resource-025,Engineering,1200,,1
+2023-05-10,Student,E-book,Resource-029,Education,12,120,0
+2024-08-16,Graduate Student,E-book,Resource-027,Education,40,10,0
+2023-11-23,Student,E-book,Resource-038,Medicine,1200,120,0
+2024-05-11,Staff,Journal,Resource-008,Medicine,1,45,0
+2023-02-04,Student,E-book,Resource-002,Computer Science,12,60,0
+2024-01-04,Graduate Student,E-book,Resource-040,Education,12,45,0
+2024-09-29,Graduate Student,Journal,Resource-014,Engineering,150,45,0
+2023-09-22,Graduate Student,E-book,Resource-022,Business,8,90,0
+2024-02-04,Student,E-book,Resource-012,Business,23,,1
+2024-12-26,Graduate Student,E-book,Resource-001,Education,12,,1
+2024-04-05,Student,Journal,Resource-010,Medicine,3,120,0
+2024-02-03,Student,Article,Resource-036,Medicine,1200,90,0
+2023-06-11,Staff,Journal,Resource-040,Engineering,23,10,0
+2024-10-13,Graduate Student,E-book,Resource-035,Law,3,60,0
+2024-10-18,Student,E-book,Resource-003,Engineering,1200,45,0
+2024-05-08,Student,Journal,Resource-032,Business,1200,60,0
+2024-11-28,Student,Journal,Resource-019,Medicine,150,45,0
+2024-08-23,Faculty,E-book,Resource-002,Medicine,2,120,0
+2023-06-27,Student,Journal,Resource-039,Computer Science,12,45,0
+2023-12-24,Staff,Journal,Resource-033,Computer Science,23,90,0
+2023-08-02,Faculty,E-book,Resource-013,Computer Science,1,10,0
+2023-11-12,Graduate Student,E-book,Resource-012,Medicine,1200,,1
+2024-08-10,Graduate Student,E-book,Resource-036,Education,3,45,0
+2023-04-03,Faculty,Journal,Resource-008,Business,23,120,0
+2024-10-22,Graduate Student,E-book,Resource-016,Medicine,3,45,0
+2023-04-20,Faculty,E-book,Resource-017,Medicine,150,,1
+2024-01-01,Student,E-book,Resource-015,Engineering,1200,120,0
+2024-01-12,Student,Journal,Resource-017,Medicine,1200,120,0
+2023-08-11,Student,E-book,Resource-031,Education,1200,20,0
+2024-11-23,Graduate Student,Journal,Resource-016,Education,8,90,0
+2024-05-05,Graduate Student,E-book,Resource-004,Law,5,90,0
+2023-09-07,Graduate Student,Journal,Resource-031,Engineering,1,120,0
+2024-12-01,Graduate Student,E-book,Resource-026,Engineering,2,90,0
+2024-01-02,Student,E-book,Resource-028,Business,1,45,0
+2024-09-24,Graduate Student,Article,Resource-033,Law,1200,120,0
+2024-12-08,Student,Journal,Resource-032,Education,40,,1
+2023-09-04,Graduate Student,E-book,Resource-039,Education,150,90,0
+2023-06-25,Faculty,Journal,Resource-031,Engineering,150,60,0
+2024-05-24,Student,E-book,Resource-002,Computer Science,150,90,0
+2024-01-24,Graduate Student,E-book,Resource-019,Medicine,3,90,0
+2023-11-21,Faculty,E-book,Resource-010,Law,40,,1
+2023-10-20,Staff,E-book,Resource-037,Computer Science,1,120,0
+2023-05-18,Staff,E-book,Resource-012,Engineering,1200,120,0
+2024-01-09,Faculty,Journal,Resource-015,Business,40,10,0
+2023-11-22,Graduate Student,E-book,Resource-005,Engineering,1,,1
+2023-02-01,Graduate Student,Journal,Resource-029,Business,2,90,0
+2023-04-04,Student,Article,Resource-005,Computer Science,5,120,0
+2023-10-09,Staff,E-book,Resource-032,Business,1200,60,0
+2023-01-07,Graduate Student,Journal,Resource-014,Law,3,120,0
+2023-08-07,Student,E-book,Resource-006,Law,5,60,0
+2023-04-11,Student,Journal,Resource-040,Engineering,8,60,0
+2023-06-13,Staff,E-book,Resource-014,Computer Science,8,,1
+2023-12-09,Staff,E-book,Resource-011,Medicine,8,90,0
+2023-03-29,Student,E-book,Resource-018,Education,8,,1
+2023-03-27,Graduate Student,E-book,Resource-020,Computer Science,2,120,0
+2023-02-23,Student,Article,Resource-008,Engineering,2,120,0
+2024-09-17,Staff,Journal,Resource-039,Engineering,23,,1
+2024-12-20,Faculty,Journal,Resource-027,Medicine,8,60,0
+2023-12-02,Student,E-book,Resource-031,Medicine,8,45,0
+2023-01-09,Staff,E-book,Resource-004,Business,8,,1
+2024-08-27,Staff,E-book,Resource-032,Education,8,120,0
+2023-09-22,Graduate Student,Journal,Resource-007,Medicine,2,20,0
+2023-11-04,Student,E-book,Resource-036,Medicine,150,10,0
+2023-03-19,Staff,E-book,Resource-036,Business,1200,45,0
+2024-02-16,Student,E-book,Resource-018,Business,40,60,0
+2023-04-04,Student,Journal,Resource-017,Law,8,45,0
+2024-02-19,Faculty,E-book,Resource-023,Education,40,10,0
+2023-03-08,Student,Journal,Resource-027,Medicine,12,20,0
+2024-02-25,Student,E-book,Resource-010,Medicine,150,90,0
+2023-03-06,Student,E-book,Resource-010,Education,23,120,0
+2024-03-31,Student,E-book,Resource-003,Medicine,23,10,0
+2024-07-01,Graduate Student,Journal,Resource-031,Medicine,2,20,0
+2024-11-18,Staff,Journal,Resource-007,Medicine,5,120,0
+2023-11-17,Graduate Student,E-book,Resource-021,Medicine,8,,1
+2023-01-30,Graduate Student,Journal,Resource-023,Law,40,10,0
+2024-12-28,Staff,Journal,Resource-017,Medicine,150,10,0
+2024-06-03,Staff,E-book,Resource-034,Medicine,8,45,0
+2024-05-09,Staff,E-book,Resource-006,Medicine,40,60,0
+2023-07-01,Graduate Student,E-book,Resource-017,Education,150,45,0
+2023-01-11,Staff,E-book,Resource-024,Engineering,1200,,1
+2024-07-01,Graduate Student,Article,Resource-004,Medicine,5,,1
+2023-06-24,Graduate Student,E-book,Resource-030,Business,1,90,0
+2024-08-28,Student,E-book,Resource-011,Computer Science,150,90,0
+2024-02-19,Staff,E-book,Resource-001,Engineering,3,,1
+2023-06-02,Graduate Student,E-book,Resource-026,Computer Science,12,120,0
+2023-02-18,Student,E-book,Resource-022,Computer Science,23,60,0
+2024-09-29,Staff,E-book,Resource-028,Medicine,2,60,0
+2023-06-05,Graduate Student,Journal,Resource-013,Education,1200,45,0
+2023-02-25,Faculty,Journal,Resource-013,Medicine,3,20,0
+2023-03-04,Student,Journal,Resource-002,Business,1200,45,0
+2024-09-21,Faculty,Journal,Resource-014,Medicine,8,,1
+2023-04-10,Student,E-book,Resource-004,Business,150,120,0
+2024-03-23,Graduate Student,E-book,Resource-037,Education,23,45,0
+2023-01-28,Student,E-book,Resource-027,Engineering,1,10,0
+2024-12-26,Student,Journal,Resource-018,Medicine,150,120,0
+2024-04-26,Graduate Student,Journal,Resource-040,Business,12,10,0
+2024-10-12,Graduate Student,Journal,Resource-001,Computer Science,12,20,0
+2024-05-15,Staff,E-book,Resource-024,Medicine,150,20,0
+2023-07-12,Student,E-book,Resource-008,Business,1,10,0
+2024-05-17,Faculty,E-book,Resource-035,Education,12,20,0
+2023-07-04,Faculty,E-book,Resource-033,Engineering,40,60,0
+2023-01-03,Student,E-book,Resource-001,Business,40,,1
+2024-12-11,Graduate Student,E-book,Resource-004,Computer Science,3,45,0
+2023-07-13,Student,E-book,Resource-029,Medicine,12,,1
+2024-11-19,Student,E-book,Resource-040,Business,12,,1
+2024-06-27,Graduate Student,Article,Resource-006,Computer Science,8,,1
+2023-04-15,Graduate Student,E-book,Resource-032,Law,3,,1
+2024-10-09,Student,E-book,Resource-028,Business,1,120,0
+2023-08-10,Student,Journal,Resource-036,Education,3,120,0
+2024-08-20,Graduate Student,Journal,Resource-013,Medicine,8,90,0
+2024-08-03,Faculty,E-book,Resource-025,Engineering,3,20,0
+2024-01-11,Staff,E-book,Resource-010,Computer Science,23,,1
+2023-05-07,Faculty,E-book,Resource-009,Business,5,90,0
+2024-07-02,Faculty,E-book,Resource-013,Medicine,2,60,0
+2023-11-01,Student,E-book,Resource-006,Law,5,45,0
+2023-11-10,Graduate Student,Journal,Resource-036,Business,12,90,0
+2024-01-12,Student,E-book,Resource-025,Business,1,90,0
+2024-10-30,Faculty,Journal,Resource-027,Education,2,90,0
+2023-09-03,Graduate Student,E-book,Resource-014,Computer Science,1,,1
+2023-08-16,Student,Journal,Resource-025,Computer Science,150,20,0
+2023-05-29,Student,Article,Resource-010,Law,12,,1
+2023-01-17,Student,Journal,Resource-028,Business,8,,1
+2024-03-15,Student,E-book,Resource-025,Medicine,150,10,0
+2023-06-14,Faculty,Journal,Resource-028,Education,40,120,0
+2024-02-28,Staff,E-book,Resource-034,Engineering,150,,1
+2024-07-22,Student,E-book,Resource-037,Engineering,150,20,0
+2023-01-31,Student,E-book,Resource-030,Education,2,90,0
+2023-02-21,Staff,E-book,Resource-007,Law,40,90,0
+2024-07-30,Graduate Student,E-book,Resource-026,Medicine,150,120,0
+2024-06-24,Staff,Journal,Resource-037,Computer Science,3,120,0
+2023-01-12,Student,Journal,Resource-005,Education,1,60,0
+2024-05-13,Student,Journal,Resource-018,Business,1200,20,0
+2023-11-27,Graduate Student,E-book,Resource-029,Education,150,60,0
+2023-05-18,Faculty,Journal,Resource-030,Law,3,10,0
+2024-03-29,Faculty,E-book,Resource-034,Computer Science,1,,1
+2023-09-28,Graduate Student,E-book,Resource-017,Education,150,90,0
+2024-06-27,Faculty,E-book,Resource-013,Business,40,10,0
+2024-03-02,Student,Article,Resource-009,Medicine,12,120,0
+2023-03-03,Student,Journal,Resource-002,Computer Science,3,,1
+2024-12-21,Student,E-book,Resource-039,Business,23,60,0
+2024-10-12,Faculty,Journal,Resource-036,Computer Science,8,,1
+2024-12-20,Graduate Student,E-book,Resource-016,Law,5,20,0
+2023-04-20,Staff,E-book,Resource-019,Education,3,90,0
+2023-12-08,Student,Article,Resource-029,Computer Science,12,120,0
+2023-03-21,Student,E-book,Resource-025,Medicine,8,10,0
+2023-10-04,Graduate Student,E-book,Resource-013,Law,40,45,0
+2024-05-23,Student,E-book,Resource-023,Engineering,150,,1
+2024-02-23,Graduate Student,E-book,Resource-029,Education,23,,1
+2023-10-08,Graduate Student,Journal,Resource-029,Computer Science,23,10,0
+2024-02-21,Faculty,Article,Resource-032,Education,23,,1
+2024-11-09,Student,E-book,Resource-022,Law,12,45,0
+2023-11-04,Staff,Journal,Resource-012,Medicine,3,90,0
+2024-08-09,Staff,Journal,Resource-040,Law,1200,20,0
+2023-02-14,Graduate Student,E-book,Resource-007,Business,23,10,0
+2024-06-13,Staff,Article,Resource-035,Education,3,20,0
+2023-08-12,Student,Journal,Resource-034,Education,5,20,0
+2023-05-22,Student,Journal,Resource-027,Medicine,3,45,0
+2024-07-30,Student,E-book,Resource-026,Computer Science,23,10,0
+2024-05-24,Graduate Student,E-book,Resource-032,Education,8,10,0
+2023-03-23,Staff,E-book,Resource-031,Engineering,8,90,0
+2024-10-03,Student,E-book,Resource-005,Medicine,12,,1
+2024-03-14,Graduate Student,E-book,Resource-038,Law,23,60,0
+2023-03-19,Graduate Student,E-book,Resource-001,Education,8,10,0
+2024-09-03,Faculty,E-book,Resource-020,Law,2,45,0
+2023-11-15,Staff,Journal,Resource-018,Computer Science,5,,1
+2023-05-14,Student,E-book,Resource-021,Law,40,120,0
+2023-05-14,Faculty,Journal,Resource-013,Education,12,90,0
+2024-05-26,Staff,E-book,Resource-026,Medicine,5,,1
+2023-02-16,Student,Article,Resource-026,Education,40,,1
+2023-05-01,Graduate Student,E-book,Resource-010,Law,40,,1
+2023-02-04,Staff,Journal,Resource-017,Engineering,1,20,0
+2023-11-14,Student,Journal,Resource-023,Business,1200,60,0
+2023-11-24,Graduate Student,E-book,Resource-006,Law,5,60,0
+2024-02-26,Student,Journal,Resource-023,Business,1,,1
+2024-07-16,Faculty,Article,Resource-036,Business,150,45,0
+2023-11-21,Student,E-book,Resource-023,Business,1200,,1
+2023-06-17,Student,E-book,Resource-026,Engineering,150,20,0
+2023-08-25,Student,Journal,Resource-032,Law,1,20,0
+2024-12-22,Student,Article,Resource-010,Engineering,8,45,0
+2023-12-20,Student,Article,Resource-019,Law,40,60,0
+2023-02-25,Student,E-book,Resource-026,Medicine,8,60,0
+2024-09-27,Graduate Student,Journal,Resource-014,Law,40,,1
+2023-10-30,Staff,Article,Resource-005,Medicine,2,10,0
+2023-02-02,Faculty,Journal,Resource-011,Engineering,1200,45,0
+2023-03-09,Student,Journal,Resource-009,Computer Science,23,20,0
+2023-12-31,Graduate Student,E-book,Resource-012,Medicine,150,90,0
+2024-06-12,Faculty,Journal,Resource-037,Medicine,1200,45,0
+2024-01-06,Student,E-book,Resource-025,Business,150,20,0
+2023-04-30,Student,E-book,Resource-018,Business,3,20,0
+2024-04-23,Graduate Student,Article,Resource-014,Medicine,1,10,0
+2023-09-03,Staff,Journal,Resource-018,Business,1200,20,0
+2024-09-26,Student,E-book,Resource-010,Law,1,20,0
+2023-06-17,Staff,E-book,Resource-010,Engineering,2,10,0
+2024-11-06,Graduate Student,Journal,Resource-036,Business,150,,1
+2024-04-20,Graduate Student,E-book,Resource-029,Computer Science,40,,1
+2024-09-28,Student,Journal,Resource-009,Computer Science,12,120,0
+2024-11-15,Student,E-book,Resource-013,Medicine,5,,1
+2024-03-13,Faculty,Journal,Resource-004,Medicine,12,10,0
+2024-05-17,Graduate Student,Article,Resource-016,Law,1,90,0
+2024-09-10,Student,Article,Resource-013,Business,150,120,0
+2023-07-19,Graduate Student,E-book,Resource-018,Education,23,10,0
+2023-04-21,Graduate Student,Journal,Resource-037,Education,1200,,1
+2024-06-23,Faculty,E-book,Resource-007,Law,3,20,0
+2023-12-27,Graduate Student,E-book,Resource-031,Education,2,120,0
+2024-04-02,Graduate Student,Article,Resource-022,Computer Science,150,60,0
+2023-07-17,Staff,Journal,Resource-015,Law,5,,1
+2024-11-12,Staff,E-book,Resource-040,Business,5,60,0
+2023-04-08,Student,E-book,Resource-002,Computer Science,40,120,0
+2023-02-14,Student,Journal,Resource-037,Business,3,60,0
+2024-06-18,Graduate Student,E-book,Resource-009,Computer Science,40,,1
+2023-08-21,Graduate Student,Journal,Resource-013,Law,150,10,0
+2024-09-20,Graduate Student,Journal,Resource-039,Medicine,1,20,0
+2023-06-24,Student,Article,Resource-032,Law,150,90,0
+2024-11-22,Faculty,Article,Resource-040,Medicine,23,20,0
+2023-11-21,Graduate Student,E-book,Resource-017,Law,5,,1
+2024-07-05,Student,Journal,Resource-021,Law,40,,1
+2024-09-09,Graduate Student,E-book,Resource-039,Law,5,45,0
+2023-04-28,Student,Journal,Resource-025,Business,1200,45,0
+2024-10-10,Student,Journal,Resource-010,Business,8,90,0
+2024-04-02,Student,Article,Resource-027,Engineering,2,60,0
+2023-01-06,Student,Journal,Resource-010,Law,40,,1
+2023-04-01,Student,Journal,Resource-028,Computer Science,2,20,0
+2023-05-14,Graduate Student,E-book,Resource-024,Computer Science,1,90,0
+2024-03-15,Staff,Article,Resource-025,Law,2,60,0
+2023-04-05,Student,E-book,Resource-001,Business,12,,1
+2023-01-02,Staff,Journal,Resource-020,Business,3,45,0
+2024-01-15,Student,Journal,Resource-013,Business,23,60,0
+2024-08-25,Graduate Student,E-book,Resource-022,Computer Science,40,45,0
+2024-03-19,Student,E-book,Resource-016,Law,150,10,0
+2024-09-18,Student,E-book,Resource-020,Law,8,60,0
+2024-05-11,Graduate Student,E-book,Resource-015,Medicine,1,10,0
+2023-08-14,Faculty,Journal,Resource-001,Engineering,1,45,0
+2024-12-27,Student,Journal,Resource-013,Medicine,150,,1
+2024-08-12,Staff,E-book,Resource-004,Computer Science,23,,1
+2024-02-12,Staff,Journal,Resource-004,Engineering,2,10,0
+2024-08-13,Student,Journal,Resource-031,Medicine,1,10,0
+2024-09-15,Faculty,E-book,Resource-027,Education,23,10,0
+2023-02-03,Staff,E-book,Resource-040,Education,1200,10,0
+2023-03-12,Student,E-book,Resource-033,Education,3,,1
+2024-05-16,Staff,Journal,Resource-035,Medicine,150,120,0
+2023-09-20,Faculty,Article,Resource-026,Medicine,5,90,0
+2023-07-01,Student,E-book,Resource-001,Engineering,40,90,0
+2024-08-06,Graduate Student,Journal,Resource-022,Business,40,,1
+2023-01-17,Staff,Journal,Resource-010,Engineering,2,20,0
+2023-03-09,Student,E-book,Resource-002,Education,12,120,0
+2023-06-13,Graduate Student,Journal,Resource-020,Business,150,,1
+2024-10-18,Student,Journal,Resource-018,Business,5,60,0
+2024-11-10,Staff,Article,Resource-016,Education,5,45,0
+2024-07-05,Graduate Student,Journal,Resource-005,Law,2,10,0
+2023-04-19,Staff,Journal,Resource-002,Engineering,150,120,0
+2023-10-10,Student,E-book,Resource-019,Medicine,40,45,0
+2023-03-03,Graduate Student,E-book,Resource-039,Computer Science,12,90,0
+2024-09-23,Faculty,E-book,Resource-005,Education,8,60,0
+2024-12-03,Student,E-book,Resource-040,Education,3,90,0
+2024-03-12,Graduate Student,E-book,Resource-020,Computer Science,1,90,0
+2024-03-15,Student,Journal,Resource-030,Computer Science,23,60,0
+2024-09-15,Staff,Journal,Resource-004,Computer Science,8,,1
+2023-12-17,Student,E-book,Resource-001,Education,150,45,0
+2024-09-30,Student,E-book,Resource-031,Education,40,120,0
+2023-10-19,Student,E-book,Resource-024,Computer Science,1,,1
+2024-06-16,Faculty,Journal,Resource-039,Business,23,,1
+2023-07-02,Student,Journal,Resource-027,Business,3,90,0
+2024-10-22,Graduate Student,Journal,Resource-014,Business,2,90,0
+2024-01-07,Student,E-book,Resource-026,Computer Science,2,10,0
+2023-08-06,Staff,Journal,Resource-031,Engineering,8,20,0
+2024-06-28,Staff,Journal,Resource-012,Engineering,12,120,0
+2024-09-23,Student,E-book,Resource-017,Engineering,12,45,0
+2023-04-04,Student,E-book,Resource-022,Computer Science,5,10,0
+2024-02-20,Graduate Student,E-book,Resource-014,Business,1200,,1
+2024-01-13,Staff,E-book,Resource-001,Engineering,5,,1
+2024-09-16,Graduate Student,E-book,Resource-021,Medicine,40,,1
+2024-11-28,Graduate Student,Article,Resource-010,Engineering,5,,1
+2023-07-29,Graduate Student,Journal,Resource-011,Medicine,1200,90,0
+2024-05-17,Student,Journal,Resource-017,Computer Science,5,45,0
+2023-11-30,Graduate Student,Journal,Resource-011,Business,150,,1
+2023-02-12,Faculty,Journal,Resource-012,Engineering,40,90,0
+2023-12-22,Student,Article,Resource-029,Education,150,20,0
+2024-03-14,Staff,Article,Resource-014,Education,3,45,0
+2023-01-20,Faculty,E-book,Resource-009,Business,150,,1
+2023-05-28,Staff,Journal,Resource-024,Computer Science,5,120,0
+2023-03-07,Staff,Article,Resource-002,Law,2,20,0
+2023-11-04,Staff,E-book,Resource-025,Medicine,2,45,0
+2023-08-05,Faculty,Journal,Resource-035,Medicine,40,,1
+2023-01-09,Graduate Student,E-book,Resource-016,Law,150,,1
+2023-07-08,Student,E-book,Resource-010,Law,150,90,0
+2023-08-17,Student,E-book,Resource-013,Law,1200,60,0
+2024-05-13,Student,E-book,Resource-021,Business,23,45,0
+2023-06-08,Student,E-book,Resource-018,Education,3,,1
+2023-09-20,Faculty,Article,Resource-025,Education,8,20,0
+2023-08-03,Faculty,Article,Resource-025,Computer Science,150,,1
+2024-03-18,Graduate Student,E-book,Resource-005,Education,1200,90,0
+2024-01-29,Student,Journal,Resource-010,Law,150,,1
+2024-01-26,Staff,E-book,Resource-020,Law,3,90,0
+2023-07-09,Graduate Student,E-book,Resource-004,Medicine,40,120,0
+2024-03-07,Faculty,E-book,Resource-027,Medicine,5,45,0
+2023-11-20,Graduate Student,E-book,Resource-009,Education,1,60,0
+2023-11-23,Faculty,Article,Resource-001,Education,3,90,0
+2024-07-15,Graduate Student,E-book,Resource-034,Medicine,150,90,0
+2023-04-04,Student,E-book,Resource-014,Education,1,45,0
+2024-02-14,Faculty,E-book,Resource-033,Medicine,1,,1
+2024-07-25,Graduate Student,Journal,Resource-009,Engineering,150,45,0
+2023-07-23,Staff,Journal,Resource-027,Law,3,120,0
+2024-07-26,Faculty,E-book,Resource-033,Law,5,10,0
+2023-11-08,Student,E-book,Resource-038,Law,5,45,0
+2024-08-06,Student,E-book,Resource-012,Education,40,60,0
+2024-07-22,Graduate Student,Journal,Resource-031,Computer Science,2,10,0
+2024-04-18,Student,E-book,Resource-008,Law,3,120,0
+2024-01-31,Staff,E-book,Resource-014,Business,12,60,0
+2023-05-15,Staff,Journal,Resource-008,Computer Science,5,,1
+2023-01-18,Graduate Student,E-book,Resource-032,Engineering,8,,1
+2024-06-22,Graduate Student,Journal,Resource-011,Education,150,10,0
+2024-02-29,Student,Journal,Resource-023,Business,5,,1
+2024-04-09,Faculty,E-book,Resource-001,Education,3,10,0
+2023-12-19,Student,E-book,Resource-030,Computer Science,5,,1
+2023-11-28,Student,E-book,Resource-013,Law,2,,1
+2024-10-29,Staff,E-book,Resource-012,Law,1,,1
+2024-08-02,Graduate Student,E-book,Resource-005,Education,150,10,0
+2024-02-02,Student,Journal,Resource-032,Medicine,1200,20,0
+2024-05-17,Graduate Student,E-book,Resource-004,Law,3,,1
+2024-12-31,Graduate Student,E-book,Resource-023,Law,1200,,1
+2023-09-04,Student,E-book,Resource-027,Medicine,5,10,0
+2023-11-30,Graduate Student,Journal,Resource-008,Education,2,,1
+2023-09-08,Student,Article,Resource-022,Law,1,45,0
+2023-07-31,Staff,Journal,Resource-013,Education,5,10,0
+2024-08-23,Graduate Student,E-book,Resource-013,Medicine,3,10,0
+2024-08-03,Faculty,E-book,Resource-015,Engineering,23,20,0
+2023-08-19,Graduate Student,E-book,Resource-015,Medicine,150,45,0
+2024-08-25,Student,E-book,Resource-036,Law,12,10,0
+2023-04-15,Staff,E-book,Resource-003,Medicine,23,,1
+2024-12-31,Student,E-book,Resource-026,Law,8,20,0
+2023-01-06,Graduate Student,Article,Resource-024,Business,1,,1
+2024-06-07,Student,E-book,Resource-004,Business,8,120,0
+2024-05-29,Student,E-book,Resource-011,Computer Science,2,90,0
+2023-04-08,Faculty,Journal,Resource-039,Education,23,10,0
+2024-02-20,Graduate Student,E-book,Resource-003,Medicine,1,10,0
+2023-12-18,Student,Journal,Resource-030,Education,2,120,0
+2024-10-11,Student,Journal,Resource-011,Medicine,12,45,0
+2024-11-20,Student,Journal,Resource-028,Engineering,150,45,0
+2024-03-11,Graduate Student,Article,Resource-032,Education,150,120,0
+2023-01-11,Staff,E-book,Resource-002,Education,3,45,0
+2024-01-28,Staff,E-book,Resource-006,Medicine,12,,1
+2023-10-26,Staff,E-book,Resource-038,Law,3,120,0
+2023-10-30,Graduate Student,Journal,Resource-024,Business,12,,1
+2023-01-16,Student,Journal,Resource-002,Engineering,150,10,0
+2024-08-19,Staff,E-book,Resource-009,Business,12,20,0
+2024-12-05,Student,E-book,Resource-003,Medicine,3,20,0
+2024-08-02,Student,Article,Resource-034,Business,150,45,0
+2023-09-28,Student,E-book,Resource-027,Computer Science,23,60,0
+2024-03-26,Graduate Student,Journal,Resource-001,Computer Science,8,,1
+2023-06-27,Student,Article,Resource-006,Business,12,,1
+2023-09-18,Faculty,E-book,Resource-037,Engineering,2,20,0
+2023-11-03,Student,E-book,Resource-025,Law,2,45,0
+2024-04-04,Student,Journal,Resource-008,Education,1200,45,0
+2023-07-12,Staff,Journal,Resource-007,Law,1200,90,0
+2024-07-10,Student,E-book,Resource-028,Law,3,60,0
+2023-05-20,Staff,E-book,Resource-027,Business,1,60,0
+2024-01-21,Student,E-book,Resource-004,Medicine,8,45,0
+2023-12-28,Graduate Student,E-book,Resource-016,Law,1,10,0
+2024-08-17,Faculty,E-book,Resource-033,Education,1200,10,0
+2023-05-03,Student,E-book,Resource-007,Business,1,,1
+2023-09-02,Student,E-book,Resource-010,Business,150,20,0
+2023-09-10,Faculty,Journal,Resource-022,Law,3,120,0
+2023-05-01,Graduate Student,Journal,Resource-003,Education,150,10,0
+2023-07-10,Graduate Student,E-book,Resource-013,Computer Science,150,90,0
+2024-03-19,Student,Article,Resource-035,Computer Science,40,,1
+2023-02-24,Student,E-book,Resource-028,Business,5,90,0
+2024-04-20,Graduate Student,E-book,Resource-038,Law,23,120,0
+2023-05-06,Faculty,Journal,Resource-003,Computer Science,1,60,0
+2024-05-11,Student,E-book,Resource-002,Business,8,45,0
+2024-08-28,Staff,Journal,Resource-031,Education,2,20,0
+2024-07-19,Student,E-book,Resource-024,Law,8,,1
+2024-05-22,Faculty,E-book,Resource-037,Medicine,23,90,0
+2023-07-04,Staff,E-book,Resource-011,Law,23,,1
+2023-08-22,Graduate Student,Article,Resource-040,Law,40,20,0
+2024-08-07,Student,E-book,Resource-017,Business,1,60,0
+2024-12-02,Staff,Journal,Resource-015,Medicine,5,10,0
+2024-08-14,Student,Article,Resource-028,Education,150,120,0
+2023-12-29,Student,Article,Resource-018,Computer Science,2,60,0
+2023-09-01,Student,Article,Resource-014,Business,23,60,0
+2023-09-13,Student,Journal,Resource-017,Engineering,150,,1
+2023-10-22,Staff,Article,Resource-008,Law,2,,1
+2024-07-29,Student,E-book,Resource-030,Computer Science,3,10,0
+2023-06-24,Faculty,Journal,Resource-015,Medicine,1,45,0
+2023-11-16,Graduate Student,Journal,Resource-020,Business,2,45,0
+2023-07-18,Faculty,E-book,Resource-038,Education,2,60,0
+2024-02-19,Student,E-book,Resource-001,Law,23,,1
+2024-10-24,Faculty,E-book,Resource-003,Engineering,150,45,0
+2023-11-02,Student,E-book,Resource-026,Education,150,60,0
+2024-03-19,Graduate Student,E-book,Resource-005,Law,1,10,0
+2024-12-01,Graduate Student,Journal,Resource-012,Business,1200,20,0
+2024-03-18,Staff,E-book,Resource-035,Law,2,45,0
+2023-08-11,Faculty,E-book,Resource-006,Business,23,10,0
+2023-07-14,Student,E-book,Resource-034,Education,40,20,0
+2023-01-08,Student,Article,Resource-034,Engineering,8,120,0
+2023-10-11,Staff,Journal,Resource-017,Business,1200,,1
+2024-05-03,Graduate Student,E-book,Resource-014,Education,5,60,0
+2024-05-01,Staff,Article,Resource-036,Law,3,20,0
+2024-07-25,Faculty,E-book,Resource-024,Law,2,20,0
+2024-05-30,Student,E-book,Resource-026,Engineering,150,,1
+2023-03-06,Student,Journal,Resource-020,Engineering,23,,1
+2024-04-29,Faculty,Journal,Resource-020,Engineering,150,10,0
+2024-04-28,Graduate Student,Journal,Resource-033,Law,3,120,0
+2023-01-04,Student,Journal,Resource-031,Education,12,20,0
+2023-03-18,Staff,Journal,Resource-015,Engineering,3,120,0
+2024-10-11,Student,E-book,Resource-029,Education,1200,10,0
+2024-06-13,Student,Journal,Resource-021,Business,2,90,0
+2024-03-07,Student,Journal,Resource-011,Engineering,1200,,1
+2024-06-07,Student,E-book,Resource-028,Law,23,,1
+2023-06-13,Staff,Journal,Resource-002,Medicine,5,120,0
+2024-11-26,Student,E-book,Resource-010,Business,1200,10,0
+2023-09-19,Faculty,E-book,Resource-027,Computer Science,8,20,0
+2023-10-19,Staff,E-book,Resource-014,Business,150,90,0
+2024-07-11,Student,E-book,Resource-029,Medicine,150,10,0
+2024-02-22,Student,Article,Resource-022,Education,1,20,0
+2023-03-09,Student,Journal,Resource-024,Education,5,90,0
+2023-10-26,Graduate Student,Article,Resource-015,Education,2,90,0
+2024-02-19,Graduate Student,E-book,Resource-027,Law,5,60,0
+2024-06-03,Staff,Journal,Resource-032,Medicine,8,45,0
+2024-07-30,Faculty,E-book,Resource-027,Business,3,45,0
+2024-07-02,Graduate Student,E-book,Resource-035,Medicine,150,20,0
+2023-07-14,Graduate Student,E-book,Resource-021,Engineering,1200,45,0
+2023-07-06,Student,E-book,Resource-010,Medicine,12,60,0
+2024-05-05,Graduate Student,Journal,Resource-036,Business,150,,1
+2024-02-12,Student,Journal,Resource-014,Medicine,2,20,0
+2024-08-26,Graduate Student,Article,Resource-002,Education,8,,1
+2023-08-08,Staff,Journal,Resource-036,Engineering,40,120,0
+2024-06-08,Faculty,Journal,Resource-007,Computer Science,23,10,0
+2023-01-04,Student,Journal,Resource-014,Education,40,120,0
+2023-03-23,Student,E-book,Resource-031,Business,5,,1
+2024-08-25,Student,Journal,Resource-024,Computer Science,8,,1
+2024-01-09,Staff,E-book,Resource-010,Education,12,45,0
+2023-03-14,Student,Article,Resource-001,Medicine,1,120,0
+2024-02-08,Staff,E-book,Resource-034,Business,1,45,0
+2023-04-29,Student,Journal,Resource-025,Computer Science,1,10,0
+2024-02-22,Staff,Journal,Resource-026,Computer Science,2,20,0
+2024-12-10,Staff,Journal,Resource-030,Business,3,120,0
+2024-06-06,Graduate Student,Journal,Resource-040,Law,2,20,0
+2023-12-03,Staff,E-book,Resource-025,Business,40,45,0
+2023-10-02,Student,Journal,Resource-035,Engineering,3,45,0
+2024-10-06,Faculty,Journal,Resource-025,Medicine,8,90,0
+2024-07-13,Faculty,E-book,Resource-019,Education,2,45,0
+2023-10-24,Graduate Student,Journal,Resource-029,Engineering,1,,1
+2023-12-08,Staff,E-book,Resource-037,Law,2,,1
+2024-04-05,Student,Journal,Resource-014,Law,1200,,1
+2024-09-07,Student,E-book,Resource-013,Law,8,10,0
+2024-12-31,Faculty,Journal,Resource-002,Education,12,60,0
+2024-05-01,Staff,E-book,Resource-016,Education,3,60,0
+2024-01-26,Graduate Student,Journal,Resource-013,Medicine,5,45,0
+2024-12-15,Graduate Student,E-book,Resource-019,Computer Science,2,45,0
+2023-08-30,Staff,Journal,Resource-024,Medicine,23,60,0
+2023-05-12,Staff,E-book,Resource-030,Medicine,3,90,0
+2024-08-26,Faculty,E-book,Resource-009,Medicine,23,45,0
+2024-09-11,Student,Journal,Resource-040,Computer Science,8,120,0
+2023-11-02,Student,Journal,Resource-038,Education,5,120,0
+2024-02-18,Staff,Journal,Resource-032,Law,1200,,1
+2024-07-13,Faculty,Journal,Resource-039,Education,150,90,0
+2024-06-15,Student,E-book,Resource-008,Education,40,20,0
+2024-12-10,Student,Journal,Resource-019,Law,5,10,0
+2023-02-24,Graduate Student,E-book,Resource-030,Medicine,8,45,0
+2024-04-08,Student,E-book,Resource-031,Business,3,45,0
+2023-03-07,Graduate Student,Article,Resource-011,Medicine,1,45,0
+2023-10-11,Student,Journal,Resource-008,Education,1,10,0
+2024-01-26,Student,Journal,Resource-002,Education,1,,1
+2023-11-18,Student,E-book,Resource-002,Education,23,90,0
+2024-10-29,Student,Article,Resource-031,Medicine,12,60,0
+2023-01-31,Student,Journal,Resource-014,Law,2,,1
+2024-10-04,Graduate Student,Journal,Resource-031,Medicine,3,60,0
+2024-11-23,Graduate Student,Journal,Resource-005,Medicine,23,10,0
+2023-07-05,Graduate Student,Journal,Resource-027,Law,23,60,0
+2024-02-18,Student,Journal,Resource-008,Medicine,5,90,0
+2023-01-11,Student,E-book,Resource-040,Medicine,5,,1
+2023-11-07,Graduate Student,E-book,Resource-037,Medicine,1,60,0
+2024-04-08,Graduate Student,E-book,Resource-016,Medicine,1,20,0

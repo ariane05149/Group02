@@ -1,0 +1,57 @@
+=== 1. SIZE (rows, columns) ===
+books  : (3070, 7)
+digital: (2500, 7)
+rooms  : (2060, 7)
+
+=== 2. MISSING VALUES (NULLs) ===
+--- books ---
+TransactionID      0
+StudentID          0
+BookISBN           0
+CheckoutDate       0
+ReturnDate       423
+Department        95
+BookCategory       0
+dtype: int64
+--- digital ---
+Date                  0
+UserType              0
+ResourceType          0
+ResourceTitle         0
+Faculty               0
+DownloadCount         0
+Duration_Minutes    629
+dtype: int64
+--- rooms ---
+BookingID          0
+RoomNumber         0
+BookingDate        0
+TimeSlot           0
+StudentID        179
+DurationHours      0
+Purpose            0
+dtype: int64
+
+=== 3. INCONSISTENT NAMES ===
+Book departments  : ['BUS', 'Biz Admin', 'Business', 'Business Admin', 'CS', 'CompSci', 'Computer Science', 'EDU', 'ENG', 'Educ', 'Education', 'Engineering', 'Engr', 'LAW', 'Law', 'Legal Studies', 'MED', 'Med', 'Medical Sciences', 'Medicine', 'comp sci', 'engineering']
+Digital faculties : ['BUS', 'Biz Admin', 'Business', 'Business Admin', 'CS', 'CompSci', 'Computer Science', 'EDU', 'ENG', 'Educ', 'Education', 'Engineering', 'Engr', 'LAW', 'Law', 'Legal Studies', 'MED', 'Med', 'Medical Sciences', 'Medicine', 'comp sci', 'engineering']
+Digital res. types: ['Article', 'E-BOOK', 'E-book', 'Journal', 'e-Book', 'journal']
+Digital user types: ['Faculty', 'GRAD STUDENT', 'Grad Student', 'Staff', 'Student', 'student']
+Room numbers      : ['R-101', 'R-102', 'R-103', 'R-201', 'R-202', 'R-203', 'R-301', 'R101', 'R102', 'R103', 'R201', 'R202', 'R203', 'R301', 'Room101', 'Room102', 'Room103', 'Room201', 'Room202', 'Room203', 'Room301', 'r101', 'r102', 'r103', 'r201', 'r202', 'r203', 'r301']
+Time slots        : ['1PM-3PM', '5PM-7PM', '8AM-10AM', 'AM', 'Afternoon', 'Eve', 'Evening', 'Morning', 'PM']
+
+=== 4. DUPLICATES ===
+Books exact duplicate rows      : 40
+Books repeated TransactionID    : 40
+Books same student+book+date    : 70
+Rooms exact duplicate rows      : 60
+Rooms repeated BookingID        : 60
+
+=== 5. DATE FORMATS (first 6 samples) ===
+['2023-01-07', '12/12/2023', '20/11/2023', '2023-05-03', '06/01/2023', '2023-05-29']
+['17-Mar-2024', '18-Aug-2023', '18-May-2023', '2024-02-21', '2024-08-12', '2024-03-25']
+['2023-12-10', '06/11/2024', '2024-15-11', 'Oct 26, 2023', '06/08/2024', 'Jul 24, 2024']
+
+=== 6. TEXT THAT SHOULD BE NUMBERS ===
+DownloadCount with commas: 210
+DurationHours with 'hrs' : 214

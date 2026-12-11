@@ -1,0 +1,22 @@
+source,metric,before,after,handling
+books,Total rows,3070,3000,"Duplicates removed, bad rows rejected"
+books,Distinct department spellings,22,6,R01 mapped to 6 standard names
+books,Missing department,95,0,R05 filled from student master
+books,Repeated TransactionID,40,0,R03 removed
+books,Repeated student+book+date,70,0,R03/R04 removed
+books,Distinct date formats,3,1,R02 converted to ISO 8601
+books,Missing ReturnDate (unflagged),423,0,R06 kept as NULL + is_returned = 0
+digital,Total rows,2500,2500,Bad rows rejected
+digital,Distinct faculty spellings,22,6,R11 mapped to standard departments
+digital,Distinct resource-type spellings,6,3,R09 standardized
+digital,Distinct user-type spellings,6,4,R10 standardized
+digital,DownloadCount stored as text with commas,210,0,"R12 commas removed, cast to integer"
+digital,Distinct date formats,3,1,R08 parsed per sheet to ISO 8601
+digital,Missing Duration_Minutes (unflagged),629,0,R13 kept as NULL + flag column
+rooms,Total rows,2060,2000,"Duplicates removed, bad rows rejected"
+rooms,Distinct room-number spellings,28,7,R14 standardized to R101 format
+rooms,Distinct time-slot spellings,9,3,R15 mapped to 3 standard blocks
+rooms,Repeated BookingID,60,0,R16 removed
+rooms,Missing StudentID (unhandled),179,0,R17 linked to UNKNOWN student (walk-in)
+rooms,DurationHours stored as text ('hrs'),214,0,"R18 text removed, cast to decimal"
+rooms,Distinct date formats,2,1,R19 converted to ISO 8601
